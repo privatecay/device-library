@@ -9,6 +9,21 @@
     "hardwareRevision": "NA"
   },
   "sources": {
+    "veDirect": {
+      "publisher": "Victron Energy",
+      "title": "VE.Direct Protocol",
+      "revision": "3.34",
+      "url": "https://www.victronenergy.com/upload/documents/VE.Direct-Protocol-3.34.pdf",
+      "section": "Fields V and I (mV, mA), DC_IN_V and DC_IN_I (0.01 V, 0.1 A); PID 0xA3F0 Orion XS 12V/12V-50A.",
+      "accessed": "2026-12-21"
+    },
+    "example": {
+      "publisher": "KinDR007 / VictronMPPT-ESPHOME",
+      "title": "Synthetic Orion XS 0xA3F0 test",
+      "url": "https://github.com/KinDR007/VictronMPPT-ESPHOME/blob/d1cd8ddd9cb9cd772c604e4a02002291959bf97c/tests/fake-orion-xs-0xa3f0.yaml",
+      "section": "First synthetic VE.Direct record, zero current. Not a hardware capture or evidence of PGN support.",
+      "accessed": "2026-12-21"
+    },
     "gx": {
       "publisher": "Victron Energy",
       "title": "Cerbo GX Manual — Marine MFD integration by NMEA 2000",
@@ -20,7 +35,7 @@
       "publisher": "Victron Energy",
       "title": "Cerbo GX Manual — Generic and supported PGNs",
       "url": "https://www.victronenergy.com/media/pg/Cerbo_GX/en/marine-mfd-integration-by-app.html",
-      "section": "§§14.2.8 and 14.3.8 map battery voltage and current to Battery Status (127508). This is not a per-model command list.",
+      "section": "§§14.2.8–9 and 14.3.8: DC Detailed Status (127506), Battery Status (127508) and shared instances. This is not a per-model command list.",
       "accessed": "2026-12-21"
     },
     "venus370": {
@@ -163,11 +178,12 @@
       "veDirect": "GX / DVCC requires Orion firmware ≥1.03 and GX Venus OS ≥3.20."
     },
     "nmea2000": {
-      "sourceIds": ["manual","gx","gxData","venus370"],
+      "sourceIds": ["manual","gx","gxData","venus370","veDirect"],
       "scope": "The Orion XS connects via VE.Direct. Victron added gateway support in Venus OS 3.70. Enable NMEA 2000-out on the GX device.",
       "gatewayPgnFields": {
         "60928": "GX address claim for the virtual device.",
-        "127508": "GX Battery Status mapping for battery-side voltage and current. The Orion XS defaults to output instance 0 and input instance 1."
+        "127506": "GX DC Detailed Status: Battery for the output, Converter for the input. The lab reports the type and instance, not a battery state of charge.",
+        "127508": "GX Battery Status voltage and current for both channels. Default Battery/DC instance 0 is the output, instance 1 the input."
       },
       "transmissionIntervals": "NA"
     },

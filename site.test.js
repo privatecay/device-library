@@ -47,6 +47,12 @@ test("gateway PGNs stay distinct from native messages and simulator output", () 
   assert.deepEqual(shunt.find(m => m.number === 127508).roles, ["gateway", "sim"]);
   assert.deepEqual(shunt.find(m => m.number === 127506).roles, ["gateway"]);
   const solar = deviceMessages(catalog.manufacturers["Victron Energy"]["SmartSolar MPPT 100/30"]);
+  const orion = deviceMessages(catalog.manufacturers["Victron Energy"]["Orion XS 12/12-50A DC-DC battery charger"]);
+  const ip43 = deviceMessages(catalog.manufacturers["Victron Energy"]["Smart IP43 Charger 12/30 (3) 120–240 V"]);
+  for (const messages of [solar, orion, ip43]) {
+    assert.deepEqual(messages.find(m => m.number === 127508).roles, ["gateway", "sim"]);
+    if (messages !== ip43) assert.deepEqual(messages.find(m => m.number === 127506).roles, ["gateway", "sim"]);
+  }
   const proprietary = solar.find(m => m.number === 130900);
   assert.deepEqual(proprietary.roles, ["gateway"]);
   assert.match(proprietary.notes[0], /Digital Yacht/);

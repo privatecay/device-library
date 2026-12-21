@@ -9,6 +9,14 @@
     "verification": "modelConfirmed"
   },
   "sources": {
+    "veDirect": {
+      "publisher": "Victron Energy",
+      "title": "VE.Direct Protocol",
+      "revision": "3.34",
+      "url": "https://www.victronenergy.com/upload/documents/VE.Direct-Protocol-3.34.pdf",
+      "section": "Fields table and note 2: V, V2, V3 (mV) and I, I2, I3 (mA) on three-output chargers. Serial fields do not establish additional NMEA PGNs.",
+      "accessed": "2026-12-21"
+    },
     "gx": {
       "publisher": "Victron Energy",
       "title": "Cerbo GX Manual — Marine MFD integration by NMEA 2000",
@@ -152,11 +160,11 @@
       }
     },
     "nmea2000": {
-      "sourceIds": ["manual","gx","gxData"],
-      "scope": "Requires a VE.Direct connection to a Victron GX with NMEA 2000-out enabled. Monitoring and control require shore power.",
+      "sourceIds": ["manual","gx","gxData","veDirect"],
+      "scope": "Requires a VE.Direct connection to a Victron GX with NMEA 2000-out enabled. Monitoring and control require shore power. The lab simulates three monitored outputs, not AC input data or control commands.",
       "gatewayPgnFields": {
         "60928": "GX address claim for the virtual device.",
-        "127508": "GX Battery Status mapping for output voltage and current. AC chargers can report up to three output instances, numbered 0–2 by default."
+        "127508": "GX Battery Status voltage and current per charging output. The three-output model uses default instances 0, 1 and 2 for banks 1, 2 and 3. All three share the 30 A limit in normal mode."
       },
       "transmissionIntervals": "NA"
     },

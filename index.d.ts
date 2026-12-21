@@ -25,6 +25,10 @@ export interface Simulation {
   deviceFunction: number;
   productCode: number;
   instanceGroup: string;
+  /** Ordered 127508 instances from the base instance. dcType also emits 127506. */
+  dcChannels?: Array<{ voltage: string; current: string; dcType?: 0 | 2 | 3 }>;
+  /** Combined current budget across the specified outputs (A). */
+  totalCurrentLimit?: number;
   engineCan?: { PROTOCOLS: string; ENGINE_CAN_SPEED: number };
 }
 

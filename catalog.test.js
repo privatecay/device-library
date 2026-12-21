@@ -9,7 +9,7 @@ const seen = new Set();
 assert.ok(Object.keys(catalog.manufacturers).length);
 
 test("catalog records always have separate manufacturer and model folders", () => {
-  const records = new Set(["device.json", "specifications.json", "simulation.json"]);
+  const records = new Set(["device.json", "specifications.json", "simulation.json", "test-data.json"]);
   const directory = new URL("./manufacturers/", import.meta.url);
   for (const path of readdirSync(directory, { recursive: true })) {
     const parts = path.split(sep);
@@ -17,6 +17,40 @@ test("catalog records always have separate manufacturer and model folders", () =
     const message = `${path}: expected <manufacturer>/<model>/${parts.at(-1)}`;
     assert.equal(parts.length, 3, message);
     for (const slug of parts.slice(0, 2)) assert.match(slug, /^[a-z0-9]+(?:-[a-z0-9]+)*$/, message);
+  }
+});
+
+test("Victron GX DC channels agree with reference payloads and occupy separate battery instances", () => {
+  for (const slug of ["smartsolar-mppt-100-30", "orion-xs-12-12-50", "smart-ip43-12-30-3-120-240v"]) {
+    const folder = new URL(`./manufacturers/victron-energy/${slug}/`, import.meta.url);
+    const read = name => JSON.parse(readFileSync(new URL(name, folder), "utf8"));
+    const { model, profile, simulatedPGNs } = read("device.json");
+    const device = catalog.manufacturers["Victron Energy"][model];
+    const { dcChannels, fields, defaults, instanceGroup, totalCurrentLimit } = simulations[profile];
+    const { sourceIds, values, payloads, provenance } = read("test-data.json");
+    assert.ok(provenance && sourceIds.every(id => device.sources[id]));
+    assert.equal(instanceGroup, "battery");
+    assert.deepEqual(Object.keys(payloads).map(Number), simulatedPGNs);
+    assert.equal(payloads[127508].length, dcChannels.length);
+    assert.deepEqual(dcChannels.flatMap(c => [c.voltage, c.current]).sort(), Object.keys(fields).sort());
+    for (const [instance, { voltage, current, dcType }] of dcChannels.entries()) {
+      const data = Buffer.from(payloads[127508][instance], "hex");
+      assert.equal(data.length, 8);
+      assert.equal(data[0], instance);
+      assert.equal(data.readInt16LE(1) / 100, values[voltage]);
+      assert.equal(data.readInt16LE(3) / 10, values[current]);
+      assert.equal(data.readUInt16LE(5), 0xffff);
+      assert.equal(data[7], 0);
+      if (dcType !== undefined) {
+        assert.ok([0, 2, 3].includes(dcType));
+        assert.equal(payloads[127506][instance], `000${instance}0${dcType}${"ff".repeat(8)}`);
+      }
+    }
+    if (totalCurrentLimit) {
+      for (const sample of [values, defaults.values]) {
+        assert.ok(dcChannels.reduce((sum, c) => sum + sample[c.current], 0) <= totalCurrentLimit);
+      }
+    }
   }
 });
 

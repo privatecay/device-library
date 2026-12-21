@@ -1,0 +1,21 @@
+{
+  "fields": {
+    "voltage": { "label": "Battery output (V)", "min": 0, "max": 35, "step": 0.01 },
+    "current": { "label": "Charge current (A)", "min": 0, "max": 30, "step": 0.1 },
+    "pvVoltage": { "label": "PV input (V)", "min": 0, "max": 100, "step": 0.01 },
+    "pvCurrent": { "label": "PV current (A)", "min": 0, "max": 35, "step": 0.1 }
+  },
+  "dcChannels": [
+    { "voltage": "voltage", "current": "current", "dcType": 0 },
+    { "voltage": "pvVoltage", "current": "pvCurrent", "dcType": 3 }
+  ],
+  "deviceClass": 35,
+  "deviceFunction": 160,
+  "productCode": 203,
+  "instanceGroup": "battery",
+  "defaults": {
+    "modelId": "SmartSolar MPPT 100/30",
+    "manufacturerCode": 358,
+    "values": { "voltage": 14.4, "current": 20, "pvVoltage": 36, "pvCurrent": 8.4 }
+  }
+}

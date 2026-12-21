@@ -1,0 +1,9 @@
+{
+  "sourceIds": ["gx", "gxData", "veDirect", "example"],
+  "provenance": "Synthetic idle example from the 0xA3F0 test: V=13220 mV, DC_IN_V=1262 centivolts, I=DC_IN_I=0. Synthetic GX payloads, not an NMEA capture, base instance 0, SID 0.",
+  "values": { "voltage": 13.22, "current": 0, "inputVoltage": 12.62, "inputCurrent": 0 },
+  "payloads": {
+    "127506": ["000000ffffffffffffffff", "000102ffffffffffffffff"],
+    "127508": ["002a050000ffff00", "01ee040000ffff00"]
+  }
+}

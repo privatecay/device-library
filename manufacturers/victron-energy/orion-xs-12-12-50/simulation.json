@@ -1,0 +1,21 @@
+{
+  "fields": {
+    "voltage": { "label": "Battery output (V)", "min": 0, "max": 17, "step": 0.01 },
+    "current": { "label": "Charge current (A)", "min": 0, "max": 50, "step": 0.1 },
+    "inputVoltage": { "label": "Alternator input (V)", "min": 0, "max": 17, "step": 0.01 },
+    "inputCurrent": { "label": "Input current (A)", "min": 0, "max": 50, "step": 0.1 }
+  },
+  "dcChannels": [
+    { "voltage": "voltage", "current": "current", "dcType": 0 },
+    { "voltage": "inputVoltage", "current": "inputCurrent", "dcType": 2 }
+  ],
+  "deviceClass": 35,
+  "deviceFunction": 163,
+  "productCode": 204,
+  "instanceGroup": "battery",
+  "defaults": {
+    "modelId": "Orion XS 12/12-50A",
+    "manufacturerCode": 358,
+    "values": { "voltage": 14.2, "current": 40, "inputVoltage": 14, "inputCurrent": 42 }
+  }
+}

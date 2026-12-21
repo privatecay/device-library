@@ -9,6 +9,35 @@
     "verification": "modelConfirmed"
   },
   "sources": {
+    "gx": {
+      "publisher": "Victron Energy",
+      "title": "Cerbo GX Manual — Marine MFD integration by NMEA 2000",
+      "url": "https://www.victronenergy.com/media/pg/Cerbo_GX/en/marine-mfd-integration-by-nmea-2000.html",
+      "section": "§§15.2, 15.8.5–6: solar charger support, Battery and Solar Cell data instances and virtual-device address claims.",
+      "accessed": "2026-12-21"
+    },
+    "gxData": {
+      "publisher": "Victron Energy",
+      "title": "Cerbo GX Manual — Marine MFD integration by App",
+      "url": "https://www.victronenergy.com/media/pg/Cerbo_GX/en/marine-mfd-integration-by-app.html",
+      "section": "§§14.2.8–9: Battery Status (127508), DC Detailed Status (127506), and instance conflicts between solar chargers and SmartShunts.",
+      "accessed": "2026-12-21"
+    },
+    "veDirect": {
+      "publisher": "Victron Energy",
+      "title": "VE.Direct Protocol",
+      "revision": "3.34",
+      "url": "https://www.victronenergy.com/upload/documents/VE.Direct-Protocol-3.34.pdf",
+      "section": "Fields V, I, VPV, PPV; PID table SmartSolar MPPT 100|30 (0xA056). These describe serial data, not NMEA frames.",
+      "accessed": "2026-12-21"
+    },
+    "example": {
+      "publisher": "macjonesnz",
+      "title": "Victron VE.Direct to MQTT ESP32 — example telemetry",
+      "url": "https://github.com/macjonesnz/Victron_VE-Direct_to_MQTT_ESP32/blob/13b7bf8696b33791736abf16d97eb3b9b09a062b/README.md",
+      "section": "SmartSolar MPPT 100/30 PID 0xA056, FW 1.74. Published JSON example, not a verified GX capture.",
+      "accessed": "2026-12-21"
+    },
     "veKonvert": {
       "publisher": "Digital Yacht",
       "title": "veKonvert Gateway Quick Start Guide",
@@ -186,11 +215,12 @@
     },
     "interfaces": {"sourceIds":["smartManual","smartSheet"],"bluetooth":"Built-in Bluetooth Smart for VictronConnect; VE.Direct available separately."},
     "nmea2000": {
-      "sourceIds": ["smartManual","veKonvert"],
-      "scope": "Digital Yacht veKonvert translates this controller’s VE.Direct data. These are gateway outputs, not native SmartSolar messages.",
+      "sourceIds": ["smartManual","veDirect","veKonvert","gx","gxData"],
+      "scope": "VE.Direct via Victron GX with NMEA 2000-out enabled or Digital Yacht veKonvert. Not native VE.Can. The lab models the GX two-instance mapping; charging current is not net battery current.",
       "gatewayPgnFields": {
-        "127506": "DC detailed status for the MPPT controller.",
-        "127508": "Controller output voltage and current.",
+        "60928": "GX virtual-device address claim.",
+        "127506": "GX DC Detailed Status: Battery for charging output, Solar Cell for PV input. veKonvert separately documents DC type MPPT.",
+        "127508": "GX voltage and current, default Battery/DC instance 0 for charging output and 1 for PV input. veKonvert documents the output here, not the PV input.",
         "130900": "Digital Yacht proprietary solar controller data. The Xantrex AC Status format does not apply."
       },
       "transmissionIntervals": "NA"
@@ -200,8 +230,8 @@
     {
       "field": "specifications.nmea2000.transmissionIntervals",
       "status": "notPublished",
-      "reason": "The gateway guide does not specify per-PGN intervals or the proprietary solar field layout.",
-      "sourceIds": ["veKonvert"],
+      "reason": "The manuals do not establish model-specific GX rates or the veKonvert proprietary solar field layout. The lab does not emit 130900.",
+      "sourceIds": ["veKonvert","gx","gxData"],
       "value": "NA"
     },
     {

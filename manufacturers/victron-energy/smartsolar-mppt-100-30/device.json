@@ -2,7 +2,7 @@
   "manufacturer": "Victron Energy",
   "model": "SmartSolar MPPT 100/30",
   "profile": "victron-energy-smartsolar-mppt-100-30",
-  "description": "SmartSolar MPPT controller for 12 or 24 V batteries with 100 V maximum PV open-circuit voltage and 30 A rated charging current.",
+  "description": "SmartSolar MPPT controller for 12 or 24 V batteries with 100 V maximum PV open-circuit voltage and 30 A rated charging current. Simulates GX battery output and PV input.",
   "functions": [
     "Solar charging",
     "Maximum power point tracking"
@@ -12,5 +12,5 @@
     "Bluetooth",
     "NMEA 2000 via gateway"
   ],
-  "simulatedPGNs": []
+  "simulatedPGNs": [127506, 127508]
 }

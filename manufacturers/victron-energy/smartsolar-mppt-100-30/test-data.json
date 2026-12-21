@@ -1,0 +1,9 @@
+{
+  "sourceIds": ["gx", "gxData", "veDirect", "example"],
+  "provenance": "Published SmartSolar 100/30 VE.Direct example, not an NMEA capture. PV current estimated from 3 W / 17.95 V and rounded to 0.1 A. Synthetic GX payloads, base instance 0, SID 0.",
+  "values": { "voltage": 13.23, "current": 0.2, "pvVoltage": 17.95, "pvCurrent": 0.2 },
+  "payloads": {
+    "127506": ["000000ffffffffffffffff", "000103ffffffffffffffff"],
+    "127508": ["002b050200ffff00", "0103070200ffff00"]
+  }
+}

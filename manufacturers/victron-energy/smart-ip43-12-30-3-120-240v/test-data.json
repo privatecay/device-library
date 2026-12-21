@@ -1,0 +1,8 @@
+{
+  "sourceIds": ["manual", "sheet", "veDirect", "gx", "gxData"],
+  "provenance": "Synthetic three-bank boundary test at the 30 A combined limit. Not a measurement, charging recommendation or NMEA capture. Base instance 0, SID 0.",
+  "values": { "voltage": 13.8, "current": 12, "voltage2": 13.8, "current2": 10, "voltage3": 13.8, "current3": 8 },
+  "payloads": {
+    "127508": ["0064057800ffff00", "0164056400ffff00", "0264055000ffff00"]
+  }
+}

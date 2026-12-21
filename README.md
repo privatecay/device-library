@@ -102,6 +102,22 @@ without a detailed record returns `specifications: "NA"`. View assets are
 relative to the model folder or `NA`. `simulation.json` is loaded separately;
 simulated readings may represent a gateway, not native capabilities.
 
+### Victron charger examples
+
+The SmartSolar MPPT 100/30 and Orion XS 12/12-50A profiles model Cerbo GX
+output and input, in that order. The Smart IP43 12/30 (3) 120–240 V profile
+models three outputs sharing 30 A. Each `dcChannels` entry occupies one
+consecutive instance of PGN 127508. Where `dcType` is present, PGN 127506
+also identifies the channel (0 battery, 2 converter, 3 solar cell).
+This is a monitoring subset, not native NMEA support, proprietary veKonvert
+130900, charger control or a model of charging physics.
+
+Each model has a `test-data.json` with source IDs, sample values and synthetic
+little-endian PGN payloads before fast-packet framing. These are not hardware
+captures. Missing temperature, state of charge and time remaining are encoded
+as unavailable. Sender product codes, timing, editor limits and initial
+readings are lab fixtures, not manufacturer identifiers or installation limits.
+
 ## Add or update an instrument
 
 First [check for duplicates](EQUIPMENT_SPEC.md#check-every-submission-for-duplicates).
