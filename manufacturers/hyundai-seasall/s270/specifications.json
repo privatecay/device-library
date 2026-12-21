@@ -15,6 +15,30 @@
       "title": "S270 Series – S270HP, S270P, S270J",
       "url": "https://www.hyundaiseasall.com.au/engines/s270hp-series/",
       "section": "Engine gallery; Technical Description; Engine Mounting; Fuel System; Electrical System; Cooling System; Turbocharger",
+      "evidence": "Electrical System lists an optional NMEA2000 converter for the S270 series without identifying the converter part number or output messages.",
+      "accessed": "2026-12-21"
+    },
+    "ydegManual": {
+      "publisher": "Yacht Devices",
+      "title": "Engine Gateway YDEG-04 User Manual",
+      "documentNumber": "YDEG04-012",
+      "revision": "Firmware 1.52, May 17, 2026",
+      "url": "https://www.yachtd.com/downloads/ydeg04.pdf",
+      "section": "Table 1 p. 14: S270 service tool connector on the EOI module, HYUNDAI at 500 kbit/s. Appendix C table 2 pp. 46–47: gateway NMEA 2000 outputs.",
+      "accessed": "2026-12-21"
+    },
+    "ydegHyundai": {
+      "publisher": "Yacht Devices",
+      "title": "Suzuki and Hyundai protocols",
+      "url": "https://www.yachtd.com/news/hyundai_suzuki.html",
+      "section": "October 23, 2025: firmware 1.50 release, Hyundai SeasAll S270 measurements based on engine records.",
+      "accessed": "2026-12-21"
+    },
+    "pgnReference": {
+      "publisher": "National Marine Electronics Association",
+      "title": "NMEA 2000 PGN Web Report",
+      "url": "https://web.nmea.org/External/WCPages/WCWebContent/webcontentpage.aspx?ContentID=189",
+      "section": "127488 field 2 and 127489 fields 4–6 and 14, matched to the YDEG-04 supported messages and S270 release notes.",
       "accessed": "2026-12-21"
     },
     "ratings": {
@@ -35,7 +59,7 @@
       "publisher": "Hyundai SeasAll",
       "title": "Hyundai SeasAll Marine Engines",
       "url": "https://www.hyundaiseasall.com.au/wp-content/uploads/2020/04/Hyundai-Brochure-2020-2.pdf",
-      "section": "Printed pp. 9–10, S series 270 PS (199 kW): S270P photograph, comparison table and installation drawings",
+      "section": "Printed pp. 9–10, S series 270 PS (199 kW): S270P photograph, comparison table and installation drawings; PDF p. 11 Technical Description, Electrical System, optional NMEA 2000 converter",
       "evidence": "The photographed panel reads S270P. The front drawing is labeled S270S Bravo Three X Diesel; the S270P ZF 68A illustration is a side elevation. Neither package is assigned to this record.",
       "accessed": "2026-12-21"
     },
@@ -135,6 +159,15 @@
       "nominalVoltage": {"value": 12, "unit": "V"},
       "alternatorOutput": {"value": 150, "unit": "A", "original": "12V-150A"},
       "nmea2000": "Optional converter listed; native NMEA 2000 support is not established."
+    },
+    "nmea2000": {
+      "sourceIds": ["series","brochure","ydegManual","ydegHyundai","pgnReference"],
+      "scope": "Yacht Devices added S270 support to its YDEG-04 gateway in firmware 1.50. This does not identify Hyundai’s optional converter or establish native NMEA 2000 support.",
+      "gatewayPgnFields": {
+        "127488": "Engine speed (RPM).",
+        "127489": "Coolant temperature, generator voltage, fuel rate and torque. Simulated oil temperature and load are not confirmed S270 outputs."
+      },
+      "transmissionIntervals": "NA"
     }
   },
   "gaps": [
@@ -161,6 +194,19 @@
       "status": "unverified",
       "reason": "Mount spacing, loads and alignment must be checked against the exact package installation drawing; do not transfer the S270S dimensions to an unidentified S270.",
       "sourceIds": ["series", "brochure"]
+    },
+    {
+      "field": "specifications.nmea2000.nativePgns",
+      "status": "notApplicable",
+      "reason": "The documented S270 connection uses a separate converter. Its messages cannot be assigned to the unconverted engine.",
+      "sourceIds": ["series", "brochure"]
+    },
+    {
+      "field": "specifications.nmea2000.transmissionIntervals",
+      "status": "notPublished",
+      "reason": "No S270-specific YDEG-04 rates were found. Engine hours, warnings and faults were not included in the 1.50 announcement; verify later firmware separately.",
+      "sourceIds": ["ydegManual","ydegHyundai"],
+      "value": "NA"
     }
   ]
 }

@@ -193,13 +193,14 @@
       "internalGpsRate": {"value":10,"unit":"Hz"},
       "wifi": "IEEE 802.11b/g/n",
       "nmea2000": {
+        "sourceIds": ["manual"],
         "topology": "Separately powered backbone terminated at each end",
         "backboneLength": {"max":100000,"unit":"mm","original":"100 m"},
         "singleDrop": {"max":6000,"unit":"mm","original":"6 m"},
         "allDrops": {"max":78000,"unit":"mm","original":"78 m"},
         "networkSupply": {"value":12,"unit":"V","conditions":"Separate DC supply"},
         "networkFuse": {"value":3,"unit":"A"},
-        "scope": "NSX manual pp. 15–16, distinct published PGN numbers only. Repeated rows deduplicated; no inferred rates or commands.",
+        "scope": "NSX installation manual 988-12613-002 (2024) includes the 12-inch Ultrawide on pp. 18–19. The common native PGN table lists receive on pp. 15–16 through 130585 and transmit on p. 16 starting at 60160. Repeated numbers counted once per direction. No firmware version is specified for this table.",
         "receivePgns": [59392,59904,60160,60416,60928,65240,126208,126992,126996,126998,127233,127237,127245,127250,127251,127252,127257,127258,127488,127489,127493,127500,127501,127503,127504,127505,127506,127507,127508,127509,128259,128267,128275,129025,129026,129029,129033,129038,129039,129040,129041,129283,129284,129539,129540,129545,129549,129551,129793,129794,129798,129801,129802,129808,129809,129810,130060,130074,130306,130310,130311,130312,130313,130314,130316,130569,130570,130571,130572,130573,130574,130576,130577,130578,130579,130580,130581,130582,130583,130584,130585],
         "transmitPgns": [60160,60416,126208,126992,126993,126996,127237,127250,127258,127502,128259,128267,128275,129025,129026,129029,129283,129284,129285,129539,129540,130074,130306,130310,130311,130312,130577,130578],
         "transmissionIntervals": "NA"
@@ -225,9 +226,16 @@
       "sourceIds": ["display","combo","regional"]
     },
     {
+      "field": "specifications.navigation.nmea2000.transmissionIntervals",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "The supported data table does not specify per-PGN transmission intervals.",
+      "sourceIds": ["manual"]
+    },
+    {
       "field": "specifications.navigation.nmea2000",
       "status": "unverified",
-      "reason": "Check firmware, repeated PGN descriptions, field support and transmission intervals before simulation.",
+      "reason": "Page 15 gives conflicting descriptions for 129540 (AIS Class B extended position or GNSS satellites in view), 129794 (AIS aids to navigation or Class A static and voyage data) and 129801 (cross-track error or AIS addressed safety message). The numbers and receive direction are explicit; verify field support for the installed firmware.",
       "sourceIds": ["manual","product"]
     },
     {

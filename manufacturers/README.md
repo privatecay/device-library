@@ -64,6 +64,9 @@ manufacturer document before choosing protection, connecting power or cutting a 
   of the original rounded paddlewheel, not the Gen2 insert.
 - [Hyundai SeasAll S270](hyundai-seasall/s270/specifications.json) — S270P
   example, engine only. Drive-package dimensions are not established.
+- [Yacht Devices YDEG-04](yacht-devices/ydeg-04/specifications.json) — engine
+  and generator gateway. Choose YDEG-04N for NMEA 2000 Micro Male or YDEG-04R
+  for direct SeaTalk NG connection. The engine interface needs separate power.
 - [Simrad NSS evo3S 12](simrad/nss-evo3s-12/specifications.json) — 12-inch
   touchscreen and keypad with illustrative chart and sonar content.
 - [Victron Energy SmartShunt 500A](victron-energy/smartshunt-500a/specifications.json)

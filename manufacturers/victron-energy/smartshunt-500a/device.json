@@ -10,6 +10,8 @@
     "Temperature"
   ],
   "protocols": [
+    "VE.Direct",
+    "Bluetooth",
     "NMEA 2000 via gateway"
   ],
   "simulatedPGNs": [

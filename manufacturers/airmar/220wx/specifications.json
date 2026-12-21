@@ -13,7 +13,7 @@
       "publisher": "Airmar Technology Corporation",
       "title": "220WX WeatherStation® Instrument",
       "url": "https://www.airmar.com/Product/220WX",
-      "section": "Main photograph labeled WeatherStation® 220WX; Specifications, Mounting Thread; Documents, Dimensions D-92-262-02",
+      "section": "Main photograph labeled WeatherStation® 220WX; Specifications, Mounting Thread; Documents, Dimensions D-92-262-02; Features and Options; Data Output, CAN Data Output Protocol, NMEA 2000 Output Message Structure.",
       "accessed": "2026-12-21"
     },
     "marine": {
@@ -22,7 +22,7 @@
       "documentNumber": "WX_Series_MARINE_APP",
       "revision": "rL, 05/18/22",
       "url": "https://assets-7484b3de52.cdn.insitecloud.net/7c920f7ddbda167/WX_MARINE_APP.pdf",
-      "section": "Page 2, 220WX photograph and WX Series dimensions; page 3, Weight, Mounting-thread Size on Base and Part Numbers, separate 220WX and 220WXH entries",
+      "section": "Page 2, 220WX photograph, features and WX Series dimensions; page 3, Weight, Mounting-thread Size on Base, CAN Data Output Protocol and Part Numbers, separate 220WX and 220WXH entries.",
       "accessed": "2026-12-21"
     },
     "outline": {
@@ -32,6 +32,24 @@
       "revision": "04",
       "url": "https://d3fyi2ud8f6h0p.cloudfront.net/userfiles/documents/9/92-262-02.pdf",
       "section": "Sheet 1 of 1, assembled elevations and elevation with nut and adapter omitted. Linked by Airmar for 220WX; assembled size agrees with the marine brochure.",
+      "accessed": "2026-12-21"
+    },
+    "installation": {
+      "publisher": "Airmar Technology Corporation",
+      "title": "Owner’s Guide & Installation Instructions – Ultrasonic: Smart™ Sensor WeatherStation® Instrument",
+      "documentNumber": "D-17-461-01",
+      "revision": "17, 11/03/25",
+      "url": "https://d3fyi2ud8f6h0p.cloudfront.net/userfiles/documents/d/doc%2520116-d-17-461-01-1-17-1.pdf",
+      "section": "Cover, marine models including 220WX; p. 7, Adding External Sensors; p. 20, Connecting to an NMEA 2000 Network; p. 21, Calibrating the Compass; p. 26, Additional Data Available.",
+      "accessed": "2026-12-21"
+    },
+    "earlierGuide": {
+      "publisher": "Airmar Technology Corporation",
+      "title": "Owner’s Guide & Installation Instructions – Ultrasonic: Smart™ Sensor WeatherStation® Instrument",
+      "documentNumber": "17-461-01",
+      "revision": "15, 01/04/19",
+      "url": "https://www.airmarweb.com/uploads/InstallGuide/17-461-01.pdf",
+      "section": "Cover, 220WX marine model; p. 7, external water-speed input PGN 128259; p. 19, heater models excluded from NMEA 2000.",
       "accessed": "2026-12-21"
     }
   },
@@ -79,6 +97,27 @@
     }
   },
   "specifications": {
+    "nmea2000": {
+      "sourceIds": ["product", "marine", "installation", "earlierGuide"],
+      "scope": "The non-heated 220WX (44-854-1-01) supports these CAN outputs and accepts external water speed for wind calculations.",
+      "transmitPgns": [
+        59392, 60928, 126208, 126464, 126992, 126996, 126998, 127250, 127251,
+        127257, 127258, 129025, 129026, 129029, 129033, 129044, 129538, 129539,
+        129540, 130306, 130310, 130311, 130312, 130313, 130314, 130323
+      ],
+      "receivePgns": [128259],
+      "transmittedPgnFields": {
+        "126208": "Acknowledge group function.",
+        "127250": "Vessel heading; reporting pauses during automatic compass calibration.",
+        "127257": "Attitude: pitch and roll.",
+        "130306": "Apparent and theoretical wind speed and direction.",
+        "130313": "Relative humidity requires the optional humidity module."
+      },
+      "receivedPgnFields": {
+        "128259": "Speed through water changes the theoretical wind reference from ground to water. NMEA 2000 takes precedence over the same sensor’s NMEA 0183 input."
+      },
+      "transmitRates": "NA"
+    },
     "dimensions": {
       "overallDiameter": {
         "value": 72, "unit": "mm", "original": "Ø 72 [2.83]",
@@ -132,6 +171,20 @@
     }
   },
   "gaps": [
+    {
+      "field": "specifications.nmea2000.receivePgns",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "Both guides identify 128259 but give no complete input table. The external heading examples are NMEA 0183 sentences.",
+      "sourceIds": ["installation", "earlierGuide", "product", "marine"]
+    },
+    {
+      "field": "specifications.nmea2000.transmitRates",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "Airmar lists available outputs, not per-PGN intervals or the default enabled set. The serial output rates and 10 Hz GPS specification are not CAN transmission rates.",
+      "sourceIds": ["product", "marine", "installation", "earlierGuide"]
+    },
     {
       "field": "specifications.physical.reflectorMaterial",
       "status": "unverified",

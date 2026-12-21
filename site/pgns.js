@@ -2,9 +2,12 @@ import reference from "./canboat.json" with { type: "json" };
 
 export const version = reference.version;
 export const transports = { Single: "Single frame", Fast: "Fast packet", ISO: "ISO transport" };
-export const roles = { tx: "Transmits", rx: "Receives", native: "Direction unspecified", sim: "Simulated" };
-export const pgnList = /^(receive|transmit|supported|simulated)?pgns$/i;
-export const pgnFields = /^(received|transmitted)?pgnFields$/i;
+export const roles = {
+  tx: "Transmits", rx: "Receives", native: "Direction unspecified", gateway: "Via gateway", sim: "Simulated",
+  related: "Reference only",
+};
+export const pgnList = /^(receive|transmit|supported|simulated|gateway)?pgns$/i;
+export const pgnFields = /^(received|transmitted|gateway)?pgnFields$/i;
 export const validPgn = n => Number.isInteger(n) && n > 0 && n <= 0x3ffff;
 
 // One number can describe several commands or manufacturer-specific layouts.
@@ -13,17 +16,25 @@ const groupNames = {
   60416: "ISO Transport Protocol, Connection Management",
   126208: "NMEA Group Function",
   129808: "DSC Call Information",
+  // Digital Yacht veKonvert §3.3 and CANboat's Xantrex layout share this number.
+  130900: "Manufacturer-specific messages",
 };
 
 export function pgnName(number) {
   const variants = definitions.get(number);
   if (!variants) return "Message definition unavailable";
-  if (variants.length === 1) return variants[0].name;
-  return groupNames[number] ?? "Manufacturer-specific messages";
+  return groupNames[number] ?? (variants.length === 1 ? variants[0].name : "Manufacturer-specific messages");
 }
 
-// Only structured PGN fields establish a relationship. Never infer hardware
-// capabilities from a profile, a protocol tag, or an incidental number in prose.
+// Field references describe a topic, not a device capability. Keep them out of
+// deviceMessages, catalog PGN searches and support counts.
+export function relatedMessages({ specifications }) {
+  const fields = specifications?.nmea2000?.relatedPgnFields ?? {};
+  return Object.entries(fields).map(([key, field]) => ({
+    number: Number(key), notes: [field], roles: ["related"],
+  })).filter(entry => definitions.has(entry.number));
+}
+
 export function deviceMessages({ specifications, simulatedPGNs = [] }) {
   const messages = new Map();
   function add(number, role, detail) {
@@ -36,7 +47,8 @@ export function deviceMessages({ specifications, simulatedPGNs = [] }) {
   function visit(node, direction = "native") {
     if (!node || typeof node !== "object") return;
     for (const [key, value] of Object.entries(node)) {
-      const role = /^transmit/i.test(key) ? "tx" : /^receiv/i.test(key) ? "rx" : direction;
+      const role = /^gatewayPgn/i.test(key) ? "gateway" :
+        /^transmit/i.test(key) ? "tx" : /^receiv/i.test(key) ? "rx" : direction;
       if (/^pgn$/i.test(key)) {
         const { data, rate } = node;
         const frequency = Number.isFinite(rate?.value) && rate.unit ? `${rate.value} ${rate.unit}` : "";
@@ -57,15 +69,21 @@ export function deviceMessages({ specifications, simulatedPGNs = [] }) {
 
 export function pgnDirectory(items) {
   const devices = new Map();
+  const related = new Map();
   for (const item of items) {
     for (const { number, roles, notes } of item.messages) {
       if (!devices.has(number)) devices.set(number, []);
       devices.get(number).push({ item, roles, notes });
+    }
+    for (const { number, roles, notes } of item.related ?? []) {
+      if (!related.has(number)) related.set(number, []);
+      related.get(number).push({ item, roles, notes });
     }
   }
   // Keep newly listed equipment navigable even before a definition is available.
   const numbers = new Set([...definitions.keys(), ...devices.keys()]);
   return [...numbers].sort((a, b) => a - b).map(number => ({
     number, name: pgnName(number), variants: definitions.get(number) ?? [], devices: devices.get(number) ?? [],
+    related: related.get(number) ?? [],
   }));
 }

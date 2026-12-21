@@ -1,0 +1,23 @@
+{
+  "manufacturer": "Yacht Devices",
+  "model": "YDEG-04",
+  "profile": "yacht-devices-ydeg-04",
+  "description": "Engine gateway that converts compatible engine and generator CAN data to NMEA 2000 for display on a chartplotter.",
+  "functions": [
+    "Engine monitoring",
+    "Transmission status",
+    "Engine alarms",
+    "Fuel consumption and tank level",
+    "Battery status",
+    "Generator monitoring",
+    "CAN data logging"
+  ],
+  "protocols": [
+    "NMEA 2000",
+    "J1939",
+    "Volvo Penta EVC",
+    "SmartCraft 2.0",
+    "BRP CAN"
+  ],
+  "simulatedPGNs": []
+}

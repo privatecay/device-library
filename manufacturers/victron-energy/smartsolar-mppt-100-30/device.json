@@ -9,7 +9,8 @@
   ],
   "protocols": [
     "VE.Direct",
-    "Bluetooth"
+    "Bluetooth",
+    "NMEA 2000 via gateway"
   ],
   "simulatedPGNs": []
 }

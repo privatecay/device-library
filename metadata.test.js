@@ -65,6 +65,18 @@ test("NAC-2 software 1.0 combines the three logical devices without importing NA
   assert.equal(roles(129285), undefined);
 });
 
+test("YDEG-04 connector variants share one record with distinct network and translation roles", () => {
+  const { category, keywords, messages } = lookup("Yacht Devices", "YDEG-04");
+  assert.equal(category, "Propulsion");
+  for (const code of ["YDEG-04N", "YDEG-04R"]) assert.ok(keywords.includes(code));
+  const roles = n => messages.find(m => m.number === n)?.roles.toSorted();
+  assert.equal(messages.length, 31);
+  assert.deepEqual(roles(126208), ["rx", "tx"]);
+  assert.deepEqual(roles(127488), ["gateway"]);
+  assert.deepEqual(roles(130316), ["gateway", "rx"]);
+  assert.equal(roles(61444), undefined); // Engine-side J1939, not NMEA 2000.
+});
+
 test("input voltages stay separate from LED, signal, output and variant ratings", () => {
   assert.deepEqual(lookup("Simrad", "NAC-2").voltages, ["12 V DC", "24 V DC"]);
   assert.deepEqual(lookup("Fusion (Garmin)", "MS-RA770").voltages, ["12 V DC"]);

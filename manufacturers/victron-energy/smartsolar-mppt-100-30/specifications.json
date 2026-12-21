@@ -9,6 +9,14 @@
     "verification": "modelConfirmed"
   },
   "sources": {
+    "veKonvert": {
+      "publisher": "Digital Yacht",
+      "title": "veKonvert Gateway Quick Start Guide",
+      "revision": "V1.00",
+      "url": "https://digitalyachtamerica.com/wp-content/uploads/2023/08/veKonvert-Quick-Start-Guide-V1_00.pdf",
+      "section": "§1 covers all Victron MPPT charge controllers with VE.Direct. §3.3 lists the All MPPTs outputs.",
+      "accessed": "2026-12-21"
+    },
     "drawing": {
       "publisher": "Victron Energy",
       "title": "Dimension Drawing - SmartSolar charge controller",
@@ -176,9 +184,26 @@
       "connectionAreaIngress": "IP22",
       "safety": ["EN/IEC 62109-1","UL 1741","CSA C22.2"]
     },
-    "interfaces": {"sourceIds":["smartManual","smartSheet"],"bluetooth":"Built-in Bluetooth Smart for VictronConnect; VE.Direct available separately."}
+    "interfaces": {"sourceIds":["smartManual","smartSheet"],"bluetooth":"Built-in Bluetooth Smart for VictronConnect; VE.Direct available separately."},
+    "nmea2000": {
+      "sourceIds": ["smartManual","veKonvert"],
+      "scope": "Digital Yacht veKonvert translates this controller’s VE.Direct data. These are gateway outputs, not native SmartSolar messages.",
+      "gatewayPgnFields": {
+        "127506": "DC detailed status for the MPPT controller.",
+        "127508": "Controller output voltage and current.",
+        "130900": "Digital Yacht proprietary solar controller data. The Xantrex AC Status format does not apply."
+      },
+      "transmissionIntervals": "NA"
+    }
   },
   "gaps": [
+    {
+      "field": "specifications.nmea2000.transmissionIntervals",
+      "status": "notPublished",
+      "reason": "The gateway guide does not specify per-PGN intervals or the proprietary solar field layout.",
+      "sourceIds": ["veKonvert"],
+      "value": "NA"
+    },
     {
       "field": "specifications.dimensions",
       "status": "unverified",

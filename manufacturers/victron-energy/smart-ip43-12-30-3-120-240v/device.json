@@ -10,7 +10,8 @@
   "protocols": [
     "VE.Direct",
     "Bluetooth",
-    "VE.Smart Networking"
+    "VE.Smart Networking",
+    "NMEA 2000 via gateway"
   ],
   "simulatedPGNs": []
 }

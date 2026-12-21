@@ -18,7 +18,7 @@
       "revision": "V1.1, English, © 2019",
       "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/Control_1_User_and_Installation_Manual_v1-1.pdf/4e1c9494065b11f082da723e63fc0c25",
       "section": "pp. 5–6 safety and scope; 7–11 overview; 13–20 installation; 21–23 specifications, Fig. 13 and ordering",
-      "evidence": "pp. 5 and 21 name Control 1 and 80-911-0122-00. The generic COI wording on p. 5 does not establish COI capabilities.",
+      "evidence": "pp. 5 and 21 name Control 1 and 80-911-0122-00. The generic COI wording on p. 5 does not establish COI capabilities. Page 17 describes analogue sensor conversion; p. 21 lists five PGNs sent from Control 1 and their individual fields.",
       "accessed": "2026-12-21"
     },
     "sheet": {
@@ -27,7 +27,23 @@
       "revision": "1.0",
       "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/Control1_Datasheet.pdf/517a85b0065b11f0b2260e487c38239b",
       "section": "pp. 1–3, final comparison guide (Control 1 column)",
-      "evidence": "Part number on p. 1; distinguishes Control 1 from the Combination Output Interface.",
+      "evidence": "Part number on p. 1; distinguishes Control 1 from the Combination Output Interface. The NMEA2000 PGN Output row on p. 2 confirms fluid level, pressure, temperature and battery voltage.",
+      "accessed": "2026-12-21"
+    },
+    "controlDownloads": {
+      "publisher": "CZone / Navico Group",
+      "title": "Download Manager — Control 1 Interface Only",
+      "url": "https://czone.navico.com/download-manager/#/338/374",
+      "section": "DC Interfaces > Control 1 Interface Only",
+      "evidence": "Public resources list the V1.1 manual, V1.0 datasheet and product photo, without earlier manuals or firmware release notes.",
+      "accessed": "2026-12-21"
+    },
+    "downloadsPortal": {
+      "publisher": "CZone / Navico Group",
+      "title": "CZone Portal Is Moving",
+      "url": "https://czone.navico.com/czone-portal-is-moving/",
+      "section": "Frequently Asked Questions — Do I need a new account?",
+      "evidence": "Access to the separate Asset Bank download portal requires an account.",
       "accessed": "2026-12-21"
     },
     "catalog": {
@@ -210,6 +226,10 @@
       "configuration": "Set unique eight-position DIP address matching configuration. Power network before main feed, verify software with CZone Configuration Tool, write configuration and test all I/O.",
       "usbUpdate": "Read network to drive without .zcf or .czfwp in root. Write requires matching CZone.bak and one .zcf, no firmware. Firmware requires one .czfwp and no .zcf. Wait for steady green before removal.",
       "firmwareUpdateDuration": {"min":600,"max":2400,"unit":"s","original":"10–40 min depending on module types"},
+      "scope": "Control 1 transmits battery voltage, fluid level, temperature and pressure over NMEA 2000.",
+      "transmitPgns": [127505,127508,130312,130314,130316],
+      "receivePgns": "NA",
+      "pgnUpdateRates": "NA",
       "transmittedPgnFields": {
         "127505": "Fluid level",
         "127508": "Battery voltage",
@@ -300,7 +320,21 @@
     {
       "field": "specifications.network.details",
       "status": "notPublished",
-      "reason": "LEN, mating connector variants, isolation, received messages, update rates and input accuracy not specified.",
+      "reason": "LEN, mating connector variants, isolation and input accuracy not specified.",
+      "sourceIds": ["manual","sheet"],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.network.receivePgns",
+      "status": "notPublished",
+      "reason": "The Control 1 manual and datasheet list outputs only. No receive list or firmware notes were available in the public model downloads; the separate portal requires an account.",
+      "sourceIds": ["manual","sheet","controlDownloads","downloadsPortal"],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.network.pgnUpdateRates",
+      "status": "notPublished",
+      "reason": "Neither the Control 1 PGN table nor the datasheet specifies transmission intervals.",
       "sourceIds": ["manual","sheet"],
       "value": "NA"
     },

@@ -27,18 +27,24 @@ const summaries = {
   130316: "Reports a measured temperature and optional setpoint using an extended measurement range.",
 };
 
-export function productPgns({ messages, pgnScope }) {
-  if (!messages.length) return "";
-  const links = messages.map(({ number, roles }) =>
-    `<a class="pgn-row" href="../../pgns/${number}/"><span class="pgn-id">${number}</span>
-      <strong>${esc(pgnName(number))}</strong>${badges(roles)}${icon("arrow")}</a>`);
+function messageRow({ number, roles, notes }) {
+  return `<a class="pgn-row" href="../../pgns/${number}/"><span class="pgn-id">${number}</span>
+      <span><strong>${esc(pgnName(number))}</strong>${notes.map(note => `<small>${esc(note)}</small>`).join("")}</span>
+      ${badges(roles)}${icon("arrow")}</a>`;
+}
+
+export function productPgns({ messages, related, pgnScope }) {
+  const links = messages.map(messageRow);
   return `<section id="pgns" class="product-pgns">
-    <div class="row"><h2>NMEA 2000 PGNs (${links.length})</h2><a class="link" href="../../pgns/">All PGNs ${icon("arrow")}</a></div>
+    <div class="row"><h2>NMEA 2000 PGNs${links.length ? ` (${links.length})` : ""}</h2><a class="link" href="../../pgns/">All PGNs ${icon("arrow")}</a></div>
     ${pgnScope ? `<p class="note">${esc(pgnScope)}</p>` : ""}
     ${messages.some(m => m.roles.includes("sim")) ? '<p class="note">Simulated messages describe the simulator, not native device support.</p>' : ""}
-    <div class="pgn-list">${links.slice(0, 6).join("")}
+    ${links.length ? `<div class="pgn-list">${links.slice(0, 6).join("")}
       ${links.length > 6 ? `<details><summary>More PGNs (${links.length - 6})</summary>${links.slice(6).join("")}</details>` : ""}
-    </div></section>`;
+    </div>` : '<p class="note">No verified PGN numbers are available for this model.</p>'}
+    ${related.length ? `<p class="note">These standard fields describe related data. They do not confirm that the device or a gateway sends or receives these messages.</p>
+      <div class="pgn-list">${related.map(messageRow).join("")}</div>` : ""}
+  </section>`;
 }
 
 function credit(base) {
@@ -54,6 +60,7 @@ function directoryRow({ number, name, variants, devices }) {
     keywords.add(v.name);
     for (const field of v.fields) keywords.add(field.name);
   }
+  for (const device of devices) for (const note of device.notes) keywords.add(note);
   const support = devices.map(({ item, roles }) => ({ id: item.id, roles }));
   const brands = [...new Set(variants.filter(v => v.name.includes(":")).map(v => v.name.split(":")[0]))];
   const variantNames = [count(variants.length, "variant"), ...brands.slice(0, 3)].join(" · ");
@@ -79,7 +86,7 @@ export function directoryContent(entries, license) {
       <label class="select sort">${icon("down")}<select id="coverage" aria-label="Device support">
         <option value="">All PGNs</option><option value="linked">Linked to devices</option>
         <option value="tx">Transmitted by devices</option><option value="rx">Received by devices</option>
-        <option value="sim">Simulated</option>
+        <option value="gateway">Via gateway</option><option value="sim">Simulated</option>
       </select></label>
     </div>
     <div class="pgn-list" id="pgn-list">${entries.map(directoryRow).join("")}</div>
@@ -120,7 +127,9 @@ function deviceRow({ item, roles, notes }) {
     ${badges(roles)}${icon("arrow")}</a>`;
 }
 
-export function pgnContent({ number, name, variants, devices }) {
+export function pgnContent({ number, name, variants, devices, related }) {
+  const layoutTitle = variants.length > 1 ? `Message variants (${variants.length})`
+    : variants.length && variants[0].name !== name ? `Message fields · ${variants[0].name}` : "Message fields";
   return `<div class="wrap detail pgn-detail">
     <div class="row crumbs"><a id="pgn-return" href="../">${icon("back")}PGN directory</a>
       <button class="link" id="share">${icon("share")} Copy link</button></div>
@@ -132,7 +141,10 @@ export function pgnContent({ number, name, variants, devices }) {
         '<p class="note">No catalog device lists this PGN yet.</p>'}
       ${devices.some(d => d.roles.includes("sim")) ? '<p class="note">Simulated means the simulator produces this PGN. It does not establish native device support.</p>' : ""}
     </section>
-    ${variants.length ? `<section class="layouts"><h2>${variants.length === 1 ? "Message fields" : `Message variants (${variants.length})`}</h2>
+    ${related.length ? `<section><h2>Related data only</h2>
+      <p class="note">These devices use similar data, but support for PGN ${number} is unverified.</p>
+      <div class="pgn-list">${related.map(deviceRow).join("")}</div></section>` : ""}
+    ${variants.length ? `<section class="layouts"><h2>${esc(layoutTitle)}</h2>
       <p class="note">Field units and intervals are from the reference. Device rates and supported fields can differ.</p>
       ${variants.length === 1 ? messageLayout(variants[0]) :
         variants.map(v => `<details><summary>${esc(v.name)}</summary>${messageLayout(v)}</details>`).join("")}

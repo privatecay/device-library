@@ -6,7 +6,7 @@ import { join } from "node:path";
 import { tmpdir } from "node:os";
 import { catalog } from "./index.js";
 import { matches, matchesPgn, selection } from "./site/shared.js";
-import { deviceMessages, pgnDirectory } from "./site/pgns.js";
+import { deviceMessages, pgnDirectory, relatedMessages } from "./site/pgns.js";
 
 test("search is insensitive to punctuation and combines facets with keyword and PGN matches", () => {
   const device = {
@@ -42,6 +42,32 @@ test("PGN roles are per device, including field-level support and published rate
   assert.ok(!matchesPgn({ ...entry, devices: [] }, [], "linked"));
 });
 
+test("gateway PGNs stay distinct from native messages and simulator output", () => {
+  const shunt = deviceMessages(catalog.manufacturers["Victron Energy"]["SmartShunt 500A"]);
+  assert.deepEqual(shunt.find(m => m.number === 127508).roles, ["gateway", "sim"]);
+  assert.deepEqual(shunt.find(m => m.number === 127506).roles, ["gateway"]);
+  const solar = deviceMessages(catalog.manufacturers["Victron Energy"]["SmartSolar MPPT 100/30"]);
+  const proprietary = solar.find(m => m.number === 130900);
+  assert.deepEqual(proprietary.roles, ["gateway"]);
+  assert.match(proprietary.notes[0], /Digital Yacht/);
+  const entry = pgnDirectory([{ messages: solar }]).find(p => p.number === 130900);
+  assert.equal(entry.name, "Manufacturer-specific messages");
+  const example = deviceMessages({ specifications: { nmea2000: { gatewayPgns: [127508], receivePgns: "NA" } } });
+  assert.deepEqual(example, [{ number: 127508, roles: ["gateway"], notes: [] }]);
+  assert.deepEqual(deviceMessages({ specifications: { nmea2000: { gatewayPgns: "NA" } } }), []);
+});
+
+test("related fields never establish device support or count as gateway output", () => {
+  const device = catalog.manufacturers["Epoch Batteries"].DP12300H;
+  const messages = deviceMessages(device);
+  const related = relatedMessages(device);
+  assert.deepEqual(messages, []);
+  assert.deepEqual(related.map(m => m.number), [127506, 127508]);
+  const battery = pgnDirectory([{ messages, related }]).find(p => p.number === 127508);
+  assert.equal(battery.devices.length, 0);
+  assert.equal(battery.related.length, 1);
+});
+
 test("directory groups actual variants and keeps catalog-only numbers without guessing a definition", () => {
   const messages = deviceMessages({
     specifications: { network: { supportedPgns: [131071, 131071, "NA", -1, 0, 262144], receivePgns: "NA" } },
@@ -70,7 +96,7 @@ test("static site builds from the library, resolves under a Pages subpath and ex
   const output = join(dir, "dist");
   const files = readdirSync(output, { recursive: true });
   const devices = Object.values(catalog.manufacturers).flatMap(Object.values);
-  const pgns = pgnDirectory(devices.map(device => ({ messages: deviceMessages(device) })));
+  const pgns = pgnDirectory(devices.map(device => ({ messages: deviceMessages(device), related: relatedMessages(device) })));
   assert.equal(files.filter(path => path.endsWith(".html")).length, devices.length + pgns.length + 3);
   const directory = readFileSync(join(output, "pgns/index.html"), "utf8");
   assert.match(directory, /END OF TERMS AND CONDITIONS/);
@@ -93,9 +119,14 @@ test("static site builds from the library, resolves under a Pages subpath and ex
     assert.match(html, /template=correction\.yml&amp;model=/);
     assert.match(html, /id="specifications"/);
     const messages = deviceMessages(device);
-    assert.equal(html.includes('id="pgns"'), Boolean(messages.length));
-    for (const { number } of messages) {
-      assert.ok(html.includes(`href="../../pgns/${number}/"`), `${device.profile} → ${number}`);
+    const related = relatedMessages(device);
+    const section = html.match(/<section id="pgns"[^>]*>(.*?)<\/section>/s)?.[1];
+    assert.ok(section, device.profile);
+    assert.equal(section.includes("No verified PGN numbers"), !messages.length);
+    assert.equal(section.match(/class="role-related"/g)?.length ?? 0, related.length);
+    assert.equal(section.match(/class="pgn-row"/g)?.length ?? 0, messages.length + related.length);
+    for (const { number } of [...messages, ...related]) {
+      assert.ok(section.includes(`href="../../pgns/${number}/"`), `${device.profile} → ${number}`);
       const detail = readFileSync(join(output, `pgns/${number}/index.html`), "utf8");
       assert.ok(detail.includes(`href="../../devices/${device.profile}/#pgns"`), `${number} → ${device.profile}`);
     }

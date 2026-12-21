@@ -9,6 +9,20 @@
     "verification": "modelConfirmed"
   },
   "sources": {
+    "gx": {
+      "publisher": "Victron Energy",
+      "title": "Cerbo GX Manual — Marine MFD integration by NMEA 2000",
+      "url": "https://www.victronenergy.com/media/pg/Cerbo_GX/en/marine-mfd-integration-by-nmea-2000.html",
+      "section": "§§15.2–15.3 and 15.8.2–15.8.6: Smart IP43 120–240 V support, virtual devices, address claims and AC charger output instances.",
+      "accessed": "2026-12-21"
+    },
+    "gxData": {
+      "publisher": "Victron Energy",
+      "title": "Cerbo GX Manual — Marine MFD integration by App",
+      "url": "https://www.victronenergy.com/media/pg/Cerbo_GX/en/marine-mfd-integration-by-app.html",
+      "section": "AC charger shore power requirement and §§14.2.8, 14.3.8: battery voltage and current use Battery Status (127508). Not a model-specific command list.",
+      "accessed": "2026-12-21"
+    },
     "product": {
       "publisher": "Victron Energy",
       "title": "Smart IP43 Charger",
@@ -137,6 +151,15 @@
         "dcCurrent": {"max":5,"unit":"A"}
       }
     },
+    "nmea2000": {
+      "sourceIds": ["manual","gx","gxData"],
+      "scope": "Requires a VE.Direct connection to a Victron GX with NMEA 2000-out enabled. Monitoring and control require shore power.",
+      "gatewayPgnFields": {
+        "60928": "GX address claim for the virtual device.",
+        "127508": "GX Battery Status mapping for output voltage and current. AC chargers can report up to three output instances, numbered 0–2 by default."
+      },
+      "transmissionIntervals": "NA"
+    },
     "wireless": {
       "sourceIds": ["manual","sheet"],
       "protocol": "Bluetooth / VictronConnect, VE.Smart Networking remote sensing and synchronised charging with matching charger settings",
@@ -186,6 +209,13 @@
     }
   },
   "gaps": [
+    {
+      "field": "specifications.nmea2000.transmissionIntervals",
+      "status": "notPublished",
+      "reason": "The GX manual documents AC charger instances but no complete Smart IP43 PGN, command or rate table. Do not substitute the Skylla table.",
+      "sourceIds": ["gx","gxData"],
+      "value": "NA"
+    },
     {
       "field": "specifications.dimensions",
       "status": "unverified",

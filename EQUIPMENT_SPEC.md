@@ -140,9 +140,20 @@ device supports no messages.
       for verified numbers of unknown direction. For more detail use `transmit`
       or `receive` records with `pgn`, `data` and `rate` (Precision-9), or
       `transmittedPgnFields` / `receivedPgnFields` keyed by number (Control 1).
-      Use `specifications.ports.network.pgns.scope` for firmware restrictions.
-      Keep gateway translations separate and reserve `device.json`'s
+      Use `specifications.nmea2000.scope` (or `ports.network.pgns.scope`
+      within specifications) to explain firmware and connection requirements.
+- [ ] For gateway output, verify **both** device compatibility and the gateway's
+      message mapping. Name the gateway in `scope` and cite its manual. Use
+      `gatewayPgns` for integer lists or `gatewayPgnFields` for a map of
+      numbers to field notes. Do not put those numbers in native TX/RX lists.
+      Check the manufacturer and variant for shared proprietary PGNs; another
+      vendor's layout may use the same number. Reserve `device.json`'s
       `simulatedPGNs` for actual simulator output.
+- [ ] If the model documents a function but not its PGN numbers, keep the
+      unknown lists `"NA"`. For useful context only, `specifications.nmea2000.relatedPgnFields`
+      can map a standard PGN number to a field that describes that function.
+      Cite both the device function and the NMEA field description. These
+      references never count as support, and unrelated models need no links.
 - [ ] Mark unavailable lists or rates `"NA"` and document sources checked in
       `gaps`. Use `notApplicable` with a reason for confirmed non-native devices.
       Report what was verified and what remains unknown. Run `npm run build`

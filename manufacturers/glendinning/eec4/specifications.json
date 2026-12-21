@@ -37,6 +37,31 @@
       "evidence": "EEC4-specific installation reference linked by manufacturer; legacy configuration, not universal across engines or newer heads.",
       "accessed": "2026-12-21"
     },
+    "pgnReference": {
+      "publisher": "National Marine Electronics Association",
+      "title": "NMEA 2000 PGN Web Report",
+      "url": "https://web.nmea.org/External/WCPages/WCWebContent/webcontentpage.aspx?ContentID=189",
+      "section": "127493 field 2, transmission gear. Status information only, not an EEC-4 shift command or interface specification.",
+      "accessed": "2026-12-21"
+    },
+    "controlsCatalog": {
+      "publisher": "Glendinning Products, LLC",
+      "title": "Complete Controls Catalog",
+      "revision": "September 2019 (file name)",
+      "url": "https://www.glendinningprods.com/wp-content/uploads/2019/10/CompleteControlsCatalog-Sep19-SINGLES-sml.pdf",
+      "section": "PDF pp. 3–5, CANbus technology and EEC3/EEC4 electronic engine controls; p. 10, EEC3/EEC4 options",
+      "evidence": "Describes EEC4 basic controls and system connections but identifies no EEC4 NMEA 2000 converter or PGN table.",
+      "accessed": "2026-12-21"
+    },
+    "connectorBulletin": {
+      "publisher": "Glendinning Marine Products, Inc.",
+      "title": "Technical Bulletin — 11600-CFF, 11600-CMF, 11600-CMM, 11600-M and 11600-F",
+      "revision": "TB23_v1.0",
+      "url": "https://www.glendinningprods.com/wp-content/uploads/2017/09/EEC_-_Device_Net_Connector.v1.pdf",
+      "section": "Kit parts and connector assembly; linked under EEC-4 Documentation as Device Net Connector",
+      "evidence": "Identifies Device Net cable and connector hardware, not an NMEA 2000 protocol or gateway.",
+      "accessed": "2026-12-21"
+    },
     "operator": {
       "publisher": "Glendinning Marine Products, Inc.",
       "title": "Complete Controls Operator’s Guide",
@@ -311,6 +336,14 @@
       "nutTurns": {"min":6,"max":7,"unit":"turns"},
       "gapClaims": [{"max":2,"unit":"mm","conditions":"p. 7 text"},{"max":1.5875,"unit":"mm","original":"1/16 in","conditions":"p. 7 diagram"}]
     },
+    "nmea2000": {
+      "sourceIds": ["product","system","manual","operator","controlsCatalog","connectorBulletin","pgnReference"],
+      "scope": "The EEC-4 station CANbus links the control heads to the processor. Glendinning’s EEC-4 documents identify neither a native NMEA 2000 interface nor a gateway with verified PGNs.",
+      "gatewayPgns": "NA",
+      "relatedPgnFields": {
+        "127493": "Transmission gear status, not a shift command or a description of the EEC-4 station bus."
+      }
+    },
     "configurationV33": {
       "sourceIds": ["manual"],
       "throttleDelayAfterEngagement": {"min":0,"max":2.5,"step":0.5,"default":1,"unit":"s"},
@@ -358,6 +391,20 @@
       "status": "notPublished",
       "reason": "No complete current and power profile, driver ratings, trip curves, voltage drop, mating shell codes, bus speed, isolation, termination resistance or native NMEA 2000 support established in checked EEC4 documents.",
       "sourceIds": ["manual","system"],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.nmea2000.nativePgns",
+      "status": "notPublished",
+      "reason": "The v3.3 manual describes the station network (pp. 3–5) and engine-specific wiring (pp. 17–19). Neither CANbus nor Device Net hardware establishes native NMEA 2000 messages or rates for the 11235 series.",
+      "sourceIds": ["product","manual","operator","system","connectorBulletin"],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.nmea2000.gatewayPgns",
+      "status": "notPublished",
+      "reason": "No EEC-4 converter, firmware-specific mapping or output rates were identified. A connected engine’s monitoring gateway does not establish control-system PGNs.",
+      "sourceIds": ["product","system","manual","operator","controlsCatalog"],
       "value": "NA"
     },
     {

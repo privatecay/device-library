@@ -1,4 +1,4 @@
-import { deviceMessages, pgnName } from "./pgns.js";
+import { deviceMessages, pgnName, relatedMessages } from "./pgns.js";
 
 // Match product types, not model numbers or incidental mentions of accessories.
 const types = [
@@ -15,6 +15,7 @@ const types = [
   [/stereo/i, "Audio", "Stereo"],
   [/propulsion control|throttle control/i, "Propulsion", "Engine controls"],
   [/engine control unit/i, "Propulsion", "Engine control unit"],
+  [/engine gateway/i, "Propulsion", "Engine gateway"],
   [/diesel engine/i, "Propulsion", "Diesel engine"],
   [/battery monitor/i, "Power & charging", "Battery monitor"],
   [/solar charge/i, "Power & charging", "Solar charge controller"],
@@ -128,7 +129,8 @@ export function metadata(manufacturer, model, device) {
     [null, "Other", productType ?? functions[0] ?? "Marine equipment"];
   const messages = deviceMessages(device);
   const pgns = messages.map(message => message.number);
-  const pgnScope = specifications?.ports?.network?.pgns?.scope;
+  const pgnScope = specifications?.nmea2000?.scope ?? specifications?.ports?.network?.pgns?.scope
+    ?? specifications?.navigation?.nmea2000?.scope ?? specifications?.network?.scope;
   const { facts, voltages } = ratings(specifications, gaps);
   // Keep the printed spellings and codes. Exclude research notes (which may
   // mention unrelated products, e.g. an explicitly excluded battery variant).
@@ -142,5 +144,5 @@ export function metadata(manufacturer, model, device) {
     ]),
     ...voltages, ...Object.values(facts), ...pgns.map(n => `PGN ${n} ${pgnName(n)}`),
   ].flat().filter(v => v && v !== "NA" && typeof v !== "object").join(" ");
-  return { category, kind, voltages, pgns, pgnScope, messages, keywords, facts };
+  return { category, kind, voltages, pgns, pgnScope, messages, related: relatedMessages(device), keywords, facts };
 }

@@ -40,10 +40,13 @@ and refresh. The generated `dist/` directory can be served under any base path.
 ### NMEA 2000 PGNs
 
 Open the [PGN directory](https://privatecay.github.io/device-library/pgns/) to search by decimal or hexadecimal
-number, name, field or device. Filter by documented transmit/receive support
-or simulator output. Each `pgns/<number>/` page links back to the relevant
-devices. For example, [127508](https://privatecay.github.io/device-library/pgns/127508/) distinguishes
-the Control 1's battery voltage field from the SmartShunt simulation.
+number, name, field or device. Filter by native transmit/receive support,
+gateway translation or simulator output. Each `pgns/<number>/` page links
+back to the relevant devices. For example, [127508](https://privatecay.github.io/device-library/pgns/127508/)
+shows the Control 1's native battery voltage field and the SmartShunt's
+gateway and simulated messages separately. **Reference only** links connect a
+documented function to a related standard field when the model's PGNs are
+unknown. They are excluded from device support counts and filters.
 
 The site uses a local, reduced copy of [CANboat v10.0.0](https://github.com/canboat/canboat/tree/v10.0.0)
 ([Apache 2.0 and attribution](site/canboat-license.txt)), not the official NMEA

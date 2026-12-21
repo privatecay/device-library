@@ -24,7 +24,7 @@
       "documentNumber": "988-10984-004",
       "url": "https://www.manua.ls/simrad/precision-9/manual",
       "host": "Manua.ls mirror of 2023 manufacturer guide",
-      "section": "Precision 9: p. 1 installation, p. 2 wiring and calibration, p. 3 offsets and dimensions, p. 4 specifications and compliance",
+      "section": "Precision 9: p. 1 installation, p. 2 wiring and calibration, p. 3 offsets and dimensions, p. 4 technical specifications (NMEA 2000 Output: messages and rates) and compliance",
       "accessed": "2026-12-21"
     },
     "drawing": {
@@ -32,7 +32,7 @@
       "title": "Precision-9-asennusopas",
       "documentNumber": "988-11441-001",
       "url": "https://www.marinea.fi/files/products/Precision-9-IG-03-FI-988-11441-001.pdf",
-      "section": "Finnish manufacturer guide hosted by Marinea for 000-12607-001; pp. 5–6 dimensions and specifications",
+      "section": "Finnish manufacturer guide hosted by Marinea for 000-12607-001; pp. 5–6 dimensions and specifications, p. 6 Annetut tiedot NMEA 2000 -muodossa (output messages and rates)",
       "accessed": "2026-12-21"
     },
     "listing": {
@@ -140,13 +140,17 @@
         "suppliedTee": "000-0119-79",
         "suppliedDrop": "000-0119-86",
         "length": {"value":4500,"unit":"mm","original":"4.5 m (15 ft) including connector"},
-        "transmit": [
-          {"pgn":127250,"data":"Magnetic vessel heading","rate":{"value":20,"unit":"Hz"}},
-          {"pgn":127251,"data":"Rate of turn","rate":{"value":20,"unit":"Hz"}},
-          {"pgn":127257,"data":"Attitude: pitch and roll","rate":{"value":10,"unit":"Hz"}},
-          {"pgn":127252,"data":"Heave","rate":{"value":10,"unit":"Hz"}}
-        ],
-        "receivePgns": "NA",
+        "pgns": {
+          "sourceIds": ["guide","drawing"],
+          "scope": "The four measurement outputs and rates are listed in Precision 9 guide 988-10984-004 p. 4 and archived guide 988-11441-001 p. 6. Neither specifies a firmware version for these outputs or identifies input PGNs.",
+          "transmit": [
+            {"pgn":127250,"data":"Magnetic vessel heading","rate":{"value":20,"unit":"Hz"}},
+            {"pgn":127251,"data":"Rate of turn","rate":{"value":20,"unit":"Hz"}},
+            {"pgn":127257,"data":"Attitude: pitch and roll","rate":{"value":10,"unit":"Hz"}},
+            {"pgn":127252,"data":"Heave","rate":{"value":10,"unit":"Hz"}}
+          ],
+          "receivePgns": "NA"
+        },
         "pinout": "NA",
         "connectorClearance": "NA"
       }
@@ -190,7 +194,7 @@
     {
       "field": "specifications.ports.network",
       "status": "notPublished",
-      "reason": "Receive and warning PGNs, pinout and connector clearance are not specified in these guides.",
+      "reason": "Both guides describe the input/output port but give no receive PGN list or separate PGN numbers for status or warnings. Pinout and connector clearance are not specified.",
       "sourceIds": ["guide","drawing"],
       "value": "NA"
     },

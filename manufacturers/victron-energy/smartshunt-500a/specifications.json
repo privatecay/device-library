@@ -10,6 +10,14 @@
     "verification": "modelConfirmed"
   },
   "sources": {
+    "veKonvert": {
+      "publisher": "Digital Yacht",
+      "title": "veKonvert Gateway Quick Start Guide",
+      "revision": "V1.00",
+      "url": "https://digitalyachtamerica.com/wp-content/uploads/2023/08/veKonvert-Quick-Start-Guide-V1_00.pdf",
+      "section": "§1 lists SmartShunt 500A/50mV; §§3.3–3.4 give the SmartShunt output PGNs and auxiliary input behavior.",
+      "accessed": "2026-12-21"
+    },
     "drawing": {
       "publisher": "Victron Energy",
       "title": "Dimension Drawing - Smart Shunt 500A",
@@ -124,6 +132,15 @@
       "interfaces": ["VE.Direct","Bluetooth"],
       "includedCables": "Two cables with 1 A fuses for positive and starter battery or midpoint connections."
     },
+    "nmea2000": {
+      "sourceIds": ["sheet","veKonvert"],
+      "scope": "Digital Yacht veKonvert sends these messages from VE.Direct data. The SmartShunt has no native NMEA 2000 port.",
+      "gatewayPgnFields": {
+        "127506": "Battery DC status, including state of charge and consumed amp-hours.",
+        "127508": "Voltage and current. AUX can add a separate voltage instance or provide temperature when a temperature sensor is fitted."
+      },
+      "transmissionIntervals": "NA"
+    },
     "environment": {
       "sourceIds": ["sheet"],
       "ingress": "IP21",
@@ -131,6 +148,13 @@
     }
   },
   "gaps": [
+    {
+      "field": "specifications.nmea2000.transmissionIntervals",
+      "status": "notPublished",
+      "reason": "The gateway guide specifies messages but not per-PGN broadcast intervals.",
+      "sourceIds": ["veKonvert"],
+      "value": "NA"
+    },
     {
       "field": "specifications.dimensions.overallDepth",
       "status": "unverified",

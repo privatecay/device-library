@@ -1,0 +1,213 @@
+{
+  "identity": {
+    "manufacturer": "Yacht Devices",
+    "model": "YDEG-04",
+    "productName": "Engine Gateway YDEG-04",
+    "category": "Engine gateway",
+    "status": "published",
+    "scope": "One gateway with a choice of network connector. Both versions have the same engine harness. Engine-specific adapters are separate.",
+    "orderCodes": [
+      {"partNumber": "YDEG-04N", "description": "NMEA 2000 DeviceNet Micro Male"},
+      {"partNumber": "YDEG-04R", "description": "Raymarine SeaTalk NG female"}
+    ],
+    "applications": ["Volvo Penta", "Mercury", "MerCruiser", "BRP Rotax", "Hyundai SeasAll S270", "Yanmar 4JH-CR", "Suzuki SPC 2.0", "J1939 engines and generators"],
+    "firmware": "1.52",
+    "hardwareRevision": "NA",
+    "sourceIds": ["product", "manual", "release"]
+  },
+  "sources": {
+    "product": {
+      "publisher": "Yacht Devices",
+      "title": "Engine Gateway YDEG-04",
+      "url": "https://www.yachtd.com/products/engine_gateway.html",
+      "section": "Engine compatibility, available data, features, connector options and adapter cables. Pictures 1 and 3 show the cable assembly and connectors.",
+      "accessed": "2026-12-21"
+    },
+    "manual": {
+      "publisher": "Yacht Devices Ltd.",
+      "title": "Yacht Devices Engine Gateway YDEG-04 User Manual",
+      "documentNumber": "YDEG04-012",
+      "revision": "May 17, 2026 · firmware 1.52 · YDEG-04N and YDEG-04R",
+      "url": "https://www.yachtd.com/downloads/ydeg04.pdf",
+      "section": "pp. 2–9 package, warranty, specifications and card slot; pp. 10–15 installation and engine connections; pp. 16–39 settings, warnings, LED, updates and recording; Appendix C pp. 44–45 J1939 and pp. 46–47 NMEA 2000 (Table 2, Tx/Rx); Appendix E pp. 56–57 pinouts.",
+      "accessed": "2026-12-21"
+    },
+    "release": {
+      "publisher": "Yacht Devices",
+      "title": "Engine Gateway 1.52: Kohler Generators and Raymarine Axiom",
+      "url": "https://www.yachtd.com/news/single_phase_genset.html",
+      "section": "December 18, 2026 firmware notes on generator phase data, legacy AC status, RPM-derived running state, steering and exhaust temperature.",
+      "accessed": "2026-12-21"
+    },
+    "faq": {
+      "publisher": "Yacht Devices",
+      "title": "Frequently Asked Questions · Engine Gateway",
+      "url": "https://www.yachtd.com/faq/#ydeg",
+      "section": "Engine Gateway questions 6 and 9–11: jumper plug, SmartCraft field mapping and compatibility exceptions.",
+      "accessed": "2026-12-21"
+    },
+    "gallery": {
+      "publisher": "Yacht Devices",
+      "title": "Images of the Engine Gateway YDEG-04",
+      "url": "https://www.yachtd.com/products/engine_gateway_gallery.html",
+      "section": "Figures 2–4: YDEG-04N and YDEG-04R front photographs and YDEG-04R cable end.",
+      "accessed": "2026-12-21"
+    }
+  },
+  "views": {
+    "front": {
+      "status": "approved",
+      "asset": "images/front.svg",
+      "caption": "YDEG-04N · Micro Male",
+      "orientation": "Square to the upright case label, with the network plug at right and the engine harness coiled to the left.",
+      "referenceUrl": "https://www.yachtd.com/static/img/g/YDEG/YDEG-04N_Front_1280x960.jpg",
+      "alt": "Black cylindrical YDEG-04N with a threaded Micro Male plug and coiled cable ending in two gray Deutsch connectors.",
+      "creator": "Device library, original vector illustration",
+      "permission": "Original catalog illustration; manufacturer photos and drawings are not redistributed.",
+      "notes": "Cable routing is illustrative. Serial number and loose accessories omitted. The LED and card slot are on the cable end.",
+      "sourceIds": ["gallery", "product", "manual"]
+    },
+    "left": {"asset":"NA","status":"unverified","reason":"Cable end is shown obliquely on the R version only.","sourceIds":["gallery","manual"]},
+    "right": {"asset":"NA","status":"unverified","reason":"Connector details are documented, but no square-on assembly view.","sourceIds":["gallery","manual"]},
+    "top": {"asset":"NA","status":"unverified","reason":"No separate top view of the harness and case.","sourceIds":["gallery"]},
+    "bottom": {"asset":"NA","status":"unverified","reason":"No separate bottom view of the harness and case.","sourceIds":["gallery"]},
+    "back": {
+      "asset": "NA",
+      "status": "referenceOnly",
+      "referenceUrl": "https://www.yachtd.com/static/img/g/YDEG/YDEG-04R_Back_1280x960.jpg",
+      "reason": "The rear photograph shows the SeaTalk NG variant, not the illustrated Micro Male model.",
+      "sourceIds": ["gallery"]
+    },
+    "axonometric": {"asset":"NA","status":"unverified","reason":"The manufacturer drawing shows the R connector; no verified orthographic projection of the N assembly.","sourceIds":["product","manual"]}
+  },
+  "specifications": {
+    "dimensions": {
+      "sourceIds": ["manual"],
+      "caseLength": {"value":54,"unit":"mm","conditions":"Cylindrical case only, excluding the network connector."},
+      "caseDiameter": "NA",
+      "engineCableLength": {"value":500,"unit":"mm","conditions":"To the male Deutsch connector."},
+      "mass": {"value":0.075,"unit":"kg","original":"75 g","conditions":"Without MicroSD card."},
+      "connectedEnvelope": "NA"
+    },
+    "mounting": {
+      "sourceIds": ["manual"],
+      "location": "Inline on a powered NMEA 2000 network, not directly on a chartplotter port. Keep the LED visible and leave access to the card slot.",
+      "warning": "Isolate both networks and disconnect engine power at the breaker before mating or removing connectors. Confirm the exact engine wiring against section IV; similar plugs can have different pinouts.",
+      "panelCutout": {"status":"notApplicable","reason":"Plug-in device with no panel mounting."}
+    },
+    "environment": {
+      "sourceIds": ["manual"],
+      "operatingTemperature": {"min":-20,"max":55,"unit":"°C"},
+      "ingress": "NA",
+      "limits": "Dry location only. Avoid rain, spray and immersion. Remove the card and seal the slot when not in use.",
+      "compliance": ["NMEA 2000 certified", "Manufacturer declaration of EMC Directive 2014/30/EU compliance"]
+    },
+    "electrical": {
+      "sourceIds": ["manual"],
+      "supply": {"min":10,"max":30,"unit":"V","conditions":"DC over NMEA 2000"},
+      "averageCurrent": {"value":0.038,"unit":"A","original":"38 mA","conditions":"Network side, powering the main processor."},
+      "networkLoad": {"value":1,"unit":"LEN"},
+      "engineInterface": {
+        "supply": {"min":10,"max":30,"unit":"V","conditions":"Separate DC supply from the engine network, required for the CAN interface."},
+        "averageCurrent": {"value":0.013,"unit":"A","original":"13 mA"}
+      },
+      "isolation": {"value":2500,"unit":"V","original":"2500 VRMS","conditions":"Galvanic isolation between engine and NMEA 2000 networks."},
+      "reversePolarityProtection": true,
+      "inrushCurrent": "NA",
+      "branchProtection": "NA"
+    },
+    "ports": {
+      "sourceIds": ["manual", "product", "gallery"],
+      "count": 4,
+      "network": {
+        "function": "One integral bidirectional NMEA 2000 connector and network power input. Screen is not connected internally.",
+        "microMale": {
+          "model": "YDEG-04N",
+          "connector": "5-pin DeviceNet Micro Male, direct to backbone or via drop cable.",
+          "maximumDrop": {"max":6000,"unit":"mm","original":"up to 6 meters"},
+          "adapter": "For a longer SeaTalk NG connection use this version with a drop cable and A06075 or A06078 adapter."
+        },
+        "seaTalkNg": {
+          "model": "YDEG-04R",
+          "connector": "6-position SeaTalk NG female, directly to a white backbone socket only. No spur cable."
+        },
+        "pinout": "See Appendix E, figure 1, device mating faces with key at bottom. The connector layouts differ."
+      },
+      "engineMale": {"connector":"Deutsch DT04-6P","orientation":"Mating face, latch up: pins 1–3 down the right, 6–4 down the left."},
+      "engineFemale": {"connector":"Deutsch DT06-6S","orientation":"Mating face, latch up: pins 1–3 down the left, 6–4 down the right."},
+      "engineHarness": {
+        "function": "Both Deutsch ends share one integral Y cable. Only CAN1 connects to the gateway electronics.",
+        "pins": ["CAN1 low, green or blue", "CAN2 low, brown", "CAN1 high, yellow", "Ground, black", "CAN2 high, white", "Positive supply, red"],
+        "jumper": "For Volvo Multilink only. The supplied plug bridges 1 to 2 and 3 to 5. It is not a CAN terminator."
+      },
+      "cardSlot": {
+        "location": "Cable end, beside the red/green status LED.",
+        "format": "Push-push MicroSD, FAT12, FAT16 or FAT32; no exFAT or NTFS.",
+        "purpose": "YDEG.TXT settings, firmware updates and diagnostic recording of engine traffic."
+      }
+    },
+    "engineNetwork": {
+      "sourceIds": ["manual", "product", "faq", "release"],
+      "factoryMode": "Listens only on the engine side. J1939 and MDI enabled. Requests, protocol handshakes and message forwarding can change this behavior.",
+      "canSpeed": {"values":[250,500],"default":250,"unit":"kbit/s","conditions":"Restart after changing speed. The manual also lists 50 and 125 kbit/s as experimental."},
+      "limits": {"engines":8,"transmissions":8,"batteries":8,"fuelTanks":10,"calibrationPointsPerTank":12},
+      "instances": "For engines on a shared bus, source addresses 0 and 1 map to instances 0 and 1 by default. Separate engine networks need separate gateways.",
+      "connections": {
+        "volvoPenta": "Check EVC generation and connection point in Table 1. Many installations use Multilink or the EVC tachometer Y connection.",
+        "smartCraft": "Mercury or MerCruiser SmartCraft 2.0 CAN-P via a 10-pin adapter. ECM555 is excluded.",
+        "hyundaiSeasAllS270": "EOI module service tool connector with a custom adapter, PROTOCOLS=HYUNDAI and ENGINE_CAN_SPEED=500 (Table 1, p. 14).",
+        "brpRotax": "BRP CAN adapter to the six-pin DLC, typically 500 kbit/s. Some older engines use 250 kbit/s.",
+        "generators": "Examples include Cummins Onan with NIM, Kohler and Northern Lights. Display class and configuration depend on the generator and display."
+      },
+      "forwarding": "Optional pass-through lists accept up to 20 PGNs per direction. Forwarding a frame does not imply that the gateway decodes it."
+    },
+    "nmea2000": {
+      "sourceIds": ["manual", "release", "faq", "product"],
+      "scope": "YDEG-04N and YDEG-04R, firmware 1.52 (YDEG04-012, Appendix C, Table 2). The gateway sends its own network messages (Transmits) and translated data (Via gateway). Available fields depend on the engine or generator, sensors and settings. Received messages include optional sensor inputs. This list excludes raw pass-through and engine-side J1939 numbers.",
+      "transmitPgns": [59392, 60928, 126208, 126464, 126993, 126996, 126998],
+      "receivePgns": [59392, 59904, 60160, 60416, 60928, 65240, 126208, 130312, 130314, 130316],
+      "receivedPgnFields": {
+        "126208": "Device and system instance, installation descriptions 1 and 2.",
+        "130312": "Optional temperature input for engine oil, coolant or transmission oil.",
+        "130314": "Optional pressure input for boost, fuel, engine oil, coolant or transmission oil.",
+        "130316": "Optional extended-range temperature input for engine oil, coolant or transmission oil."
+      },
+      "gatewayPgnFields": {
+        "127245": "Rudder angle from SmartCraft or Volvo Penta EVC steering data.",
+        "127488": "Engine speed, boost pressure and tilt/trim.",
+        "127489": "Engine hours, temperatures, pressures, alternator potential, fuel rate, load, torque and status flags.",
+        "127493": "Gear, transmission oil pressure and temperature, and transmission warnings.",
+        "127497": "Engine trip fuel consumption.",
+        "127504": "Legacy AC output status retained for older instruments (deprecated).",
+        "127505": "Fuel tank level and configured capacity.",
+        "127508": "Battery status. Voltage source defaults to keyswitch; charging or power input can be selected.",
+        "127514": "Generator status. Firmware 1.52 can infer running or stopped from RPM if the generator omits its state.",
+        "127744": "Phase A AC power and current. Also used for available current and active power without individual phase data.",
+        "127745": "Phase B AC power and current.",
+        "127746": "Phase C AC power and current.",
+        "127747": "Phase A AC voltage and frequency. Also used for averages without individual phase data.",
+        "127748": "Phase B AC voltage and frequency.",
+        "127749": "Phase C AC voltage and frequency.",
+        "128259": "Volcano multisensor speed through water; enable with WATER_SPEED_CORRECTION.",
+        "128267": "Volcano multisensor depth and transducer offset; enable with WATER_DEPTH_OFFSET.",
+        "130316": "Exhaust gas, configured intake manifold temperature or Volcano multisensor sea temperature."
+      },
+      "deviceClass": "Default 50/160 (Propulsion/Engine Controller). GENSET_N2K_CLASS=ON selects 35/180 (Electrical Generation/Engine Gateway).",
+      "updateRates": "NA"
+    },
+    "package": {
+      "sourceIds": ["manual", "product"],
+      "included": ["Gateway with integral Y harness", "User manual", "Six-pin Deutsch jumper plug", "Six MicroSD slot sealing stickers"],
+      "optional": ["Engine-specific adapters", "Network adapter or drop cable where applicable", "MicroSD card"],
+      "warranty": {"value":2,"unit":"years","conditions":"From purchase, subject to manual p. 5. Repair or replacement excludes installation, configuration and return shipping."},
+      "maintenance": "No periodic maintenance. Do not open the sealed case."
+    }
+  },
+  "gaps": [
+    {"field":"identity.hardwareRevision","status":"unverified","reason":"The manual covers both connector codes by firmware, without identifying hardware revisions.","sourceIds":["manual","gallery"]},
+    {"field":"specifications.dimensions","status":"notPublished","value":"NA","reason":"No case diameter, mated length, cable bend radius or card service clearance in the product drawing or specification table.","sourceIds":["manual","product"]},
+    {"field":"specifications.environment.ingress","status":"notPublished","value":"NA","reason":"Dry installation is required; no IP rating is given.","sourceIds":["manual","product"]},
+    {"field":"specifications.electrical","status":"notPublished","value":"NA","reason":"The manual lists average currents, not inrush or branch protection ratings.","sourceIds":["manual"]},
+    {"field":"specifications.nmea2000.updateRates","status":"notPublished","value":"NA","reason":"The message table, SmartCraft mapping and firmware notes do not specify per-PGN transmission intervals.","sourceIds":["manual","faq","release"]}
+  ]
+}

@@ -22,7 +22,7 @@
       "title": "Simrad NSS evo3S Asennusohje",
       "documentNumber": "988-12578-001",
       "url": "https://www.marinea.fi/files/products/NSS-Evo3S-asennusohje001586400-1598289525.pdf",
-      "section": "Page 45, Mittapiirustukset, 12 tuuman yksikkö: 12-inch front and side drawings, Finnish installation manual hosted by Marinea.",
+      "section": "2020 Finnish installation manual hosted by Marinea. Page 39 NMEA 2000 waypoint settings, p. 43 Micro-C port and 12-inch model, p. 45 Mittapiirustukset, 12 tuuman yksikkö (front and side drawings), pp. 46–48 Tuetut tiedot: NMEA 2000 PGN (vastaanotto, receive) and p. 48 (lähetys, transmit).",
       "accessed": "2026-12-21"
     },
     "controls": {
@@ -70,9 +70,30 @@
       "overallDepth": "NA",
       "gimbalWidth": {"value":377.1,"unit":"mm","conditions":"Including side knobs."},
       "gimbalHeight": {"value":240.6,"unit":"mm","conditions":"Display upright on bracket."}
+    },
+    "nmea2000": {
+      "sourceIds": ["installation"],
+      "scope": "Native display PGNs from NSS evo3S installation manual 988-12578-001, pp. 46–48, covering the 12-inch unit. Repeated numbers counted once per direction. PGN 130585 ends the receive list on p. 48, before the transmit heading. No firmware version is specified for this table.",
+      "waypointTransfer": "Send and receive are separately configurable. A single waypoint can be sent or received when it is created (p. 39).",
+      "receivePgns": [59392,59904,60160,60416,60928,65240,126208,126992,126996,126998,127233,127237,127245,127250,127251,127252,127257,127258,127488,127489,127493,127500,127501,127503,127504,127505,127506,127507,127508,127509,128259,128267,128275,129025,129026,129029,129033,129038,129039,129040,129041,129283,129284,129539,129540,129545,129549,129551,129793,129794,129798,129801,129802,129808,129809,129810,130060,130074,130306,130310,130311,130312,130313,130314,130316,130569,130570,130571,130572,130573,130574,130576,130577,130578,130579,130580,130581,130582,130583,130584,130585],
+      "transmitPgns": [60160,60416,126208,126992,126993,126996,127237,127250,127258,127502,128259,128267,128275,129025,129026,129029,129283,129284,129285,129539,129540,130074,130306,130310,130311,130312,130577,130578],
+      "transmissionIntervals": "NA"
     }
   },
   "gaps": [
+    {
+      "field": "specifications.nmea2000.transmissionIntervals",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "The supported data table does not specify per-PGN transmission intervals.",
+      "sourceIds": ["installation"]
+    },
+    {
+      "field": "specifications.nmea2000.receivePgns",
+      "status": "unverified",
+      "reason": "Page 47 gives conflicting descriptions for 129540 (AIS Class B extended position or GNSS satellites in view), 129794 (AIS aids to navigation or Class A static and voyage data) and 129801 (cross-track error or AIS addressed safety message). The numbers and receive direction are explicit; field interpretations remain unverified.",
+      "sourceIds": ["installation"]
+    },
     {
       "field": "specifications.dimensions",
       "status": "unverified",

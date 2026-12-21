@@ -20,15 +20,43 @@
     "ra770": {
       "publisher": "Garmin",
       "title": "Fusion Apollo MS-RA770 Owner’s Manual",
+      "revision": "GUID-AA746CCF-6D74-481B-AE87-1EA928679A4A v11, January 2025",
       "url": "https://www8.garmin.com/manuals/webhelp/GUID-AA746CCF-6D74-481B-AE87-1EA928679A4A/EN-US/Fusion_RA770_OM_EN-US.pdf",
-      "section": "Appendix: specifications and dimension drawings",
+      "section": "pp. 8, 29–30 automatic volume and speed sources; pp. 38–39 NMEA 2000 Remote Control and Display and NMEA 2000 Information; appendix: specifications and dimension drawings",
+      "evidence": "The stereo uses the selected speed input. The PGN display reference and supported PGN lookup apply to the connected NRX remote.",
+      "accessed": "2026-12-21"
+    },
+    "ra770V8": {
+      "publisher": "Garmin (archived by Manua.ls)",
+      "title": "Fusion Apollo MS-RA770 Owner’s Manual",
+      "revision": "GUID-AA746CCF-6D74-481B-AE87-1EA928679A4A v8, July 2022",
+      "url": "https://www.manua.ls/fusion/ms-ra770/manual?p=40",
+      "section": "pp. 25–26, 34–35 (viewer pages 31–32, 40–41); revision on viewer page 48",
+      "evidence": "This earlier edition describes Speed vs Volume and Fusion-Link control on NMEA 2000, but describes network data display on the remote without a stereo PGN table.",
+      "accessed": "2026-12-21"
+    },
+    "ra770Software": {
+      "publisher": "Garmin",
+      "title": "Fusion Apollo RA770 Updates & Downloads",
+      "revision": "6.90.225, April 1, 2026",
+      "url": "https://www8.garmin.com/support/download_details.jsp?id=15678",
+      "section": "Change History, versions 5.00 through 6.90, especially 5.10 to 5.40",
+      "evidence": "Garmin links this release to 010-01905-00 and records the addition of NMEA 2000 Speed vs Volume in 5.40 without specifying PGN numbers.",
+      "accessed": "2026-12-21"
+    },
+    "pgnReference": {
+      "publisher": "National Marine Electronics Association",
+      "title": "NMEA 2000 PGN Web Report",
+      "url": "https://web.nmea.org/External/WCPages/WCWebContent/webcontentpage.aspx?ContentID=189",
+      "section": "127488, 128259, 129026 and 130306 field descriptions. For comparison with Garmin's speed source names only, not evidence of stereo reception.",
       "accessed": "2026-12-21"
     },
     "ra770Install": {
       "publisher": "Garmin",
       "title": "Fusion Apollo MS-RA770 Installation Instructions",
+      "revision": "GUID-21C6C2B1-A013-4F54-8201-0015D54B9856 v7, July 2022",
       "url": "https://static.garmin.com/pumac/Fusion_RA770_Install_EN-US.pdf",
-      "section": "Mounting, port identification, power and speaker harnesses, fuses and network diagrams",
+      "section": "Mounting, port identification, power and speaker harnesses, fuses and network diagrams, especially p. 13 NMEA 2000 System Wiring Diagram",
       "accessed": "2026-12-21"
     },
     "product": {
@@ -167,8 +195,21 @@
       "networkPower": "Do not enable NRX power on a separately powered backbone without isolation.",
       "bluetoothRange": {"max":10000,"unit":"mm","original":"10 m"},
       "antRange": {"max":3000,"unit":"mm","original":"3 m"},
-      "updates": "Garmin Audio over the air or USB",
-      "pgns": "NA"
+      "updates": "Garmin Audio over the air or USB"
+    },
+    "nmea2000": {
+      "sourceIds": ["ra770","ra770Install","ra770V8","ra770Software","product","pgnReference"],
+      "scope": "The MS-RA770 supports NMEA 2000 remote control and added speed-based volume adjustment in firmware 5.40.",
+      "speedSources": "Select engine RPM (averaged across supported engines), speed over ground, speed through water or wind speed from a compatible network source.",
+      "relatedPgnFields": {
+        "127488": "Engine RPM",
+        "128259": "Speed through water",
+        "129026": "Speed over ground",
+        "130306": "Wind speed"
+      },
+      "transmitPgns": "NA",
+      "receivePgns": "NA",
+      "pgnUpdateRates": "NA"
     },
     "environment": {
       "sourceIds": ["ra770","product"],
@@ -188,8 +229,29 @@
     {
       "field": "specifications.communication",
       "status": "unverified",
-      "reason": "Exact firmware, PGNs and update rates not verified.",
-      "sourceIds": ["guide","ra770Install"]
+      "reason": "The firmware version installed on an individual stereo must be checked separately.",
+      "sourceIds": ["guide","ra770Install","ra770Software"]
+    },
+    {
+      "field": "specifications.nmea2000.transmitPgns",
+      "status": "notPublished",
+      "reason": "The checked MS-RA770 manuals and firmware history do not identify PGNs transmitted by the stereo.",
+      "sourceIds": ["ra770","ra770V8","ra770Install","ra770Software"],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.nmea2000.receivePgns",
+      "status": "notPublished",
+      "reason": "Garmin names speed inputs and control functions without assigning receive PGN numbers. The navigation PGN reference is for the NRX remote, not the stereo.",
+      "sourceIds": ["ra770","ra770V8","ra770Install","ra770Software","product"],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.nmea2000.pgnUpdateRates",
+      "status": "notPublished",
+      "reason": "No stereo PGN intervals are specified in the checked manuals or change history.",
+      "sourceIds": ["ra770","ra770V8","ra770Install","ra770Software"],
+      "value": "NA"
     },
     {"field":"views","status":"unverified","reason":"No verified illustrations for the secondary views.","sourceIds":["product"]}
   ]

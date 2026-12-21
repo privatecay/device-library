@@ -46,6 +46,48 @@
       "section": "pp. 1–3 master ratings and electrical limits; 4 mechanical outline; 5 charging; 6 BMS and runtime; 7–8 wiring; 9 compliance and revision history",
       "evidence": "Explicit DP12300H master ratings and revision history, replacing spec V00 and DP manual V06."
     },
+    "pgnReference": {
+      "publisher": "National Marine Electronics Association",
+      "title": "NMEA 2000 PGN Web Report",
+      "url": "https://web.nmea.org/External/WCPages/WCWebContent/webcontentpage.aspx?ContentID=189",
+      "section": "127506 and 127508 field descriptions. For comparison with battery readings only, not evidence of communications box output.",
+      "accessed": "2026-12-21"
+    },
+    "proBox": {
+      "publisher": "Epoch Batteries",
+      "title": "Epoch Pro Series Communications Box - Battery Data Hub",
+      "url": "https://www.epochbatteries.com/products/epoch-pro-series-communications-box",
+      "accessed": "2026-12-21",
+      "section": "Route data to marine displays with NMEA-2000; Compatibility note; Technical specifications",
+      "evidence": "SKU Pro-Communication-Box bridges Pro Series battery status to compatible marine displays. Epoch specifies NMEA 2000 on the box, not individual PGNs."
+    },
+    "archivedProBox": {
+      "publisher": "Epoch Batteries",
+      "title": "Epoch Pro Series Communications Box - Battery Data Hub",
+      "revision": "Archived 2026-08-16",
+      "url": "https://web.archive.org/web/20260816104934id_/https://www.epochbatteries.com/products/epoch-pro-series-communications-box",
+      "accessed": "2026-12-21",
+      "section": "Technical specifications, General and Communication; FAQs",
+      "evidence": "The same Pro-Communication-Box SKU lists NMEA-2000 marine support without a message table."
+    },
+    "dpManualV06": {
+      "publisher": "Epoch Batteries",
+      "title": "DP Series User Manual",
+      "revision": "V06, superseded",
+      "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_DP_Series_User_Manual-V06_0422-new.pdf?v=1723136774",
+      "accessed": "2026-12-21",
+      "section": "pp. 14–15 model table and §3.3.2; pp. 19–20 §4.5 Battery communication",
+      "evidence": "Includes DP12300H and describes CAN Link ports and external communication, without NMEA 2000 mappings."
+    },
+    "dpSpecV00": {
+      "publisher": "Epoch Batteries",
+      "title": "LiFePO4 Battery Specification — DP12300H",
+      "revision": "V00, superseded",
+      "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/DP12300H_Product_Specification.pdf?v=1723136733",
+      "accessed": "2026-12-21",
+      "section": "p. 2, item 2.14 Communication",
+      "evidence": "Earlier DP12300H specification lists Bluetooth and CAN/RS485, not a marine message table. Not used for current port assignments."
+    },
     "quick": {
       "publisher": "Epoch Batteries",
       "title": "DP12300H Quick Spec Sheet",
@@ -333,6 +375,15 @@
       "appNaming": "The product page also calls the app Epoch Batteries. Verify the appropriate app and features for the production revision.",
       "interfaceDetails": "NA"
     },
+    "nmea2000": {
+      "sourceIds": ["manual","product","proBox","archivedProBox","dpManualV06","dpSpecV00","pgnReference"],
+      "scope": "The DP12300H sends battery status to compatible NMEA 2000 displays through the Epoch Pro Series Communications Box (Pro-Communication-Box) on the master battery’s Link in port. Epoch does not list the box’s PGNs or update rates.",
+      "gatewayPgns": "NA",
+      "relatedPgnFields": {
+        "127506": "Battery state of charge",
+        "127508": "Battery voltage, current and temperature"
+      }
+    },
     "compliance": {
       "sourceIds": ["certificate","manual","data"],
       "certificate": "Intertek report 100013164AHM-001, control 5025601, ANSI/CAN/UL 1973:2022 Ed. 3, Batteries for Use in Stationary and Motive Auxiliary Power Applications. Not evidence of marine ignition protection.",
@@ -447,8 +498,21 @@
     {
       "field": "specifications.communications.interfaceDetails",
       "status": "notPublished",
-      "reason": "No verified CAN pinout, speed, termination, isolation, bus power, message map, gateway PGNs/LEN, Bluetooth band/version, range or measurement accuracy in checked model documents.",
+      "reason": "No verified CAN pinout, speed, termination, isolation, bus power, message map, gateway LEN, Bluetooth band/version, range or measurement accuracy in checked model documents.",
       "sourceIds": ["manual","data","product"],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.nmea2000.nativePgns",
+      "status": "notApplicable",
+      "reason": "The documented battery ports carry CAN. The optional communications box provides the NMEA 2000 interface (DP12300H V01, p. 20).",
+      "sourceIds": ["manual","product","proBox"]
+    },
+    {
+      "field": "specifications.nmea2000.gatewayPgns",
+      "status": "notPublished",
+      "reason": "Neither the current nor archived box listing or battery documents specify PGN numbers, fields, rates or firmware coverage. App readings do not establish gateway output.",
+      "sourceIds": ["proBox","archivedProBox","manual","data","dpManualV06","dpSpecV00"],
       "value": "NA"
     },
     {

@@ -250,7 +250,8 @@ h3 { font-size: 1.21rem; line-height: 1.23; letter-spacing: -.03em; margin: .24r
 .pgn-row .visual img { width: 100%; height: 100%; filter: none; }
 .roles { display: flex; gap: .4rem; flex-wrap: wrap; }
 .roles span { font-size: .78rem; font-weight: 600; padding: .23rem .55rem; border-radius: 5px; color: var(--accent); background: var(--tint); }
-.roles .role-rx { color: var(--ink); background: var(--wash); }
+.roles .role-rx, .roles .role-related { color: var(--ink); background: var(--wash); }
+.roles .role-gateway { background: none; border: 1px solid var(--accent); }
 .roles .role-sim { color: var(--muted); background: none; border: 1px dashed var(--muted); }
 .pgn-detail h1 { margin: .5rem 0; font-size: clamp(1.8rem,3vw,2.35rem); overflow-wrap: anywhere; }
 .pgn-detail section { margin-top: 1.8rem; }

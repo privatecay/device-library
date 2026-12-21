@@ -9,6 +9,27 @@
     "hardwareRevision": "NA"
   },
   "sources": {
+    "gx": {
+      "publisher": "Victron Energy",
+      "title": "Cerbo GX Manual — Marine MFD integration by NMEA 2000",
+      "url": "https://www.victronenergy.com/media/pg/Cerbo_GX/en/marine-mfd-integration-by-nmea-2000.html",
+      "section": "§§15.2–15.3 and 15.8.2–15.8.6: Orion XS support, virtual devices, address claims and output/input voltage and current instances.",
+      "accessed": "2026-12-21"
+    },
+    "gxData": {
+      "publisher": "Victron Energy",
+      "title": "Cerbo GX Manual — Generic and supported PGNs",
+      "url": "https://www.victronenergy.com/media/pg/Cerbo_GX/en/marine-mfd-integration-by-app.html",
+      "section": "§§14.2.8 and 14.3.8 map battery voltage and current to Battery Status (127508). This is not a per-model command list.",
+      "accessed": "2026-12-21"
+    },
+    "venus370": {
+      "publisher": "Victron Energy",
+      "title": "Introducing Venus OS 3.70",
+      "url": "https://www.victronenergy.com/blog/2026/02/25/introducing-venus-os-3-70",
+      "section": "25 February 2026 release announcement: Orion XS added to NMEA 2000-out.",
+      "accessed": "2026-12-21"
+    },
     "product": {
       "publisher": "Victron Energy",
       "title": "Orion XS DC-DC battery chargers",
@@ -141,6 +162,15 @@
       },
       "veDirect": "GX / DVCC requires Orion firmware ≥1.03 and GX Venus OS ≥3.20."
     },
+    "nmea2000": {
+      "sourceIds": ["manual","gx","gxData","venus370"],
+      "scope": "The Orion XS connects via VE.Direct. Victron added gateway support in Venus OS 3.70. Enable NMEA 2000-out on the GX device.",
+      "gatewayPgnFields": {
+        "60928": "GX address claim for the virtual device.",
+        "127508": "GX Battery Status mapping for battery-side voltage and current. The Orion XS defaults to output instance 0 and input instance 1."
+      },
+      "transmissionIntervals": "NA"
+    },
     "wireless": {
       "sourceIds": ["manual"],
       "protocol": "Bluetooth Smart / VictronConnect; VE.Smart Networking receives voltage, temperature and current sense, not synchronised charging.",
@@ -176,6 +206,13 @@
     }
   },
   "gaps": [
+    {
+      "field": "specifications.nmea2000.transmissionIntervals",
+      "status": "notPublished",
+      "reason": "Victron documents GX data and instances, not a complete Orion XS PGN, command or rate table.",
+      "sourceIds": ["gx","gxData"],
+      "value": "NA"
+    },
     {
       "field": "identity.hardwareRevision",
       "status": "unverified",

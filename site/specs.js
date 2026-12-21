@@ -30,6 +30,11 @@ const names = {
   sku: "SKU", mpn: "MPN", gtin12: "GTIN-12", veDirect: "VE.Direct", wifi: "Wi-Fi",
   nmea2000: "NMEA 2000", proGrade: "ProGrade", pgn: "PGN", pgns: "Native PGNs",
   transmittedPgnFields: "Native transmit PGN fields", transmit: "Native transmit PGNs",
+  receivedPgnFields: "Native receive PGN fields", receive: "Native receive PGNs",
+  gatewayPgns: "PGNs via gateway", gatewayPgnFields: "PGN fields via gateway",
+  relatedPgnFields: "Related PGN fields (reference only, support unverified)",
+  pgnFields: "PGN fields", pgnUpdateRates: "PGN update rates", nativePgns: "Native PGNs",
+  supportedPgns: "Native PGNs (direction unspecified)",
   transmitPgns: "Native transmit PGNs", receivePgns: "Native receive PGNs",
   simulatedPGNs: "Simulated PGNs", status: "Catalog status",
   notPublished: "Not published", notApplicable: "Not applicable", modelConfirmed: "Model confirmed"
@@ -107,7 +112,7 @@ function fields(record, sources, parent = "") {
   const { sourceIds, ...items } = record;
   const rows = Object.entries(items).map(([key, value]) => {
     const item = Array.isArray(value) ? value[0] : value;
-    const isPgn = pgnFields.test(parent) && validPgn(Number(key));
+    const isPgn = (pgnFields.test(parent) || parent === "relatedPgnFields") && validPgn(Number(key));
     return row(label(key), render(value, sources, key), typeof item === "object" && !item.unit, isPgn);
   }).join("");
   const refs = citations(sourceIds, sources);

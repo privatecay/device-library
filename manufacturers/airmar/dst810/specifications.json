@@ -30,7 +30,43 @@
       "documentNumber": "DST810",
       "revision": "rI, 02/11/26",
       "url": "https://www.airmarweb.com/uploads/brochures/DST810.pdf",
-      "section": "Page 4, Dimensions, P617V Plastic only. The 2021 guide identifies this same housing. Only its flange, nut and stem dimensions are used, not the later insert, wheel or assembly envelope.",
+      "section": "Page 4, Dimensions, P617V Plastic only. The 2021 guide identifies this same housing. Only its flange, nut and stem dimensions are used, not the later insert, wheel or assembly envelope. The Gen2 PGN table is for comparison only.",
+      "accessed": "2026-12-21"
+    },
+    "originalBrochure": {
+      "publisher": "Airmar Technology Corporation",
+      "title": "DST810 Smart™ Multisensor",
+      "documentNumber": "DST810",
+      "revision": "rD, 04/15/20",
+      "host": "SVB archive",
+      "url": "https://www.svb24.com/media/snr/515952/pdf/brochure_2020-11-11_11-45-32_a4e452104b69e99eb90095b6d6a12259.pdf",
+      "section": "Pages 1–3, original 5 Hz speed output, CAST settings, Data Update Rate and network diagram; p. 4, Data Output Protocol, NMEA 2000 Supported PGNs and P617V plastic housing.",
+      "evidence": "Spring 2020 model, before the Gen2 paddlewheel. The table prints “600928” for ISO Address Claim; NMEA identifies that message as 060928. The two 126464 rows describe list contents, not opposite traffic directions.",
+      "accessed": "2026-12-21"
+    },
+    "launch": {
+      "publisher": "Airmar Technology Corporation",
+      "title": "Airmar Introduces Breakthrough Bluetooth® Enabled Multisensor",
+      "revision": "04/24/20",
+      "url": "https://www.airmarweb.com/uploads/PressRelease/AIRMAR-Introduces-DST810-Smart-Multisensor.pdf",
+      "section": "Pages 1–2, original DST810 heel and trim, CAST configuration, NMEA 2000 delivery and 5 Hz speed through water; distinct depth/temperature-only option.",
+      "accessed": "2026-12-21"
+    },
+    "gen2Introduction": {
+      "publisher": "Airmar Technology Corporation",
+      "title": "DST810 Smart™ Multisensor with Gen2 Paddlewheel",
+      "documentNumber": "DST810",
+      "revision": "rG, 06/01/22",
+      "url": "https://assets-7484b3de52.cdn.insitecloud.net/720df0b88f8afbb/DST810.pdf",
+      "section": "Page 1, Gen2 paddlewheel new for 2022; p. 4, expanded PGN table. Used to distinguish generations, not to assign additional PGNs to the 2020 model.",
+      "accessed": "2026-12-21"
+    },
+    "pgnReport": {
+      "publisher": "National Marine Electronics Association",
+      "title": "NMEA 2000® PGN Web Report",
+      "revision": "3.002",
+      "url": "https://web.nmea.org/External/WCPages/WCWebContent/webcontentpage.aspx?ContentID=189",
+      "section": "PDF pp. 2 and 6, 060928 ISO Address Claim and 126464 Transmit/Received PGN List group functions. Identifier and terminology only; model support comes from Airmar rD.",
       "accessed": "2026-12-21"
     }
   },
@@ -79,6 +115,27 @@
     }
   },
   "specifications": {
+    "nmea2000": {
+      "sourceIds": ["originalBrochure", "launch", "pgnReport", "gen2Introduction"],
+      "scope": "These outputs and supported management messages apply to the original 2020 DST810 with paddlewheel, not the 2022 Gen2 revision.",
+      "transmitPgns": [127257, 128259, 128267, 128275, 130310, 130311, 130312],
+      "receivePgns": "NA",
+      "supportedPgns": [59392, 60928, 126208, 126464, 126996],
+      "pgnFields": {
+        "126208": "Acknowledge group function.",
+        "126464": "Transmit PGN list and received PGN list."
+      },
+      "transmit": [
+        {"pgn": 127257, "data": "Attitude: heel and trim", "rate": {"value": 10, "unit": "Hz"}},
+        {"pgn": 128259, "data": "Speed through water", "rate": {"value": 5, "unit": "Hz"}},
+        {"pgn": 128267, "data": "Water depth with transducer offset", "rate": {"value": 1, "unit": "Hz"}},
+        {"pgn": 128275, "data": "Distance log", "rate": "NA"},
+        {"pgn": 130310, "data": "Water temperature", "rate": "NA"},
+        {"pgn": 130311, "data": "Water temperature", "rate": "NA"},
+        {"pgn": 130312, "data": "Water temperature", "rate": "NA"}
+      ],
+      "configuration": "Rates are Airmar’s published data update rates. CAST can enable or disable PGNs and adjust offsets and output rates; the sensor stores the settings."
+    },
     "dimensions": {
       "flangeDiameter": {
         "value": 75, "unit": "mm", "original": "Ø 75 mm (2.94\")",
@@ -146,6 +203,20 @@
     }
   },
   "gaps": [
+    {
+      "field": "specifications.nmea2000.receivePgns",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "The original brochure lists measurement outputs but does not separate management messages by direction or provide an input table. The later Gen2 tables do not establish support for additional standard or proprietary PGNs on the original sensor.",
+      "sourceIds": ["originalBrochure", "installation", "launch", "gen2Introduction", "housing"]
+    },
+    {
+      "field": "specifications.nmea2000.transmit",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "No distance-log or water-temperature intervals are given. The original data update rates do not establish fixed PGN transmission intervals for every CAST configuration.",
+      "sourceIds": ["originalBrochure", "launch", "installation"]
+    },
     {
       "field": "specifications.dimensions.overallLength",
       "status": "unverified",
