@@ -4,6 +4,7 @@ import { extname } from "node:path";
 
 const root = new URL("../dist/", import.meta.url);
 const types = {
+  ".json": "application/json",
   ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css",
   ".svg": "image/svg+xml", ".webp": "image/webp", ".png": "image/png", ".jpg": "image/jpeg",
 };

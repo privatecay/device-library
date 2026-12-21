@@ -4,7 +4,7 @@ import { execFileSync } from "node:child_process";
 import { cpSync, existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
-import { catalog } from "./index.js";
+import { catalog, simulations } from "./index.js";
 import { matches, matchesPgn, selection } from "./site/shared.js";
 import { deviceMessages, pgnDirectory, relatedMessages } from "./site/pgns.js";
 
@@ -92,10 +92,31 @@ test("static site builds from the library, resolves under a Pages subpath and ex
     });
   }
   writeFileSync(join(dir, "manufacturers/epoch/dp12300h/quote.local.json"), '{"privatePrice": 123}');
-  execFileSync(process.execPath, ["scripts/build-site.js"], { cwd: dir });
+  const revision = "a".repeat(40);
+  execFileSync(process.execPath, ["scripts/build-site.js"], { cwd: dir, env: { ...process.env, GITHUB_SHA: revision } });
   const output = join(dir, "dist");
   const files = readdirSync(output, { recursive: true });
   const devices = Object.values(catalog.manufacturers).flatMap(Object.values);
+  const raw = readFileSync(join(output, "lab-catalog.json"), "utf8");
+  assert.ok(!/privatePrice|referenceUrl|quote\.local/.test(raw));
+  const feed = JSON.parse(raw);
+  assert.equal(feed.version, 1);
+  assert.equal(feed.revision, revision);
+  assert.equal(feed.devices.length, devices.length);
+  for (const item of feed.devices) {
+    assert.ok(!Object.hasOwn(item, "sources"));
+    const device = catalog.manufacturers[item.manufacturer][item.model];
+    assert.equal(item.profile, device.profile);
+    assert.deepEqual(item.specifications, device.specifications);
+    assert.deepEqual(item.simulation, simulations[item.profile] ?? null);
+    const approved = Object.entries(device.views ?? {}).filter(([, view]) => view.status === "approved");
+    assert.deepEqual(Object.keys(item.artwork).sort(), approved.map(([name]) => name).sort());
+    for (const [name, view] of approved) {
+      const image = item.artwork[name];
+      assert.equal(image.format, view.asset.split(".").pop());
+      assert.deepEqual(Buffer.from(image.data, "base64"), readFileSync(join(output, "art", item.profile, view.asset.slice(7))));
+    }
+  }
   const pgns = pgnDirectory(devices.map(device => ({ messages: deviceMessages(device), related: relatedMessages(device) })));
   assert.equal(files.filter(path => path.endsWith(".html")).length, devices.length + pgns.length + 3);
   const directory = readFileSync(join(output, "pgns/index.html"), "utf8");

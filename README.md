@@ -71,6 +71,16 @@ even if the site generator excludes them.
 
 ## Use the data
 
+Pages publishes [lab-catalog.json](https://privatecay.github.io/device-library/lab-catalog.json)
+for Marine Instrument Lab. This single offline snapshot contains `version: 1`,
+the deployed Git `revision` (`local` in previews), and a `devices` array.
+Each record includes the stable profile ID, public summary, specifications,
+simulation definition or `null`, and approved artwork keyed by view with
+`format` and base64 `data`. Reference photos, source URLs and local files
+are not part of the feed. The client limits downloads to 8 MiB.
+Keep this format compatible with deployed labs; test a new schema before
+changing the version. The lab uses its own engine to determine availability.
+
 The JSON files are the source of truth. Node 24+ can also load the whole
 catalog with no build step or third-party dependencies:
 
