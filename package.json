@@ -8,7 +8,7 @@
     ".": { "types": "./index.d.ts", "default": "./index.js" },
     "./instruments.svg": "./instruments.svg"
   },
-  "engines": { "node": ">=22" },
+  "engines": { "node": ">=24" },
   "scripts": {
     "test": "node --test",
     "build": "node scripts/build-site.js",

@@ -17,7 +17,8 @@ or not applicable.
 
 ## Preview locally
 
-With Node 22+ and npm, run `npm run preview` and open
+Use Node 24 and npm. If you use nvm, run `nvm install` in the repository
+root to select the same version as GitHub Actions. Run `npm run preview` and open
 [the local library](http://127.0.0.1:4173/). No dependency installation,
 simulator or Conn checkout is required. Run `npm run build` after edits
 and refresh. The generated `dist/` directory can be served under any base path.
@@ -67,7 +68,7 @@ even if the site generator excludes them.
 
 ## Use the data
 
-The JSON files are the source of truth. Node 22+ can also load the whole
+The JSON files are the source of truth. Node 24+ can also load the whole
 catalog with no build step or third-party dependencies:
 
 ```js
