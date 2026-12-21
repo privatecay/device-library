@@ -1,0 +1,17 @@
+{
+  "manufacturer": "CZone",
+  "model": "Control 1",
+  "profile": "switch",
+  "description": "Digital switching module with a simulated bank of 14 individually controlled circuits.",
+  "functions": [
+    "Digital switching",
+    "Bilge",
+    "Lighting"
+  ],
+  "protocols": [
+    "NMEA 2000"
+  ],
+  "simulatedPGNs": [
+    127501
+  ]
+}

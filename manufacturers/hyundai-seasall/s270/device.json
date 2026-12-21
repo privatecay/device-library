@@ -1,0 +1,21 @@
+{
+  "manufacturer": "Hyundai SeasAll",
+  "model": "S270",
+  "profile": "s270",
+  "description": "Marine diesel engine. A simulated Yacht Devices YDEG-04 gateway sends the NMEA 2000 data.",
+  "functions": [
+    "Engine",
+    "RPM",
+    "Oil temperature",
+    "Fuel rate",
+    "Voltage",
+    "Load"
+  ],
+  "protocols": [
+    "NMEA 2000 via gateway"
+  ],
+  "simulatedPGNs": [
+    127488,
+    127489
+  ]
+}

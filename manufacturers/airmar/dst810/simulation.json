@@ -1,0 +1,35 @@
+{
+  "fields": {
+    "depth": {
+      "label": "Water depth (m)",
+      "min": 0,
+      "max": 100,
+      "step": 0.01
+    },
+    "temperature": {
+      "label": "Water temperature (°C)",
+      "min": -10,
+      "max": 40,
+      "step": 0.1
+    },
+    "speed": {
+      "label": "Speed through water (kn)",
+      "min": 0,
+      "max": 45,
+      "step": 0.1
+    }
+  },
+  "deviceClass": 60,
+  "deviceFunction": 136,
+  "productCode": 810,
+  "instanceGroup": "multisensor",
+  "defaults": {
+    "modelId": "Airmar DST810",
+    "manufacturerCode": 135,
+    "values": {
+      "depth": 4.8,
+      "temperature": 24.5,
+      "speed": 6.8
+    }
+  }
+}

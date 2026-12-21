@@ -1,0 +1,19 @@
+{
+  "manufacturer": "Airmar",
+  "model": "DST810",
+  "profile": "multisensor",
+  "description": "Through-hull multisensor with a paddlewheel, depth transducer and temperature sensor.",
+  "functions": [
+    "Depth",
+    "Speed through water",
+    "Water temperature"
+  ],
+  "protocols": [
+    "NMEA 2000"
+  ],
+  "simulatedPGNs": [
+    128267,
+    128259,
+    130312
+  ]
+}

@@ -1,0 +1,416 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <!-- Satin castings, turned metal and moulded housings, lit from upper left. -->
+    <linearGradient id="alloy" x2=".45" y2="1">
+      <stop stop-color="#f2f8fc"/><stop offset=".42" stop-color="#b1c4d1"/>
+      <stop offset=".8" stop-color="#8297a7"/><stop offset="1" stop-color="#607889"/>
+    </linearGradient>
+    <linearGradient id="turned">
+      <stop stop-color="#4a6172"/><stop offset=".09" stop-color="#9cafbc"/>
+      <stop offset=".24" stop-color="#f6fcff"/><stop offset=".41" stop-color="#b1c3ce"/>
+      <stop offset=".7" stop-color="#5f7586"/><stop offset=".9" stop-color="#9db2c0"/>
+      <stop offset="1" stop-color="#435969"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#dbeaf3"/><stop offset=".28" stop-color="#94a9b8"/>
+      <stop offset=".67" stop-color="#536b7c"/><stop offset="1" stop-color="#8198a9"/>
+    </linearGradient>
+    <linearGradient id="carbon" x2=".25" y2="1">
+      <stop stop-color="#455666"/><stop offset=".38" stop-color="#283947"/>
+      <stop offset="1" stop-color="#121f2a"/>
+    </linearGradient>
+    <linearGradient id="rubber">
+      <stop stop-color="#101b24"/><stop offset=".12" stop-color="#334553"/>
+      <stop offset=".24" stop-color="#536572"/><stop offset=".38" stop-color="#334350"/>
+      <stop offset=".72" stop-color="#14212c"/><stop offset=".94" stop-color="#273744"/>
+      <stop offset="1" stop-color="#101a23"/>
+    </linearGradient>
+    <linearGradient id="ceramic">
+      <stop stop-color="#9cb1c0"/><stop offset=".07" stop-color="#e2ecf1"/>
+      <stop offset=".26" stop-color="#fff"/><stop offset=".58" stop-color="#e0eaf0"/>
+      <stop offset=".88" stop-color="#a2b6c4"/><stop offset="1" stop-color="#718a9e"/>
+    </linearGradient>
+    <linearGradient id="blue" x2=".34" y2="1">
+      <stop stop-color="#49c4fa"/><stop offset=".35" stop-color="#138fda"/>
+      <stop offset="1" stop-color="#065599"/>
+    </linearGradient>
+    <linearGradient id="brass">
+      <stop stop-color="#745331"/><stop offset=".21" stop-color="#f4c889"/>
+      <stop offset=".48" stop-color="#c38a4a"/><stop offset=".78" stop-color="#93633b"/>
+      <stop offset="1" stop-color="#f0bf77"/>
+    </linearGradient>
+    <radialGradient id="hub" cx=".3" cy=".2" r=".85">
+      <stop stop-color="#8599a8"/><stop offset=".52" stop-color="#3d4d59"/>
+      <stop offset="1" stop-color="#101922"/>
+    </radialGradient>
+    <g id="screw">
+      <circle r="2.6" fill="#0b151e"/><circle cy="-.35" r="2" fill="url(#alloy)"/>
+      <path d="M-1.15.5 1.15-1.2M-.85-1.5.85.8" stroke="#384d5c" stroke-width=".75"/>
+    </g>
+    <g id="bolt">
+      <circle r="4.2" fill="#101b25"/>
+      <path d="M-3.6 0-1.8-3.1H1.8L3.6 0 1.8 3.1H-1.8Z" fill="url(#alloy)"/>
+      <circle r="1.55" fill="#3e5363"/>
+    </g>
+    <g id="thread">
+      <path d="M0 0Q21 5 42 0" fill="none" stroke="#07131d" stroke-width="3"/>
+      <path d="M0-1Q21 4 42-1" fill="none" stroke="url(#rim)" stroke-width="1" opacity=".78"/>
+    </g>
+    <g id="post">
+      <ellipse cy="4" rx="18" ry="8" fill="#112738" opacity=".72"/>
+      <path d="M-17 0V4A17 7 0 0 0 17 4V0" fill="url(#turned)" stroke="#344754"/>
+      <ellipse rx="17" ry="7" fill="url(#alloy)" stroke="#d3e4ec"/>
+      <ellipse rx="13" ry="5" fill="#485c69"/>
+      <path d="M-12-10H12V-1L6 3H-6L-12-1Z" fill="url(#turned)" stroke="#526775"/>
+      <path d="M-6 3V-7H6V3" fill="#899eac"/>
+      <path d="M-12-10-6-14H6L12-10 6-6H-6Z" fill="url(#alloy)" stroke="#edf7fc"/>
+      <path d="M-6-14V-10A6 2.6 0 0 0 6-10V-14" fill="url(#turned)"/>
+      <ellipse cy="-14" rx="6" ry="2.6" fill="#c4d4dc" stroke="#f1f9ff"/>
+      <path d="M-3-14H3M-2-12.8 2-15.2" stroke="#546877"/>
+    </g>
+    <g id="pulley">
+      <circle r="16" fill="#070f16" stroke="#5e7380"/>
+      <circle r="13.6" fill="url(#hub)" stroke="#233542" stroke-width="1.5"/>
+      <circle r="10.8" fill="none" stroke="#0c151e" stroke-width="3"/>
+      <circle r="6.9" fill="url(#rim)" stroke="#93a9b8"/>
+      <use xlink:href="#bolt"/>
+    </g>
+    <g id="terminal">
+      <path d="M0 0H10V14L8 16H2L0 14Z" fill="url(#carbon)" stroke="#070f16"/>
+      <path d="M1 1H9V6H1Z" fill="#09141e"/>
+      <path d="M3 3H7" stroke="#c5a069" stroke-width="1.6"/>
+      <use xlink:href="#screw" x="5" y="10.5"/>
+    </g>
+    <g id="bank">
+      <use xlink:href="#terminal"/><use xlink:href="#terminal" x="10"/>
+      <use xlink:href="#terminal" x="20"/><use xlink:href="#terminal" x="30"/>
+      <path d="M0 0H40" stroke="#8196a4"/>
+    </g>
+    <g id="fin">
+      <path d="M0 0V42L2 45H5V1Z" fill="#566e7f"/>
+      <path d="M0 0H3V43H0Z" fill="url(#alloy)"/>
+      <path d="M0 42V0H3" fill="none" stroke="#e2eef5"/>
+    </g>
+    <g id="pins" fill="#e2b77e">
+      <path d="M0 0H2V2H0ZM5 0H7V2H5ZM10 0H12V2H10ZM15 0H17V2H15ZM20 0H22V2H20ZM25 0H27V2H25ZM30 0H32V2H30Z"/>
+    </g>
+    <g id="socket">
+      <path d="M0 0H50L53 6V24H-3V6Z" fill="url(#carbon)" stroke="#0b141e"/>
+      <rect x="1" y="4" width="48" height="19" rx="3" fill="#0a141c" stroke="#657988"/>
+      <rect x="4" y="7" width="42" height="13" rx="2" fill="#1c2b36" stroke="#435667"/>
+      <path d="M16 1H34V5H16Z" fill="#5a7081" stroke="#0e1b26"/>
+      <use xlink:href="#pins" x="9" y="10"/><use xlink:href="#pins" x="9" y="15"/>
+    </g>
+  </defs>
+
+  <symbol id="multisensor" viewBox="0 0 200 120">
+    <g fill="none" stroke-linecap="round">
+      <path d="M89 28C78 1 36 8 34 33S63 70 68 47" stroke="#07111b" stroke-width="8"/>
+      <path d="M89 27C78 0 36 7 34 32S63 69 68 46" stroke="#354855" stroke-width="5.5"/>
+      <path d="M89 25C77 0 36 6 33 32" stroke="#758b9d" stroke-width="1.4"/>
+    </g>
+    <g transform="translate(103 59) rotate(-18)" stroke="#08141f" stroke-linejoin="round">
+      <path d="M-10-39V-47L-6-51H6L10-47V-39" fill="url(#rubber)"/>
+      <path d="M-8-47H8M-9-44H9" stroke="#738390"/>
+      <path d="M-22-30V-37Q0-46 22-37V-30" fill="url(#rubber)"/>
+      <ellipse cy="-35" rx="23" ry="5.5" fill="url(#carbon)" stroke="#738997"/>
+      <path d="M-30-33Q0-40 30-33V-18Q0-9-30-18Z" fill="url(#rubber)" stroke="#647b8e"/>
+      <path d="M-25-32V-20M-20-33V-19M-14-34V-18M-7-34V-17M0-34V-17M7-34V-17M14-34V-18M20-33V-19M25-32V-20" stroke-width="3" stroke-linecap="round"/>
+      <path d="M-27-34Q0-40 27-34" stroke="#a2b5bf" fill="none"/>
+      <path d="M-21-16V32H21V-16" fill="url(#rubber)" stroke="#607888"/>
+      <path d="M-21-13Q0-9 21-13V-10Q0-6-21-10Z" fill="#39da88" stroke="none"/>
+      <g transform="translate(-21 -6)">
+        <use xlink:href="#thread"/><use xlink:href="#thread" y="4"/><use xlink:href="#thread" y="8"/>
+        <use xlink:href="#thread" y="12"/><use xlink:href="#thread" y="16"/>
+        <use xlink:href="#thread" y="20"/><use xlink:href="#thread" y="24"/>
+        <use xlink:href="#thread" y="28"/><use xlink:href="#thread" y="32"/>
+      </g>
+      <path d="M-33 0-19-5Q0 1 19-5L33 0V10L16 16H-16L-33 10Z" fill="url(#rubber)" stroke="#627b8d"/>
+      <path d="M-33 0-16 5H16L33 0 16 8H-16Z" fill="#718896" stroke="none"/>
+      <path d="M-16 6V16M16 6V16M-33 9-16 14H16L33 9" fill="none" stroke-width="1.6"/>
+      <path d="M-38 30Q-36 23-21 22Q0 28 21 22Q36 23 38 30V35H-38Z" fill="url(#rubber)" stroke="#7f94a1"/>
+      <ellipse cy="35" rx="38" ry="11.5" fill="#0a1620" stroke="#697f8f"/>
+      <ellipse cy="35" rx="32" ry="8.8" fill="url(#carbon)" stroke="#030a10" stroke-width="2"/>
+      <ellipse cx="-9" cy="35" rx="16" ry="5.6" fill="#607786" stroke="#99acb6"/>
+      <path d="M10 31H24V40H10Z" fill="#020810"/>
+      <path d="M12 34H22V43L19 46H15L12 43Z" fill="url(#rubber)" stroke="#78909e"/>
+      <path d="M11 39H23M13 43H21" stroke="#182936" stroke-width="2"/>
+    </g>
+  </symbol>
+
+  <symbol id="wind" viewBox="0 0 200 120">
+    <path d="M86 90H114V108Q100 114 86 108Z" fill="url(#turned)" stroke="#496377"/>
+    <path d="M86 99Q100 104 114 99M86 103Q100 108 114 103M86 107Q100 112 114 107" fill="none" stroke="#435c70" stroke-width="1.5"/>
+    <path d="M50 57Q51 72 68 78L80 86V94Q100 101 120 94V86L132 78Q149 72 150 57Z" fill="url(#ceramic)" stroke="#718ea3"/>
+    <path d="M59 72Q100 88 141 72Q132 80 120 83Q100 88 80 83Q68 80 59 72" fill="#738b9d" opacity=".6"/>
+    <path d="M80 90Q100 96 120 90" stroke="#8298a7" fill="none"/>
+    <path d="M46 52H154V61Q153 74 100 74T46 61Z" fill="url(#ceramic)" stroke="#7e98aa"/>
+    <path d="M46 56Q100 76 154 56V63Q100 84 46 63Z" fill="url(#blue)"/>
+    <ellipse cx="100" cy="53" rx="54" ry="11" fill="url(#alloy)" stroke="#c9dce7"/>
+    <ellipse cx="100" cy="53" rx="39" ry="7" fill="#617c8e"/>
+    <ellipse cx="100" cy="52" rx="30" ry="5.5" fill="#b8c9d2"/>
+    <path d="M79 29H89L87 50 78 51ZM111 29H121L122 51 113 50Z" fill="#7991a2" stroke="#536e81"/>
+    <path d="M53 26H66L70 55Q64 58 57 55ZM134 26H147L143 55Q136 58 130 55Z" fill="url(#ceramic)" stroke="#91a9b8"/>
+    <path d="M94 31H106L108 58Q100 62 92 58Z" fill="url(#ceramic)" stroke="#8aa1b1"/>
+    <path d="M69 33 76 37 74 43 67 39M131 33 124 37 126 43 133 39M95 35 90 39 93 44 96 42M105 35 110 39 107 44 104 42" fill="#304959" stroke="#a1b2bf"/>
+    <ellipse cx="100" cy="29" rx="55" ry="9.5" fill="#537185" stroke="#dbe9f2"/>
+    <path d="M44 26Q44 20 51 17C74 3 126 3 149 17Q156 20 156 26V29Q100 44 44 29Z" fill="url(#ceramic)" stroke="#adc3d1"/>
+    <path d="M47 22C59 7 112 6 134 13C102 10 74 12 47 22" fill="#fff"/>
+    <path d="M44 25Q100 39 156 25" fill="none" stroke="#718ba0" stroke-width="1.4"/>
+    <path d="M46 27Q100 41 154 27" fill="none" stroke="#f5fafc"/>
+    <path d="M94 69 100 66 106 69" fill="none" stroke="#e0f7ff" stroke-width="1.8"/>
+    <circle cx="100" cy="89" r="2.1" fill="#203849"/><circle cx="100" cy="88.7" r="1.45" fill="#39da88"/>
+  </symbol>
+
+  <symbol id="battery" viewBox="0 0 200 120">
+    <path d="M13 80 38 62 186 70V88L163 106 13 97Z" fill="#101c28" stroke="#516a7d"/>
+    <path d="M13 88 38 70 186 78 163 97Z" fill="#435867"/>
+    <ellipse cx="25" cy="91" rx="5" ry="2.6" fill="#09151e" stroke="#92a6b3"/>
+    <ellipse cx="166" cy="91" rx="5" ry="2.6" fill="#09151e" stroke="#92a6b3"/>
+    <path d="M26 46 49 28 180 36V80L157 98 26 90Z" fill="#073e70" stroke="#071724" stroke-width="2"/>
+    <path d="M157 54 180 36V80L157 98Z" fill="#07568f"/>
+    <path d="M26 46 49 28 180 36 157 54Z" fill="#54bcef" stroke="#8bd7f9"/>
+    <path d="M52 30 71 31 92 40 117 32 151 35 142 47 83 47Z" fill="#1b3649"/>
+    <path d="M53 32 79 34 83 40 122 42 129 35 149 36 140 46 68 43Z" fill="url(#rim)"/>
+    <g stroke="#4c3621" stroke-linejoin="round">
+      <path d="M26 36 46 23 80 25V36L60 49 26 47Z" fill="url(#brass)"/>
+      <path d="M26 36 46 23 80 25 60 38Z" fill="#eac185"/>
+      <path d="M114 41 134 28 172 30V41L152 54 114 52Z" fill="url(#brass)"/>
+      <path d="M114 41 134 28 172 30 152 43Z" fill="#eac185"/>
+    </g>
+    <use xlink:href="#post" x="53" y="29"/><use xlink:href="#post" x="143" y="34"/>
+    <g transform="matrix(1 .06 0 1 26 46)">
+      <rect width="131" height="44" rx="3" fill="url(#blue)" stroke="#073e6c"/>
+      <path d="M2 2H129M2 3V39" stroke="#74d4ff" fill="none"/>
+      <path d="M2 39H129" stroke="#08396b"/>
+      <path d="M9 9H57M9 14H39" stroke="#ebfaff" stroke-width="2.5"/>
+      <path d="M9 20H122" stroke="#8fdcff"/>
+      <path d="M9 23H122" stroke="#f1a539" stroke-width="2"/>
+      <rect x="9" y="28" width="29" height="8" rx="1.5" fill="#094272"/>
+      <path d="M13 32H18M21 32H24M27 32H34" stroke="#98d5f1" stroke-width="2"/>
+      <path d="M79 9H105M86 13H105M95 30H122M108 34H122" stroke="#c3ecff" stroke-width="1.4"/>
+      <circle cx="118" cy="11" r="4" fill="#03446e"/>
+      <circle cx="118" cy="11" r="2.5" fill="#39da88"/>
+    </g>
+    <path d="M163 58 177 47V71L163 82Z" fill="#082b49" stroke="#157ebb"/>
+    <path d="M166 61 175 54M166 67 175 60M166 73 175 66" stroke="#a3bacc" stroke-width="2.6"/>
+    <path d="M26 69 18 68V85L26 86" fill="url(#carbon)" stroke="#06131d"/>
+    <path d="M19 73 25 74M19 79 25 80" stroke="#859da9" stroke-width="2"/>
+  </symbol>
+
+  <symbol id="navigation" viewBox="0 0 200 120">
+    <rect x="12" y="8" width="176" height="105" rx="9" fill="#080f16" stroke="#536673"/>
+    <rect x="13" y="7" width="174" height="102" rx="8" fill="url(#carbon)" stroke="#758995"/>
+    <rect x="16" y="10" width="168" height="96" rx="6" fill="#101920" stroke="#070c11"/>
+    <g transform="translate(21 15)">
+      <rect x="-2" y="-2" width="136" height="90" rx="2" fill="#070e15" stroke="#3c4d5a"/>
+      <path d="M0 0H132V86H0Z" fill="#1c689a"/>
+      <path d="M0 0H91C89 22 65 14 59 36S24 45 29 65Q33 81 11 86H0Z" fill="#318cbb"/>
+      <path d="M0 0H81C71 18 55 9 48 30S14 41 20 65Q24 78 0 82Z" fill="#64c2dc"/>
+      <path d="M0 0H64C58 9 44 8 38 24S4 37 12 59L0 72Z" fill="#a3e4e4"/>
+      <path d="M0 0H50L45 8 35 9 30 18 18 20 22 26 10 30 7 40 0 44Z" fill="#d9d5af" stroke="#f8ecc6" stroke-width="2"/>
+      <path d="M0 29 14 19 10 14 20 12 27 0M0 7 10 14" stroke="#ab986e" stroke-width="1.3" fill="none"/>
+      <path d="M132 7C113 9 102 22 104 36S68 43 62 61 44 68 35 86H132Z" fill="#338db9"/>
+      <path d="M132 21C105 24 124 45 98 50S78 69 59 74L49 86H132Z" fill="#67c4db"/>
+      <path d="M132 39C123 39 128 53 105 57S87 77 67 86H132Z" fill="#a7e6e4"/>
+      <path d="M132 54 126 54 119 63 105 65 108 71 98 72 90 86H132Z" fill="#d8d3ad" stroke="#fff0c8" stroke-width="2"/>
+      <path d="M132 73 120 70 110 80 108 86M120 70 125 59" stroke="#ab986e" stroke-width="1.2" fill="none"/>
+      <g stroke="#124a74" stroke-width=".9" fill="none" opacity=".7">
+        <path d="M0 77C29 64-7 50 31 34S35 10 73 0M24 86C52 71 20 62 50 52S66 30 83 25 96 16 107 0"/>
+        <path d="M132 15C94 24 127 38 91 45S76 63 60 68 47 78 43 86M132 31C117 42 131 47 103 53S84 73 59 86"/>
+      </g>
+      <path d="M8 86 44 64 68 45 87 15 108 8" fill="none" stroke="#142e54" stroke-width="3"/>
+      <path d="M8 86 44 64 68 45 87 15 108 8" fill="none" stroke="#6efbb3" stroke-width="1.8" stroke-dasharray="5 2"/>
+      <g fill="#39da88" stroke="#12354a" stroke-width="1.5">
+        <circle cx="44" cy="64" r="3"/><circle cx="87" cy="15" r="3"/><circle cx="108" cy="8" r="3"/>
+      </g>
+      <circle cx="68" cy="45" r="11" fill="#0a2a45" fill-opacity=".4" stroke="#e3faff" stroke-dasharray="2 3"/>
+      <path d="M74 34 72 52 67 47 59 47Z" fill="#fff" stroke="#173046" stroke-width="1.4"/>
+      <path d="M73 36 67 46 62 46Z" fill="#ffb436"/>
+      <g fill="#102f46">
+        <rect x="3" y="3" width="23" height="10" rx="1"/><rect x="3" y="16" width="23" height="10" rx="1"/>
+        <rect x="113" y="72" width="16" height="11" rx="2"/>
+      </g>
+      <path d="M6 6H16M6 9H22M6 19H22M6 22H14M116 78H126M121 75V81" stroke="#e0f7ff" stroke-width="1.5"/>
+      <path d="M0 0H92L0 38Z" fill="#fff" opacity=".075"/>
+    </g>
+    <path d="M158 13V103" stroke="#43505a"/>
+    <g transform="translate(171 25)">
+      <circle r="9.4" fill="#080f15" stroke="#83949e"/>
+      <circle r="7.7" fill="url(#rim)"/><circle r="6" fill="url(#hub)" stroke="#14202a"/>
+      <path d="M0-6V-3" stroke="#e0edf6" stroke-width="1.4"/>
+    </g>
+    <g fill="url(#carbon)" stroke="#415562">
+      <rect x="163" y="39" width="16" height="10" rx="3"/><rect x="163" y="52" width="16" height="10" rx="3"/>
+      <rect x="163" y="65" width="16" height="10" rx="3"/><rect x="163" y="78" width="16" height="10" rx="3"/>
+    </g>
+    <path d="M168 44H174M171 41V47M168 57H174M168 70 171 67 174 70V73H168ZM168 82H174M168 84H174" fill="none" stroke="#c7d3db" stroke-width="1.2"/>
+    <path d="M168 94A4 4 0 1 0 174 94M171 92V97" stroke="#39da88" stroke-width="1.4" fill="none"/>
+  </symbol>
+
+  <symbol id="s270" viewBox="0 0 200 120">
+    <!-- Bell housing, block, sump and engine mounts. -->
+    <path d="M100 34 156 32 176 46 181 61 176 82 149 94H108Z" fill="url(#alloy)" stroke="#172731" stroke-width="2"/>
+    <path d="M150 37 165 47 170 63 162 83 143 88M156 42 162 57 156 80" fill="none" stroke="#4e697c" stroke-width="4"/>
+    <path d="M136 78 161 75 155 97 136 104H61L44 92 39 47 112 37Z" fill="url(#carbon)" stroke="#07131b" stroke-width="2"/>
+    <path d="M63 94 118 95 146 85 139 104 116 111H73Z" fill="url(#rim)" stroke="#162933"/>
+    <path d="M72 99H119L140 91M74 104H119L137 97" fill="none" stroke="#203b4f" stroke-width="2"/>
+    <path d="M34 90H52V104H62V110H22V104H34ZM145 85H160V98H175V104H135V98H145Z" fill="url(#alloy)" stroke="#152836" stroke-width="1.6"/>
+    <path d="M28 104H56M140 98H169" stroke="#f4fcff" stroke-width="1.5"/>
+    <path d="M108 48 153 37 160 74 119 91 92 74Z" fill="#346183" stroke="#0c2637" stroke-width="2"/>
+    <path d="M115 55 154 44M117 65 157 53M119 75 157 63M121 84 157 73" stroke="#0e2c42" stroke-width="4"/>
+    <path d="M115 53 154 42M117 63 157 51M119 73 157 61M121 82 157 71" stroke="#7299b5" stroke-width="1.7"/>
+    <!-- Turbocharger and charge-air hose. -->
+    <path d="M127 29Q139 11 158 20T171 44" fill="none" stroke="#0a141b" stroke-width="15"/>
+    <path d="M128 27Q139 10 158 19T171 43" fill="none" stroke="#3e5466" stroke-width="10"/>
+    <path d="M128 25Q144 6 163 21" fill="none" stroke="#91a4b2" stroke-width="2"/>
+    <path d="M151 12 147 25M161 16 154 27" stroke="#bed0db" stroke-width="3.5"/>
+    <circle cx="169" cy="44" r="15" fill="url(#alloy)" stroke="#132532" stroke-width="2"/>
+    <circle cx="172" cy="44" r="10" fill="#0a1823" stroke="#e1ecf3" stroke-width="2.5"/>
+    <path d="M172 37V51M165 44H179M167 39 177 49M167 49 177 39" stroke="#485f71" stroke-width="2"/>
+    <circle cx="172" cy="44" r="3" fill="url(#rim)"/>
+    <!-- Cast head and intake plenum. -->
+    <path d="M30 29 55 18 116 19 140 28 143 44 115 56 35 51Z" fill="url(#alloy)" stroke="#132333" stroke-width="2"/>
+    <path d="M38 29 56 14 98 9 133 15 143 26 122 41 56 40Z" fill="url(#carbon)" stroke="#637a8a" stroke-width="1.5"/>
+    <path d="M43 28 61 16 97 12 130 17 137 25 117 33H61Z" fill="#455f74"/>
+    <path d="M59 24 74 15 101 12 121 16 105 26 70 30Z" fill="#142433"/>
+    <path d="M74 27 88 15M81 26 95 14M88 25 102 14M95 24 108 15" stroke="#586f80" stroke-width="2"/>
+    <path d="M46 29 62 34H118L141 24 139 30 117 40H61L46 35Z" fill="url(#blue)"/>
+    <path d="M61 34H118L140 24" fill="none" stroke="#86d9fc" stroke-width="1.6"/>
+    <path d="M71 38H108" stroke="#d1f0ff" stroke-width="1.6"/>
+    <ellipse cx="54" cy="20" rx="8" ry="4" fill="#111f2a" stroke="#728795"/>
+    <path d="M49 19H59" stroke="#e9b135" stroke-width="2"/>
+    <!-- Coolant reservoir, accessory case and belt drive. -->
+    <path d="M32 39Q13 39 20 65L33 80" stroke="#07131d" stroke-width="12" fill="none"/>
+    <path d="M32 37Q13 37 20 63L33 78" stroke="#506371" stroke-width="7" fill="none"/>
+    <path d="M25 32H48V59L42 69H31L25 59Z" fill="url(#turned)" stroke="#172835" stroke-width="1.5"/>
+    <path d="M25 47H48V58H25Z" fill="#164a6b"/><path d="M25 48H48" stroke="#65c8ed"/>
+    <rect x="27" y="27" width="18" height="7" rx="2" fill="#982f22" stroke="#2d2120"/>
+    <ellipse cx="36" cy="27" rx="9" ry="3" fill="#ef6043"/>
+    <path d="M48 44 107 46 121 64 110 90 84 99 48 93 39 66Z" fill="url(#alloy)" stroke="#0d1b27" stroke-width="2"/>
+    <path d="M52 53 100 55 107 79 85 91 54 83Z" fill="url(#carbon)" stroke="#4d687b" stroke-width="3"/>
+    <path d="M43 62Q46 51 57 51L100 52Q113 52 111 67L98 91Q93 101 78 99L50 83Z" fill="none" stroke="#071018" stroke-width="6"/>
+    <use xlink:href="#pulley" transform="translate(55 65) scale(.83)"/>
+    <use xlink:href="#pulley" transform="translate(100 64) scale(.72)"/>
+    <use xlink:href="#pulley" x="82" y="84"/>
+    <use xlink:href="#pulley" transform="translate(76 57) scale(.49)"/>
+    <use xlink:href="#bolt" x="53" y="85"/><use xlink:href="#bolt" x="112" y="78"/>
+    <path d="M110 46Q131 42 131 61V78Q131 87 142 87H153" fill="none" stroke="#0b1822" stroke-width="12"/>
+    <path d="M110 44Q131 40 131 59V76Q131 85 142 85H153" fill="none" stroke="#435968" stroke-width="7"/>
+    <path d="M114 38V50M125 60H137M144 80V91" stroke="#c0d1de" stroke-width="4"/>
+    <path d="M151 53Q161 56 161 68T170 86" fill="none" stroke="#0b1b24" stroke-width="7"/>
+    <path d="M151 52Q161 55 161 67T170 85" fill="none" stroke="#7d929f" stroke-width="3"/>
+    <circle cx="118" cy="58" r="4" fill="#142734" stroke="#eeba49" stroke-width="2.5"/>
+  </symbol>
+
+  <symbol id="switch" viewBox="0 0 200 120">
+    <g stroke="#627889" stroke-linejoin="round">
+      <path d="M34 32H18Q12 32 12 39V82Q12 88 18 88H34ZM166 32H182Q188 32 188 39V82Q188 88 182 88H166Z" fill="url(#carbon)"/>
+      <path d="M20 40V51M20 69V80M180 40V51M180 69V80" stroke="#060f18" stroke-width="6" stroke-linecap="round"/>
+      <rect x="26" y="14" width="148" height="93" rx="7" fill="#0a141c"/>
+      <rect x="27" y="12" width="146" height="91" rx="6" fill="url(#carbon)"/>
+    </g>
+    <rect x="33" y="9" width="134" height="24" rx="3" fill="#0b141c" stroke="#506271"/>
+    <rect x="33" y="86" width="134" height="24" rx="3" fill="#0b141c" stroke="#506271"/>
+    <g transform="translate(36 10)">
+      <use xlink:href="#bank"/><use xlink:href="#bank" x="44"/><use xlink:href="#bank" x="88"/>
+    </g>
+    <g transform="translate(164 109) rotate(180)">
+      <use xlink:href="#bank"/><use xlink:href="#bank" x="44"/><use xlink:href="#bank" x="88"/>
+    </g>
+    <path d="M36 27H76M80 27H120M124 27H164M36 92H76M80 92H120M124 92H164" stroke="#2293be" stroke-width="2"/>
+    <path d="M34 33H166L170 38V81L166 86H34L30 81V38Z" fill="url(#carbon)" stroke="#0a141f" stroke-width="2"/>
+    <path d="M32 39 36 35H164L168 39" stroke="#748a98" fill="none"/>
+    <use xlink:href="#screw" x="36" y="40"/><use xlink:href="#screw" x="164" y="40"/>
+    <use xlink:href="#screw" x="36" y="79"/><use xlink:href="#screw" x="164" y="79"/>
+    <rect x="43" y="40" width="114" height="39" rx="3" fill="#101d28" stroke="#506577"/>
+    <path d="M48 45H80L75 51H48Z" fill="#2585c3"/>
+    <path d="M82 45H116L111 51H77Z" fill="#185784"/>
+    <path d="M48 56H75M48 60H64M48 69H76M48 73H68" stroke="#a4b8c5" stroke-width="1.6"/>
+    <path d="M85 56H109M85 60H103M85 64H109" stroke="#607a8c" stroke-width="1.4"/>
+    <rect x="85" y="69" width="28" height="5" rx="1" fill="#060d14"/>
+    <path d="M88 71.5H110" stroke="#becbd4" stroke-width="2.5" stroke-dasharray="2 2"/>
+    <rect x="121" y="44" width="31" height="31" rx="2" fill="#060f17" stroke="#354958"/>
+    <path d="M126 50H150M126 59H150M126 68H150" stroke="#3d5665" stroke-width="4" stroke-dasharray="4 6"/>
+    <path d="M126 50H130M136 50H140M136 59H140M126 68H130M146 68H150" stroke="#39da88" stroke-width="4"/>
+    <path d="M146 50H150" stroke="#ffb352" stroke-width="4"/>
+    <path d="M40 30H163M40 89H163" stroke="#adbcc5" stroke-dasharray="2 8" stroke-width="1.4"/>
+  </symbol>
+
+  <symbol id="engine" viewBox="0 0 200 120">
+    <g transform="translate(100 60) rotate(-7)">
+      <path d="M-62-36H-77L-82-31V-22L-77-17H-62V18H-77L-82 23V32L-77 37H77L82 32V23L77 18H62V-17H77L82-22V-31L77-36Z" fill="url(#rim)" stroke="#253948" stroke-width="2"/>
+      <g fill="#0c1924" stroke="#e3ecf0" stroke-width="1.3">
+        <circle cx="-73" cy="-27" r="4.3"/><circle cx="-73" cy="27" r="4.3"/>
+        <circle cx="73" cy="-27" r="4.3"/><circle cx="73" cy="27" r="4.3"/>
+      </g>
+      <rect x="-65" y="-40" width="130" height="80" rx="8" fill="url(#turned)" stroke="#172b39" stroke-width="1.7"/>
+      <rect x="-65" y="-43" width="130" height="77" rx="8" fill="url(#alloy)" stroke="#d3e1e8"/>
+      <rect x="-61" y="-39" width="122" height="68" rx="5" fill="#637989" stroke="#3d5566" stroke-width="1.5"/>
+      <rect x="-60" y="-38" width="120" height="65" rx="5" fill="url(#alloy)" stroke="#e4edf3"/>
+      <g transform="translate(-48 -36)">
+        <use xlink:href="#fin"/><use xlink:href="#fin" x="8"/><use xlink:href="#fin" x="16"/>
+        <use xlink:href="#fin" x="24"/><use xlink:href="#fin" x="32"/><use xlink:href="#fin" x="40"/>
+        <use xlink:href="#fin" x="48"/><use xlink:href="#fin" x="56"/><use xlink:href="#fin" x="64"/>
+        <use xlink:href="#fin" x="72"/><use xlink:href="#fin" x="80"/><use xlink:href="#fin" x="88"/>
+      </g>
+      <rect x="-25" y="-28" width="50" height="26" rx="2" fill="#748b9b" stroke="#516775"/>
+      <rect x="-24" y="-29" width="48" height="25" rx="1.5" fill="#dce7eb" stroke="#f5fcff"/>
+      <path d="M-20-24H1M-20-20H-6M-20-9H-1" stroke="#546e7d" stroke-width="1.8"/>
+      <path d="M-20-15H5" stroke="#243743" stroke-width="4" stroke-dasharray="1 1 2 1 1 2"/>
+      <path d="M11-25H20V-16H11Z" fill="#1570a3"/><path d="M11-12H20" stroke="#1a9e70" stroke-width="2"/>
+      <use xlink:href="#bolt" x="-56" y="-33"/><use xlink:href="#bolt" x="56" y="-33"/>
+      <use xlink:href="#bolt" x="-56" y="9"/><use xlink:href="#bolt" x="56" y="9"/>
+      <path d="M-61 16H61V32H-61Z" fill="#384c59"/>
+      <use xlink:href="#socket" x="-55" y="15"/><use xlink:href="#socket" x="5" y="15"/>
+      <path d="M-39 17H-21" stroke="#39da88" stroke-width="2"/>
+      <path d="M21 17H39" stroke="#3099e3" stroke-width="2"/>
+    </g>
+  </symbol>
+
+  <symbol id="tank" viewBox="0 0 200 120">
+    <g fill="none" stroke-linecap="round">
+      <path d="M71 30C68 8 97 4 116 10L145 21" stroke="#07111b" stroke-width="5"/>
+      <path d="M71 30C68 8 97 4 116 10L145 21" stroke="#d85645" stroke-width="3.4"/>
+      <path d="M81 33C92 11 112 19 123 23L141 30" stroke="#060e16" stroke-width="5"/>
+      <path d="M81 32C92 10 112 18 123 22L141 29" stroke="#50616e" stroke-width="2.5"/>
+      <path d="M144 21 151 24M140 30 147 33" stroke="#d0a470" stroke-width="2"/>
+    </g>
+    <path d="M54 37H83L75 91H50L48 83Z" fill="url(#turned)" stroke="#243b49" stroke-width="1.7"/>
+    <path d="M59 46 54 84H70L77 46Z" fill="#496173" stroke="#eff6fb"/>
+    <path d="M64 49 60 79M71 49 67 79" stroke="#9aafbd" stroke-width="2"/>
+    <path d="M42 62 54 56 78 60 84 70 79 87 67 95 43 90 39 80Z" fill="url(#carbon)" stroke="#07131d" stroke-width="1.8"/>
+    <path d="M42 62 67 66 71 75 67 95 43 90 39 80Z" fill="url(#alloy)" stroke="#405c6e"/>
+    <path d="M45 68 63 71 61 86 44 83Z" fill="#86532b" stroke="#324151"/>
+    <path d="M46 70 62 73M46 73 62 76M46 76 62 79M45 79 61 82M45 82 61 85" stroke="#efbf7c" stroke-width="1.5"/>
+    <use xlink:href="#screw" x="48" y="65"/><use xlink:href="#screw" x="62" y="90"/>
+    <path d="M27 30V36A43 14 0 0 0 113 36V30Z" fill="url(#turned)" stroke="#293e4c"/>
+    <ellipse cx="70" cy="31" rx="43" ry="14.5" fill="url(#alloy)" stroke="#e8f2f7" stroke-width="1.4"/>
+    <ellipse cx="70" cy="31" rx="29" ry="9" fill="none" stroke="#6a8394"/>
+    <ellipse cx="70" cy="30" rx="24" ry="7.5" fill="url(#rim)" stroke="#f5fafc"/>
+    <g fill="#172c39" stroke="#f1f7fb" stroke-width="1.2">
+      <ellipse cx="36" cy="29" rx="4" ry="2.2"/><ellipse cx="53" cy="22" rx="4" ry="2.2"/>
+      <ellipse cx="102" cy="27" rx="4" ry="2.2"/><ellipse cx="93" cy="39" rx="4" ry="2.2"/>
+      <ellipse cx="52" cy="40" rx="4" ry="2.2"/>
+    </g>
+    <path d="M58 24H75V32Q66 37 58 32Z" fill="url(#rubber)" stroke="#09171f"/>
+    <ellipse cx="66.5" cy="24" rx="8.5" ry="3.5" fill="#394d59" stroke="#15232b"/>
+    <path d="M61 16H72V25Q67 28 61 25Z" fill="url(#brass)" stroke="#6f5839"/>
+    <ellipse cx="66.5" cy="16" rx="5.5" ry="2.5" fill="#efce93" stroke="#71563b"/>
+    <path d="M77 28H87V33H77Z" fill="url(#turned)" stroke="#273a45"/>
+    <ellipse cx="82" cy="28" rx="5" ry="2" fill="#4b5e6a"/>
+    <circle cx="74" cy="77" r="7" fill="url(#rim)" stroke="#09151f" stroke-width="2"/>
+    <path d="M74 77 99 95Q103 98 109 96L146 86" stroke="#162733" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M74 76 99 94Q103 97 109 95L146 85" stroke="#cbdce7" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+    <use xlink:href="#bolt" x="74" y="77"/>
+    <g transform="translate(149 87) rotate(-16)">
+      <path d="M-12-20H12Q20-19 20-12V12Q20 20 12 20H-12Q-20 20-20 12V-12Q-20-19-12-20Z" fill="url(#rubber)" stroke="#637a8b" stroke-width="1.5"/>
+      <ellipse cy="-15" rx="19" ry="6" fill="url(#carbon)" stroke="#8095a4"/>
+      <ellipse cy="-15" rx="11" ry="3" fill="#16222d" stroke="#526572"/>
+      <path d="M-20 5Q0 13 20 5" fill="none" stroke="#07121b" stroke-width="3"/>
+      <path d="M-20 3Q0 11 20 3" fill="none" stroke="#607785" stroke-width="1.5"/>
+      <path d="M-21-5Q0 3 21-5" fill="none" stroke="#8197a4" stroke-width="3"/>
+      <path d="M-21-6Q0 2 21-6" fill="none" stroke="#dae9ef" stroke-width="1.4"/>
+    </g>
+  </symbol>
+</svg>

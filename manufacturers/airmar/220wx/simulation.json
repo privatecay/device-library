@@ -1,0 +1,28 @@
+{
+  "fields": {
+    "wind": {
+      "label": "Wind speed (m/s)",
+      "min": 0,
+      "max": 100,
+      "step": 0.1
+    },
+    "angle": {
+      "label": "Wind angle (°)",
+      "min": 0,
+      "max": 359.9,
+      "step": 0.1
+    }
+  },
+  "deviceClass": 80,
+  "deviceFunction": 180,
+  "productCode": 220,
+  "instanceGroup": "wind",
+  "defaults": {
+    "modelId": "Airmar 220WX",
+    "manufacturerCode": 135,
+    "values": {
+      "wind": 4.2,
+      "angle": 37
+    }
+  }
+}

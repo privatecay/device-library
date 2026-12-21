@@ -1,0 +1,42 @@
+{
+  "fields": {
+    "speed": {
+      "label": "Speed over ground (kn)",
+      "min": 0,
+      "max": 150,
+      "step": 0.1
+    },
+    "course": {
+      "label": "Course over ground (°)",
+      "min": 0,
+      "max": 359.9,
+      "step": 0.1
+    },
+    "distance": {
+      "label": "Waypoint distance (nm)",
+      "min": 0,
+      "max": 10000,
+      "step": 0.01
+    },
+    "bearing": {
+      "label": "Waypoint bearing (°)",
+      "min": 0,
+      "max": 359.9,
+      "step": 0.1
+    }
+  },
+  "deviceClass": 60,
+  "deviceFunction": 145,
+  "productCode": 303,
+  "instanceGroup": "navigation",
+  "defaults": {
+    "modelId": "NSS evo3S 12",
+    "manufacturerCode": 1857,
+    "values": {
+      "speed": 7.4,
+      "course": 214,
+      "distance": 8.42,
+      "bearing": 218
+    }
+  }
+}

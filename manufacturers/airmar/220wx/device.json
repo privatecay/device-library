@@ -1,0 +1,16 @@
+{
+  "manufacturer": "Airmar",
+  "model": "220WX",
+  "profile": "wind",
+  "description": "Ultrasonic weather station. This profile simulates apparent wind speed and angle.",
+  "functions": [
+    "Wind speed",
+    "Wind angle"
+  ],
+  "protocols": [
+    "NMEA 2000"
+  ],
+  "simulatedPGNs": [
+    130306
+  ]
+}

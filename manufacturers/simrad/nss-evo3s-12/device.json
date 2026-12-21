@@ -1,0 +1,19 @@
+{
+  "manufacturer": "Simrad",
+  "model": "NSS evo3S 12",
+  "profile": "navigation",
+  "description": "Chartplotter with simulated course, speed, bearing and distance to the next waypoint.",
+  "functions": [
+    "Navigation",
+    "Speed over ground",
+    "Course",
+    "Waypoint"
+  ],
+  "protocols": [
+    "NMEA 2000"
+  ],
+  "simulatedPGNs": [
+    129026,
+    129284
+  ]
+}

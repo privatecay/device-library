@@ -1,0 +1,53 @@
+{
+  "fields": {
+    "rpm": {
+      "label": "Engine speed (rpm)",
+      "min": 0,
+      "max": 4500,
+      "step": 1
+    },
+    "fuelRate": {
+      "label": "Fuel rate (L/h)",
+      "min": 0,
+      "max": 65,
+      "step": 0.1
+    },
+    "oil": {
+      "label": "Oil temperature (°C)",
+      "min": -40,
+      "max": 200,
+      "step": 0.1
+    },
+    "voltage": {
+      "label": "Battery voltage (V)",
+      "min": 0,
+      "max": 32,
+      "step": 0.01
+    },
+    "load": {
+      "label": "Engine load (%)",
+      "min": 0,
+      "max": 100,
+      "step": 1
+    }
+  },
+  "deviceClass": 50,
+  "deviceFunction": 160,
+  "productCode": 270,
+  "instanceGroup": "engine",
+  "engineCan": {
+    "PROTOCOLS": "HYUNDAI",
+    "ENGINE_CAN_SPEED": 500
+  },
+  "defaults": {
+    "modelId": "Hyundai SeasAll S270",
+    "manufacturerCode": 717,
+    "values": {
+      "rpm": 2450,
+      "fuelRate": 22.5,
+      "oil": 92,
+      "voltage": 14.2,
+      "load": 58
+    }
+  }
+}

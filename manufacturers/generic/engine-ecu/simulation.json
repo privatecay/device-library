@@ -1,0 +1,28 @@
+{
+  "fields": {
+    "rpm": {
+      "label": "Engine speed (rpm)",
+      "min": 0,
+      "max": 16000,
+      "step": 1
+    },
+    "oil": {
+      "label": "Oil temperature (°C)",
+      "min": -40,
+      "max": 200,
+      "step": 0.1
+    }
+  },
+  "deviceClass": 50,
+  "deviceFunction": 160,
+  "productCode": 505,
+  "instanceGroup": "engine",
+  "defaults": {
+    "modelId": "Engine ECU",
+    "manufacturerCode": 2046,
+    "values": {
+      "rpm": 2450,
+      "oil": 90
+    }
+  }
+}
