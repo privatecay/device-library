@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 120" width="1000" height="600" role="img" aria-labelledby="ip-title">
+  <title id="ip-title">Victron Energy Smart IP43 charger, 120–240 V, 12 V 30 A, three outputs</title>
+  <defs>
+    <linearGradient id="ip-rail">
+      <stop stop-color="#78706c"/><stop offset=".06" stop-color="#373539"/><stop offset=".27" stop-color="#29272b"/>
+      <stop offset=".67" stop-color="#14151a"/><stop offset="1" stop-color="#06090c"/>
+    </linearGradient>
+    <linearGradient id="ip-lip" x2="0" y2="1">
+      <stop stop-color="#008ac7"/><stop offset=".05" stop-color="#006597"/><stop offset=".56" stop-color="#00598e"/><stop offset="1" stop-color="#0081bc"/>
+    </linearGradient>
+    <linearGradient id="ip-enamel" x2="0" y2="1">
+      <stop stop-color="#005d98"/><stop offset=".022" stop-color="#007ac4"/><stop offset=".083" stop-color="#009ae5"/>
+      <stop offset=".39" stop-color="#019fe8"/><stop offset=".85" stop-color="#0096e2"/><stop offset=".94" stop-color="#008dd9"/>
+      <stop offset=".99" stop-color="#0066a7"/><stop offset="1" stop-color="#003454"/>
+    </linearGradient>
+    <linearGradient id="ip-cheek">
+      <stop stop-color="#0069ac"/><stop offset=".045" stop-color="#0c96e2"/><stop offset=".11" stop-color="#46b7f8"/>
+      <stop offset=".175" stop-color="#81ceff"/><stop offset=".24" stop-color="#37aff6"/><stop offset=".36" stop-color="#009de9"/>
+      <stop offset=".89" stop-color="#0096de"/><stop offset=".94" stop-color="#12acf2"/><stop offset=".98" stop-color="#079ada"/><stop offset="1" stop-color="#0074b8"/>
+    </linearGradient>
+    <linearGradient id="ip-edge" x2="0" y2="1">
+      <stop stop-color="#00629f"/><stop offset=".08" stop-color="#008ddd" stop-opacity=".23"/>
+      <stop offset=".91" stop-color="#1daaff" stop-opacity=".05"/><stop offset=".985" stop-color="#0065b0" stop-opacity=".86"/><stop offset="1" stop-color="#064370"/>
+    </linearGradient>
+    <linearGradient id="ip-label" x2=".62" y2=".95">
+      <stop stop-color="#009ce9"/><stop offset=".39" stop-color="#009be5"/><stop offset="1" stop-color="#008fdb"/>
+    </linearGradient>
+    <linearGradient id="ip-black" x2="0" y2="1">
+      <stop stop-color="#100f13"/><stop offset=".12" stop-color="#363638"/><stop offset=".45" stop-color="#252629"/>
+      <stop offset=".87" stop-color="#18171a"/><stop offset=".97" stop-color="#37363a"/><stop offset="1" stop-color="#111015"/>
+    </linearGradient>
+    <linearGradient id="ip-steel" x2=".93" y2=".3">
+      <stop stop-color="#574844"/><stop offset=".24" stop-color="#d3c8b6"/><stop offset=".43" stop-color="#fff"/>
+      <stop offset=".67" stop-color="#8595a2"/><stop offset=".85" stop-color="#c7d4e1"/><stop offset="1" stop-color="#625652"/>
+    </linearGradient>
+    <linearGradient id="ip-green" x2="0" y2="1">
+      <stop stop-color="#103528"/><stop offset=".24" stop-color="#21805e"/><stop offset=".51" stop-color="#57b392"/>
+      <stop offset=".91" stop-color="#77c7a7"/><stop offset="1" stop-color="#267554"/>
+    </linearGradient>
+    <radialGradient id="ip-glow">
+      <stop stop-color="#b9ffff"/><stop offset=".39" stop-color="#34f3ff"/><stop offset="1" stop-color="#57edff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ip-storage">
+      <stop stop-color="#89ffbc"/><stop offset=".39" stop-color="#17fb84"/><stop offset="1" stop-color="#12ed98" stop-opacity="0"/>
+    </radialGradient>
+    <path id="ip-shoulder" d="M56 54Q56 7 113 4L202 0L211 8V644L202 656L106 652Q56 648 56 599Z"/>
+    <g id="ip-screw">
+      <circle r="8.7" fill="#133833"/><circle r="7.4" cy="-1" fill="url(#ip-steel)"/>
+      <path d="M-1.5-8V6H1.5V-8" fill="#30343c"/><path d="M-1.5-8V6" stroke="#f6e4c8"/>
+    </g>
+    <g id="ip-clamp">
+      <circle r="20.8" fill="#020307" stroke="#646367" stroke-width="1.8"/>
+      <circle cy="-7" r="14" fill="url(#ip-black)"/>
+      <path d="M-13-9H13V-4H-13Z" fill="#020408"/><path d="M-13-9H13" stroke="#57595d" stroke-width="1.6"/>
+    </g>
+    <g id="ip-coil" fill="none" stroke="white" stroke-width="4" stroke-linecap="round">
+      <path d="M1 16Q2 5 8 1M8 16Q9 5 15 1M15 16Q16 5 22 1M22 16C23-4 38-4 39 16M29 4Q24 18 29 30"/>
+      <path d="M59 16Q58 27 52 31M52 16Q51 27 45 31M45 16Q44 27 38 31M38 16C37 36 22 36 21 16M31 28Q36 14 31 2"/>
+    </g>
+  </defs>
+  <!-- Rev02 orthographic envelope in quarter millimetres. -->
+  <g transform="translate(23.62361 4.8) scale(.15367483)" font-family="Arial, Helvetica, sans-serif" fill="#f9fcff">
+    <path fill="url(#ip-rail)" fill-rule="evenodd" d="M0 19H99V676H0V548H44A12 12 0 0 0 44 524H0ZM32 159A12 12 0 0 1 56 159V186A24 24 0 1 1 32 186Z"/>
+    <path fill="url(#ip-rail)" fill-rule="evenodd" d="M895 19H994V524H950A12 12 0 0 0 950 548H994V676H895ZM938 159A12 12 0 0 1 962 159V186A24 24 0 1 1 938 186Z"/>
+    <path d="M1 524H43M993 524H950M1 549H43M993 549H950M1 675H70M993 675H924" stroke="#938782" stroke-width="2"/>
+    <g fill="url(#ip-steel)">
+      <ellipse cx="55" cy="61" rx="9" ry="12"/><ellipse cx="939" cy="61" rx="9" ry="12"/>
+      <ellipse cx="55" cy="610" rx="9" ry="12"/><ellipse cx="939" cy="610" rx="9" ry="12"/>
+    </g>
+    <path d="M54 23Q54 10 70 9L202 0L211 8Q497 0 783 8L792 0L924 9Q940 10 940 23V649Q940 663 923 663L789 669H205L71 663Q54 663 54 649Z" fill="url(#ip-lip)"/>
+    <!-- IEC retaining wire and two detachable signal plugs project past the housing. -->
+    <path d="M128 642H866V665H128Z" fill="url(#ip-black)"/>
+    <rect x="151" y="652" width="217" height="35" rx="9" fill="url(#ip-black)" stroke="#07090a" stroke-width="2"/>
+    <path d="M184 684V690H218V707Q218 714 226 714H268Q276 714 276 707V690H331V684" fill="none" stroke="#382f2b" stroke-width="8.8" stroke-linejoin="round"/>
+    <path d="M184 684V690H218V707Q218 714 226 714H268Q276 714 276 707V690H331V684" fill="none" stroke="url(#ip-steel)" stroke-width="5.8"/>
+    <path d="M141 678H170V700H141ZM320 678H349V700H320Z" fill="url(#ip-steel)" stroke="#413a36"/>
+    <path d="M651 685Q651 709 664 709T677 685" stroke="#181820" fill="none" stroke-width="10"/>
+    <path d="M648 685Q648 710 664 710T680 685" stroke="#73777c" fill="none" stroke-width="2"/>
+    <path d="M640 657H688V698H640ZM777 657H850V700H777Z" fill="url(#ip-green)" stroke="#305048" stroke-width="2"/>
+    <use xlink:href="#ip-screw" transform="translate(652 678) rotate(-12)"/><use xlink:href="#ip-screw" transform="translate(676 678) rotate(42)"/>
+    <use xlink:href="#ip-screw" transform="translate(789 678) rotate(78)"/><use xlink:href="#ip-screw" transform="translate(813 678) rotate(21)"/><use xlink:href="#ip-screw" transform="translate(837 678) rotate(55)"/>
+    <path d="M646 692H658M670 692H682M783 693H795M807 693H819M831 693H843" stroke="#125338" stroke-width="4"/>
+    <path d="M130 11Q497 -1 864 11V652H130Z" fill="url(#ip-enamel)"/>
+    <g fill="url(#ip-cheek)">
+      <use xlink:href="#ip-shoulder"/><use xlink:href="#ip-shoulder" transform="translate(994 0) scale(-1 1)"/>
+    </g>
+    <g fill="url(#ip-edge)">
+      <use xlink:href="#ip-shoulder"/><use xlink:href="#ip-shoulder" transform="translate(994 0) scale(-1 1)"/>
+    </g>
+    <path d="M202 19V630M792 19V630" stroke="#64cdff" stroke-opacity=".32" stroke-width="3"/>
+    <rect x="219" y="89" width="557" height="489" rx="9" fill="#006397"/>
+    <rect x="218" y="87" width="556" height="488" rx="8" fill="url(#ip-label)" stroke="#0070ab"/>
+    <use xlink:href="#ip-coil" x="249" y="113"/>
+    <text x="311" y="127" font-size="21" font-weight="bold" stroke="#fff" stroke-width=".65">victron energy</text>
+    <text x="332" y="136" font-size="6.8" font-weight="bold" letter-spacing="4">BLUE POWER</text>
+    <path d="M220 165H773M220 214H773" stroke="#e4fbff" stroke-width="2"/>
+    <g font-size="24">
+      <text x="249" y="198" font-weight="bold" stroke="#fff" stroke-width=".9">smart</text><text x="320" y="198">charger</text>
+      <text x="552" y="198">12</text><text x="596" y="198">30</text><text x="644" y="198" font-size="22">3 outputs</text>
+    </g>
+    <g font-weight="bold" font-size="7.8">
+      <text transform="translate(587 199) rotate(-90)">VOLT</text><text transform="translate(631 198) rotate(-90)">AMP</text>
+    </g>
+    <path d="M591 179V201M636 179V201" stroke="#fff" stroke-width="2"/>
+    <path d="M269 268H259Q259 258 272 258Q289 258 298 250V268H291M306 268H303V249Q319 249 327 239V268H323M339 268H335V239H357V268H353M368 268H364V239Q368 249 376 249H393V268H387M406 268H400V249Q408 255 419 255H442V268H434" fill="none" stroke="#fff" stroke-linejoin="round" stroke-width="2.7"/>
+    <g>
+      <circle cx="277" cy="267" r="3.6"/><circle cx="315" cy="267" r="3.6"/><circle cx="346" cy="267" r="3.6"/>
+      <circle cx="378" cy="267" r="3.6"/><circle cx="422" cy="267" r="11" fill="url(#ip-storage)"/>
+      <circle cx="660" cy="241" r="3.8"/><circle cx="660" cy="267" r="3.8"/>
+      <rect x="679" y="229" width="17" height="23" rx="8"/>
+      <path d="M683 236L692 245L687 249V232L692 237L683 246" fill="none" stroke="#008cd4" stroke-width="1.7"/>
+    </g>
+    <g font-size="8.9" font-weight="bold" text-anchor="middle">
+      <text x="277" y="284">LOW</text><text x="315" y="284">BULK</text><text x="346" y="284">ABS</text>
+      <text x="378" y="284">FLOAT</text><text x="422" y="284">STORAGE</text><text x="695" y="271">ALARM</text>
+    </g>
+    <rect x="218" y="300" width="556" height="20" fill="#ffa33e"/>
+    <circle cx="610" cy="387" r="26" fill="none" stroke="#f5fcff" stroke-width="2.4"/>
+    <text x="610" y="391" font-size="11" font-weight="bold" text-anchor="middle">MODE</text>
+    <circle cx="660" cy="353" r="11" fill="url(#ip-glow)"/><circle cx="660" cy="376" r="3.6"/>
+    <circle cx="660" cy="400" r="3.6"/><circle cx="660" cy="424" r="3.6"/>
+    <g font-weight="bold" font-size="9.5">
+      <text x="679" y="357">NORMAL (14.4V)</text><text x="679" y="380">HIGH (14.7V)</text>
+      <text x="679" y="404">RECONDITION</text><text x="679" y="428">LI-ION</text>
+    </g>
+    <g font-size="13">
+      <text x="228" y="399">120-240V</text><text x="228" y="413">50-60Hz 470W</text>
+      <text x="252" y="427">12V | 30A</text>
+    </g>
+    <path d="M229 421H247M229 425H233M236 425H240M243 425H247" stroke="#fff" stroke-width="1.5"/>
+    <g fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round">
+      <path d="M225 492L236 473L247 492ZM237 477L233 484H238L236 489M259 475L270 473L281 475V492L270 490L259 492ZM270 473V490M294 492L304 473L314 492ZM298 489H310"/>
+      <path d="M301 488Q298 485 301 481M304 488Q301 485 304 481M307 488Q304 485 307 481" stroke-width="1.2"/>
+      <path d="M385 473A9 9 0 0 0 385 491M405 473A9 9 0 0 0 405 491M396 482H404" stroke-width="3.2"/>
+      <path d="M417 492L430 473L443 492ZM436 483A6 6 0 1 1 430 478M427 483L430 486L437 478"/>
+    </g>
+    <text x="273" y="487" font-weight="bold" font-size="11">i</text><text x="322" y="491" font-size="19">IP43</text>
+    <g font-size="12.2">
+      <text x="225" y="539">Before charging read the instructions　|　Disconnect the supply before making or breaking the</text>
+      <text x="225" y="553">connections to the battery　|　Warning: Explosive gases, prevent flames and sparks, provide</text>
+      <text x="225" y="567">adequate ventilation during charging　|　Charges lead-acid or li-ion batteries only</text>
+    </g>
+    <rect x="377" y="601" width="240" height="70" rx="24" fill="#0b1c26" opacity=".75"/>
+    <rect x="380" y="604" width="234" height="73" rx="21" fill="url(#ip-black)" stroke="#121317" stroke-width="2"/>
+    <rect x="392" y="616" width="210" height="48" rx="13" fill="#303034" stroke="#141519" stroke-width="2.8"/>
+    <path d="M392 651V629Q392 617 405 617H589Q601 617 601 629V651M497 608V613M497 667V674" fill="none" stroke="#68686a" stroke-width="1.6"/>
+    <use xlink:href="#ip-clamp" transform="translate(429 641) rotate(64)"/>
+    <use xlink:href="#ip-clamp" transform="translate(474 641) rotate(-45)"/>
+    <use xlink:href="#ip-clamp" transform="translate(520 641) rotate(20)"/>
+    <use xlink:href="#ip-clamp" transform="translate(565 641) rotate(-5)"/>
+  </g>
+</svg>

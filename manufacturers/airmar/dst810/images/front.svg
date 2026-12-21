@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 120" width="1000" height="600" role="img" aria-labelledby="dst-title">
+  <title id="dst-title">Airmar DST810 underwater face, with the acoustic window at left and rounded paddlewheel at right</title>
+  <defs>
+    <radialGradient id="dst-resin" cx=".33" cy=".35" r=".71">
+      <stop stop-color="#676765"/><stop offset=".24" stop-color="#575757"/><stop offset=".57" stop-color="#494949"/>
+      <stop offset=".81" stop-color="#414141"/><stop offset="1" stop-color="#393939"/>
+    </radialGradient>
+    <radialGradient id="dst-roll">
+      <stop offset=".54" stop-color="#242322" stop-opacity=".4"/><stop offset=".564" stop-color="#93928c" stop-opacity=".12"/>
+      <stop offset=".61" stop-color="#525250" stop-opacity=".03"/><stop offset=".72" stop-color="#838482" stop-opacity=".085"/>
+      <stop offset=".804" stop-color="#202222" stop-opacity=".13"/><stop offset=".867" stop-color="#17181a" stop-opacity=".38"/>
+      <stop offset=".938" stop-color="#28292b" stop-opacity=".23"/><stop offset=".982" stop-color="#d7d5cd" stop-opacity=".14"/>
+      <stop offset=".996" stop-color="#e1dfd5" stop-opacity=".47"/><stop offset="1" stop-color="#292827" stop-opacity=".75"/>
+    </radialGradient>
+    <linearGradient id="dst-falloff" x1=".1" y1=".15" x2=".88" y2=".92">
+      <stop stop-color="#f8f5ed" stop-opacity=".44"/><stop offset=".11" stop-color="#ccccbf" stop-opacity=".13"/>
+      <stop offset=".36" stop-color="#888887" stop-opacity="0"/><stop offset=".69" stop-color="#454649" stop-opacity=".04"/>
+      <stop offset=".84" stop-color="#93918a" stop-opacity=".11"/><stop offset="1" stop-color="#efe9dc" stop-opacity=".39"/>
+    </linearGradient>
+    <radialGradient id="dst-glint">
+      <stop stop-color="#f8f6e9" stop-opacity=".8"/><stop offset=".23" stop-color="#f8f6ea" stop-opacity=".52"/>
+      <stop offset=".58" stop-color="#deded4" stop-opacity=".21"/><stop offset="1" stop-color="#b2b3ad" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="dst-sheen" xlink:href="#dst-glint" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(0 -342) scale(119 27)"/>
+    <radialGradient id="dst-recess" cx=".36" cy=".32" r=".71">
+      <stop stop-color="#0a0909"/><stop offset=".39" stop-color="#161515"/><stop offset=".59" stop-color="#393733"/>
+      <stop offset=".715" stop-color="#8c8a81"/><stop offset=".9" stop-color="#535250"/><stop offset="1" stop-color="#3e3e3c"/>
+    </radialGradient>
+    <radialGradient id="dst-window" cx=".57" cy=".35" r=".72">
+      <stop stop-color="#656460"/><stop offset=".48" stop-color="#5e5d59"/><stop offset=".91" stop-color="#504f4c"/>
+      <stop offset="1" stop-color="#42413f"/>
+    </radialGradient>
+    <linearGradient id="dst-window-edge" x1="0" y1=".2" x2=".92" y2=".8">
+      <stop stop-color="#868581"/><stop offset=".22" stop-color="#62615f"/><stop offset=".51" stop-color="#444442"/>
+      <stop offset=".87" stop-color="#7f7f79"/><stop offset="1" stop-color="#302e2d"/>
+    </linearGradient>
+    <radialGradient id="dst-well" cx=".64" cy=".53" r=".48">
+      <stop stop-color="#2b211d"/><stop offset=".48" stop-color="#181212"/><stop offset=".79" stop-color="#0a0708"/>
+      <stop offset="1" stop-color="#030304"/>
+    </radialGradient>
+    <linearGradient id="dst-hub" x2="0" y2="1">
+      <stop stop-color="#120f0f"/><stop offset=".12" stop-color="#392c2a"/><stop offset=".25" stop-color="#64524a"/>
+      <stop offset=".36" stop-color="#938174"/><stop offset=".48" stop-color="#685550"/><stop offset=".69" stop-color="#423534"/>
+      <stop offset=".91" stop-color="#271e1e"/><stop offset="1" stop-color="#151010"/>
+    </linearGradient>
+    <linearGradient id="dst-wheel">
+      <stop stop-color="#211a1a"/><stop offset=".06" stop-color="#463533"/><stop offset=".185" stop-color="#78615a"/>
+      <stop offset=".35" stop-color="#7a6862"/><stop offset=".6" stop-color="#685550"/><stop offset=".76" stop-color="#4e3e3b"/>
+      <stop offset=".89" stop-color="#3b2b29"/><stop offset="1" stop-color="#150e0f"/>
+    </linearGradient>
+    <linearGradient id="dst-neck" x2="0" y2="1">
+      <stop stop-color="#140f10" stop-opacity=".84"/><stop offset=".17" stop-color="#2a2020" stop-opacity=".27"/>
+      <stop offset=".335" stop-color="#201b19" stop-opacity=".11"/><stop offset=".5" stop-color="#261919" stop-opacity=".58"/>
+      <stop offset=".655" stop-color="#9c8b81" stop-opacity=".37"/><stop offset=".74" stop-color="#c7b9aa" stop-opacity=".54"/>
+      <stop offset=".88" stop-color="#412f2e" stop-opacity=".22"/><stop offset="1" stop-color="#211919" stop-opacity=".67"/>
+    </linearGradient>
+    <radialGradient id="dst-tip" cx=".37" cy=".3" r=".63">
+      <stop stop-color="#b5a494"/><stop offset=".14" stop-color="#89796c"/><stop offset=".36" stop-color="#604e46"/>
+      <stop offset=".68" stop-color="#362825"/><stop offset="1" stop-color="#2b201e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dst-blade" x1=".07" y1=".89" x2=".9" y2=".24">
+      <stop stop-color="#9e8b7c"/><stop offset=".13" stop-color="#85736a"/><stop offset=".34" stop-color="#6a5955"/>
+      <stop offset=".64" stop-color="#51403e"/><stop offset=".86" stop-color="#3b2a29"/><stop offset="1" stop-color="#211514"/>
+    </linearGradient>
+    <linearGradient id="dst-flat" x2=".12" y2="1">
+      <stop stop-color="#886f67"/><stop offset=".48" stop-color="#68524e"/><stop offset=".955" stop-color="#5d4a46"/>
+      <stop offset="1" stop-color="#aa978e"/>
+    </linearGradient>
+    <pattern id="dst-grain" patternUnits="userSpaceOnUse" width="21" height="23">
+      <path d="M3 2h2M11 1h1M17 7h1M7 10h2M14 15h2M5 19h1M20 22h1" stroke="#e4e4df" stroke-width="1.45"/>
+      <path d="M1 13h2M9 7h1M18 3h2M13 10h2M9 16h2M4 21h1M18 19h2" stroke="#050505" stroke-width="2.1"/>
+    </pattern>
+    <g id="dst-dimple">
+      <circle r="13" fill="url(#dst-recess)"/>
+      <ellipse cx="1" cy="1.5" rx="4.4" ry="5.9" fill="#53504b" transform="rotate(-36)"/>
+      <ellipse cx="2" cy="2" rx="2.4" ry="3.5" fill="#aaa99f" opacity=".62"/>
+      <path d="M-9 7Q0 18 10 6" fill="none" stroke="#b9b8b0" stroke-width="1.3" opacity=".4"/>
+    </g>
+    <!-- Shallow molded lettering follows the flange, not the removable insert. -->
+    <path id="dst-a" d="M-18-257L-2-300H3L18-257M-11-272H11"/>
+    <path id="dst-r" d="M-13-257V-300H0Q15-300 15-288Q15-277 0-277H-13M1-277L15-257"/>
+    <path id="dst-reg" stroke-width="2.3" d="M11-291a11 11 0 1 0-22 0a11 11 0 1 0 22 0M-4-284V-297H1Q5-297 5-293.5Q5-290 1-290H-4M0-290L4-284"/>
+    <g id="dst-marks" fill="none" stroke-width="6" stroke-linejoin="round">
+      <use xlink:href="#dst-a" transform="rotate(-86)"/>
+      <path transform="rotate(-78)" d="M0-300V-257"/>
+      <use xlink:href="#dst-r" transform="rotate(-70)"/>
+      <path transform="rotate(-59)" d="M-18-257V-300H-14L0-261L14-300H18V-257"/>
+      <use xlink:href="#dst-a" transform="rotate(-47)"/>
+      <use xlink:href="#dst-r" transform="rotate(-36)"/>
+      <use xlink:href="#dst-reg" transform="rotate(-27.5)"/>
+      <use xlink:href="#dst-a" transform="rotate(13)"/>
+      <path transform="rotate(23)" d="M-14-258V-299H1Q14-299 14-289Q14-279 1-279H-14M1-279Q16-279 16-268Q16-258 1-258H-14"/>
+      <path transform="rotate(33)" d="M-17-300L0-278L17-300M0-278V-257"/>
+      <path transform="rotate(43)" d="M16-291C11-305-17-305-17-279C-17-253 11-252 16-266"/>
+      <use xlink:href="#dst-reg" transform="rotate(51)"/>
+      <path transform="rotate(63)" d="M-14-300V-257M14-300V-257M-14-278H14"/>
+      <path transform="rotate(71)" d="M-9-276H9"/>
+      <path transform="rotate(79)" d="M-14-289C-14-305 14-306 14-289C14-278-12-272-14-258H16"/>
+      <path transform="rotate(89)" d="M-15-299H14Q-5-274-5-257"/>
+    </g>
+    <path id="dst-window-face" d="M-1-200C-112-200-201-111-201 0C-201 112-111 200-1 200Q4 200 4 194V54Q4 39 8 25Q14 0 8-24Q4-39 4-54V-194Q4-200-1-200Z"/>
+    <path id="dst-paddle" d="M42-102C42-150 117-151 117-104L114-49C113-31 119-25 119-5C119 10 114 18 115 31L118 94Q119 131 82 136Q41 139 41 99L44 29C44 12 38 7 39-8C40-20 46-34 45-49Z"/>
+  </defs>
+  <g transform="translate(100 60) scale(.1472)">
+    <circle r="375" fill="url(#dst-resin)"/>
+    <circle r="375" fill="url(#dst-roll)"/>
+    <circle r="375" fill="url(#dst-falloff)"/>
+    <circle r="374" fill="url(#dst-sheen)" transform="rotate(-16)" opacity=".79"/>
+    <circle r="374" fill="url(#dst-sheen)" transform="rotate(-74)" opacity=".29"/>
+    <path d="M-22 217L-11 372M21 217L13 372" stroke="#212120" stroke-width="2" opacity=".29"/>
+    <path d="M-20 217L-9 372M23 217L15 372" stroke="#a8a7a1" stroke-width="1.4" opacity=".24"/>
+    <use xlink:href="#dst-marks" stroke="#bdbab1" opacity=".2" x="1.8" y="1.8"/>
+    <use xlink:href="#dst-marks" stroke="#141314" opacity=".46" x="-1" y="-1"/>
+    <use xlink:href="#dst-marks" stroke="#575754" opacity=".83"/>
+    <circle r="374" fill="url(#dst-grain)" opacity=".046" transform="rotate(28)"/>
+    <circle r="440" fill="url(#dst-grain)" opacity=".045" transform="scale(.85) rotate(-9)"/>
+    <use xlink:href="#dst-dimple" y="-226"/>
+    <use xlink:href="#dst-dimple" x="-195.7" y="113"/>
+    <use xlink:href="#dst-dimple" x="195.7" y="113"/>
+    <!-- Looking along the through-hull axis: the cable, threads and nut sit behind this face. -->
+    <circle r="207" fill="#131313" stroke="url(#dst-window-edge)" stroke-width="2"/>
+    <circle r="204" fill="url(#dst-well)"/>
+    <path d="M166-112Q177-108 183-86Q205-37 201 9Q201 61 175 97Q162 105 157 89L156 48Q147 31 148 2Q147-17 156-39L159-98Q160-111 166-112Z" fill="url(#dst-window)" stroke="#141213" stroke-width="3"/>
+    <path d="M164-99L161-38Q152-20 152 3Q151 26 160 47V87" fill="none" stroke="#848078" stroke-width="2" opacity=".49"/>
+    <path d="M1-49Q18-69 40-66H127Q137-65 147-54Q134 2 146 58L123 68H38Q10 61 1 45Z" fill="url(#dst-hub)"/>
+    <path d="M138-59Q124-3 139 60M27-65Q10 3 29 62" fill="none" stroke="#150f10" stroke-width="7" opacity=".53"/>
+    <path d="M130-35Q122 0 131 33" fill="none" stroke="#a78d82" stroke-width="4" opacity=".23"/>
+    <use xlink:href="#dst-paddle" fill="url(#dst-wheel)"/>
+    <use xlink:href="#dst-paddle" fill="url(#dst-neck)"/>
+    <ellipse cx="80" cy="-95" rx="38" ry="42" fill="url(#dst-tip)"/>
+    <ellipse cx="71" cy="-111" rx="9" ry="6" fill="url(#dst-glint)" opacity=".59"/>
+    <path d="M45 30L41 99Q41 138 82 136Q119 134 118 94L115 30Q83 40 45 30Z" fill="#1c1110" opacity=".42"/>
+    <path d="M40 40Q38 25 48 19L111 16Q121 30 120 42Q119 80 81 80Q42 80 40 40Z" fill="url(#dst-blade)" stroke="#231817" stroke-width="1.6"/>
+    <path d="M45-2C52 13 39 13 40 31Q75 45 119 31C119 15 108 12 114-4Q80 5 45-2Z" fill="url(#dst-flat)"/>
+    <path d="M41 31Q75 45 118 31" fill="none" stroke="#cab4a7" stroke-width="2" opacity=".7"/>
+    <path d="M46 39Q47 66 70 73" stroke="#a7978d" stroke-width="3.5" fill="none" opacity=".43"/>
+    <use xlink:href="#dst-window-face" fill="url(#dst-window)" stroke="url(#dst-window-edge)" stroke-width="3"/>
+    <use xlink:href="#dst-window-face" fill="url(#dst-grain)" opacity=".042"/>
+    <path d="M-191-53Q-146-196-5-196M-196 28Q-174 181-10 197" fill="none" stroke="#b5b3a9" stroke-width="1.6" opacity=".22"/>
+    <ellipse cx="-34" cy="16" rx="6" ry="14" transform="rotate(-15 -34 16)" fill="#3a3936" stroke="#807d79" stroke-width="1.5" opacity=".33"/>
+  </g>
+</svg>

@@ -1,0 +1,52 @@
+name: New equipment
+description: Suggest a marine equipment model or a distinct variant for the catalog.
+title: "Add equipment: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the [catalog](https://github.com/privatecay/device-library/tree/main/manufacturers) and [existing issues](https://github.com/privatecay/device-library/issues) for the model, aliases and part numbers.
+        If already listed, [suggest a correction](https://github.com/privatecay/device-library/issues/new?template=correction.yml) instead.
+
+        Follow [EQUIPMENT_SPEC.md](https://github.com/privatecay/device-library/blob/main/EQUIPMENT_SPEC.md). A partial record is welcome. Use `NA` for missing facts or sources, and flag uncertain claims as unverified.
+  - type: input
+    id: manufacturer
+    attributes:
+      label: Manufacturer
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model or product family
+      description: Include the exact printed suffix if known. Never include a serial number.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Product details
+      description: What does it do? Include any aliases, SKU, revision, region, voltage or kit details that distinguish it from similar models.
+  - type: textarea
+    id: pgns
+    attributes:
+      label: NMEA 2000 PGNs (optional)
+      description: If known, share the model's transmit and receive lists, firmware version, rates and manual pages. Note any required gateway. We research PGNs even if you leave this blank.
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources checked
+      description: Link each fact to the manufacturer's public product page, drawing or manual for this variant. Include revision, page, units and conditions where relevant. Enter NA if no source was found.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked for duplicate entries and requests, including aliases and part numbers.
+          required: true
+        - label: I verified facts against available sources for this variant or marked them as unverified.
+          required: true
+        - label: I removed serial numbers, boat identifiers, network addresses and all sensitive or private data from text, links and attachments.
+          required: true

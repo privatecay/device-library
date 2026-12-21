@@ -1,10 +1,69 @@
 # PrivateCay Device Library
 
-Browse [manufacturers](manufacturers) for marine instruments, function tags,
-protocols and simulated NMEA 2000 measurements. These profiles describe what
-[Marine Instrument Lab](https://github.com/privatecay/marine-instrument-lab)
-can reproduce, not the full specification of each product. A profile may
-represent a gateway's output instead of a device directly on the bus.
+**[Browse the live device catalog](https://privatecay.github.io/device-library/)** ·
+[Search NMEA 2000 PGNs](https://privatecay.github.io/device-library/pgns/)
+
+This is the growing source catalog for
+[Marine Instrument Lab](https://github.com/privatecay/marine-instrument-lab).
+It supplies device records, illustrations and NMEA 2000 simulation profiles
+for building virtual boats. Marine Instrument Lab uses a pinned version of
+the library, so a newly listed device may not yet be available to simulate.
+
+You can search and compare equipment on the website without installing the
+simulator. Each [model record](manufacturers) collects specifications, sources
+and open questions. We list equipment as soon as it's identified and add
+verified details over time. `NA` means we couldn't locate a value, not zero
+or not applicable.
+
+## Preview locally
+
+With Node 22+ and npm, run `npm run preview` and open
+[the local library](http://127.0.0.1:4173/). No dependency installation,
+simulator or Conn checkout is required. Run `npm run build` after edits
+and refresh. The generated `dist/` directory can be served under any base path.
+
+- Press `/` to search by model, alias, identifier, function, protocol or PGN.
+  Filters and search terms are saved in the URL. The voltage filter uses
+  documented supply ratings, not simulated readings.
+- Select **Compare** on two to four devices. The comparison URL includes the
+  selected profiles. Device permalinks use `devices/<profile>/`, so keep IDs stable.
+- Metric/imperial display and dark mode are local preferences. Converted
+  quantities are rounded; original source text is preserved.
+- Branded products use [reviewed model-specific artwork](EQUIPMENT_SPEC.md#2-produce-the-image-set)
+  marked `status: "approved"` in `views`. Only `front` is a primary image.
+  Without one, the site shows a category icon, never a simulator substitute.
+  Only Generic fixtures use the simulator sprite. Remote photo references stay
+  in the catalog records for research and are not published as site links.
+  Off-site links open in a new window.
+
+### NMEA 2000 PGNs
+
+Open the [PGN directory](https://privatecay.github.io/device-library/pgns/) to search by decimal or hexadecimal
+number, name, field or device. Filter by documented transmit/receive support
+or simulator output. Each `pgns/<number>/` page links back to the relevant
+devices. For example, [127508](https://privatecay.github.io/device-library/pgns/127508/) distinguishes
+the Control 1's battery voltage field from the SmartShunt simulation.
+
+The site uses a local, reduced copy of [CANboat v10.0.0](https://github.com/canboat/canboat/tree/v10.0.0)
+([Apache 2.0 and attribution](site/canboat-license.txt)), not the official NMEA
+standard. Its field definitions and reference intervals are not evidence that a
+device implements a particular variant, field or rate. New device records are
+indexed at build time even if a PGN is absent from the reference.
+
+To refresh the definitions, review the release and license, update the pinned
+version in `scripts/import-pgns.js` and run `node scripts/import-pgns.js`
+with `gh` and `curl`. Review the generated data, run `npm test` and rebuild.
+Normal builds and previews require no downloads.
+
+### GitHub Pages
+
+The [Pages workflow](.github/workflows/pages.yml) tests and builds pull requests.
+After a successful build on `main`, GitHub Actions publishes only `dist/`
+to the [live catalog](https://privatecay.github.io/device-library/).
+The workflow can also be run manually from `main`. The submission and correction
+links use the repository's public [GitHub issue forms](.github/ISSUE_TEMPLATE).
+Never commit private data or third-party assets without redistribution rights,
+even if the site generator excludes them.
 
 ## Use the data
 
@@ -16,23 +75,48 @@ import { catalog, simulations } from "./index.js";
 
 const sensor = catalog.manufacturers.Airmar.DST810;
 console.log(sensor.functions, simulations[sensor.profile].fields);
+
+const battery = catalog.manufacturers["Epoch Batteries"].DP12300H;
+console.log(battery.specifications.dimensions, battery.gaps);
 ```
 
 `instruments.svg` contains original illustrations indexed by profile ID, each
 with a `0 0 200 120` viewBox. They are illustrative, not installation drawings.
+The loader combines `device.json` with the optional `specifications.json`
+fields (`identity`, `sources`, `views`, `specifications`, `gaps`). A summary
+without a detailed record returns `specifications: "NA"`. View assets are
+relative to the model folder or `NA`. `simulation.json` is loaded separately;
+simulated readings may represent a gateway, not native capabilities.
 
-## Add an instrument
+## Add or update an instrument
 
-1. Copy [the DST810 example](manufacturers/airmar/dst810) to
-   `manufacturers/<manufacturer>/<model>/` using lowercase, hyphenated slugs.
-2. Set the display names, stable unique profile ID, description, functions,
-   protocols and simulated PGNs in `device.json`. Add an original SVG symbol
-   matching the profile ID. Include sources for factual changes in your PR.
-3. For a catalog-only entry omit `simulation.json` and use `simulatedPGNs: []`.
+First [check for duplicates](EQUIPMENT_SPEC.md#check-every-submission-for-duplicates).
+Run `node scripts/check-duplicates.js "Precision 9"` with the submitted model,
+then try any part numbers separately. For a confirmed match, compare both
+records with the manufacturer's sources and merge verified updates into the
+existing folder. Preserve its profile ID and simulation. An incoming `NA`
+never replaces a known value.
+
+Use `manufacturers/<manufacturer>/<model>/` from the start, even when the
+manufacturer has only one model. There is no draft queue. See the
+[directory layout](EQUIPMENT_SPEC.md#directory-layout).
+
+1. Create or update `device.json` with display names, a unique stable profile ID,
+   description, functions, protocols and simulated PGNs. For the summary format,
+   see [DST810](manufacturers/airmar/dst810/device.json).
+2. Follow the [equipment checklist](EQUIPMENT_SPEC.md) to add sources, artwork,
+   normalized measurements and gaps. Mark unavailable facts and assets `"NA"`.
+   Keep competing claims separate. Do not invent missing ratings or images.
+3. [Research NMEA 2000 PGNs](EQUIPMENT_SPEC.md#research-nmea-2000-pgns-for-every-submission)
+   for every submission, including catalog-only devices. Cite transmit and
+   receive support by firmware revision, or document gaps or non-applicability.
+4. For a catalog-only entry omit `simulation.json` and use `simulatedPGNs: []`.
    For a simulator profile include editable fields, valid defaults and
-   simulated sender information. New message behavior belongs in Marine
-   Instrument Lab, not this repository.
-4. Run `node --test` and check the illustration in the simulator.
+   simulated sender information, plus a matching `instruments.svg` symbol.
+   New message behavior belongs in
+   [Marine Instrument Lab](https://github.com/privatecay/marine-instrument-lab).
+5. Run `node --test` (includes the catalog-wide duplicate check) and review
+   the facts and artwork provided.
 
 Do not contribute boat exports, real serial numbers, network addresses,
 customer captures or artwork you do not have permission to share.

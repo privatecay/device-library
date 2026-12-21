@@ -1,0 +1,204 @@
+{
+  "identity": {
+    "manufacturer": "Victron Energy",
+    "model": "Orion XS 12/12-50A DC-DC battery charger",
+    "partNumber": "ORI121217040",
+    "category": "Non-isolated alternator / DC-DC battery charger and adjustable DC power supply",
+    "status": "published",
+    "sourceIds": ["product","drawing","manual"],
+    "hardwareRevision": "NA"
+  },
+  "sources": {
+    "product": {
+      "publisher": "Victron Energy",
+      "title": "Orion XS DC-DC battery chargers",
+      "url": "https://www.victronenergy.com/dc-dc-converters/orion-xs-dc-dc-battery-chargers",
+      "section": "Downloads and photographs explicitly marked 12/12-50A Non-isolated, not 70A or 1400",
+      "accessed": "2026-12-21"
+    },
+    "manual": {
+      "publisher": "Victron Energy",
+      "title": "Manual - Orion XS 12/12-50A DC-DC battery charger",
+      "documentNumber": "124067",
+      "revision": "Rev 12 - 09/2026",
+      "url": "https://www.victronenergy.com/upload/documents/Orion_XS_12-12-50A_DC-DC_battery_charger/124067-Orion_XS_DC-DC_battery_charger-pdf-en.pdf",
+      "section": "12/12-50A edition §§1–3 (installation pp. 5–15), 4.4.6, 6.1 including notes 1–5, 6.3",
+      "accessed": "2026-12-21"
+    },
+    "drawing": {
+      "publisher": "Victron Energy",
+      "title": "Dimension Drawing - Orion XS",
+      "revision": "Rev02",
+      "url": "https://www.victronenergy.com/upload/documents/DimensionDrawing-ORI121217040-Orion-XS-12-12-50A-DC-DC-battery-charger.pdf",
+      "section": "Sheet 1, ORI121217040 12/12-50A",
+      "accessed": "2026-12-21"
+    }
+  },
+  "views": {
+    "front": {
+      "sourceIds": ["product","drawing"],
+      "orientation": "Upright labeled face, terminals down. Victron names this orthogonal photograph 'top'.",
+      "referenceUrl": "https://www.victronenergy.com/upload/documents/Orion%20XS%2012_12-50A%20Non-isolated%20DC-DC%20charger%20%28top%29.png",
+      "asset": "images/front.svg",
+      "alt": "Blue Victron Energy Orion XS 12/12-50A charger with three indicators and the terminal cover at the bottom.",
+      "creator": "Device library, original vector redraw",
+      "status": "approved",
+      "permission": "Original catalog illustration; reference photo not redistributed.",
+      "notes": "Matched model text, supply, output, power, IP rating, LEDs and terminals against the photograph. QR code and some small compliance marks omitted."
+    },
+    "left": {
+      "sourceIds": ["product"],
+      "referenceUrl": "https://www.victronenergy.com/upload/documents/Orion%20XS%2012_12-50A%20Non-isolated%20DC-DC%20charger%20%28left%29.png",
+      "asset": "NA"
+    },
+    "right": {
+      "sourceIds": ["product"],
+      "referenceUrl": "https://www.victronenergy.com/upload/documents/Orion%20XS%2012_12-50A%20Non-isolated%20DC-DC%20charger%20%28right%29.png",
+      "asset": "NA"
+    },
+    "top": {
+      "sourceIds": ["product"],
+      "reason": "No verified edge view opposite the terminals. Manufacturer's top photo is used as the catalog front.",
+      "asset": "NA"
+    },
+    "oblique": {
+      "sourceIds": ["product"],
+      "orientation": "Victron's front photograph is angled toward the terminal edge, not square to the label.",
+      "referenceUrl": "https://www.victronenergy.com/upload/documents/Orion%20XS%2012_12-50A%20Non-isolated%20DC-DC%20charger%20%28front%29.png",
+      "asset": "NA"
+    },
+    "bottom": {
+      "sourceIds": ["product"],
+      "reason": "Connections detail only; projection unverified.",
+      "referenceUrl": "https://www.victronenergy.com/upload/documents/Orion%20XS%2012_12-50A%20Non-isolated%20DC-DC%20charger%20%28connections%29.png",
+      "asset": "NA"
+    },
+    "back": {"sourceIds":["product"],"reason":"No verified rear photo.","asset":"NA"},
+    "axonometric": {"sourceIds":["product"],"reason":"No verified orthogonal axonometric artwork.","asset":"NA"}
+  },
+  "specifications": {
+    "dimensions": {
+      "sourceIds": ["drawing","manual"],
+      "overallWidth": {"value":123.1,"unit":"mm"},
+      "overallHeight": {"value":137.3,"unit":"mm"},
+      "overallDepth": {"value":40,"unit":"mm"},
+      "mass": {"value":0.33,"unit":"kg","original":"0,330 kg"}
+    },
+    "mounting": {
+      "sourceIds": ["drawing","manual"],
+      "holes": 4,
+      "diameter": {"value":4.3,"unit":"mm"},
+      "horizontalPitch": {"value":109.3,"unit":"mm"},
+      "verticalPitch": {"value":113,"unit":"mm","original":"113.0 mm"},
+      "orientation": "Vertical on non-flammable surface, terminals down, near but never directly above battery.",
+      "clearanceAround": {"min":100,"unit":"mm","original":"10 cm"},
+      "mountingSurfaceMustWithstand": {"value":90,"unit":"°C"},
+      "fastenerTorque": "NA",
+      "cableBendClearance": "NA"
+    },
+    "conversion": {
+      "sourceIds": ["manual","product"],
+      "topology": "Non-isolated, common GND",
+      "inputDc": {"min":9,"max":17,"unit":"V"},
+      "outputDcAdjustable": {"min":10,"max":17,"unit":"V"},
+      "outputTolerance": {"max":0.25,"unit":"%","conditions":"±"},
+      "outputNoiseRms": {"value":10,"unit":"mV"},
+      "inputCurrentLimitSetting": {"min":1,"max":50,"unit":"A"},
+      "outputCurrentLimitSetting": {"min":1,"max":50,"unit":"A"},
+      "constantShortCircuitCurrent": {"max":50,"unit":"A"},
+      "continuousPower": {"value":700,"unit":"W","conditions":"Nominal at 14 V × 50 A through 40 °C with specified cooling; 600 W at 12 V × 50 A."},
+      "efficiency": {"max":98.5,"unit":"%"},
+      "noLoadCurrent": {"max":100,"exclusiveMax":true,"unit":"mA"},
+      "standbyCurrent": {"max":1.5,"exclusiveMax":true,"unit":"mA"}
+    },
+    "charging": {
+      "sourceIds": ["manual"],
+      "stages": ["bulk","absorption","float","storage"],
+      "features": "Lead-acid temperature compensation; adaptive or fixed absorption; configurable lithium cold cutoff. Charger mode supports smart alternator engine shutdown detection. DVCC can supersede internal charging settings.",
+      "chargerDefaultInputLockout": {"value":12.5,"unit":"V"},
+      "chargerDefaultRestart": {"value":12.8,"unit":"V"},
+      "supplyDefaultInputLockout": {"value":10.5,"unit":"V"},
+      "supplyDefaultRestart": {"value":12,"unit":"V"},
+      "emergencyReverseCharge": {
+        "conditions": "Auxiliary to starter via VictronConnect when off due to input lockout or engine detection; firmware v1.15 and VictronConnect v6.43 or later. Lower configured current limits prevail.",
+        "current": {"max":25,"unit":"A"},
+        "duration": {"value":900,"unit":"s","original":"15 min"},
+        "settling": {"value":300,"unit":"s","original":"5 min"}
+      }
+    },
+    "ports": {
+      "sourceIds": ["manual","product"],
+      "input": "DC positive screw terminal, starter/alternator",
+      "gnd": "Common return screw terminal; if chassis lug used, direct paint-free low-impedance metal contact.",
+      "output": "DC positive screw terminal, auxiliary battery/load",
+      "remote": {
+        "type": "Two poles L/H; factory bridge, switch or BMS allowed-to-charge on H",
+        "enableAcrossLH": {"max":30,"exclusiveMax":true,"unit":"kΩ"},
+        "enableH": {"min":4,"exclusiveMin":true,"unit":"V"},
+        "enableL": {"max":6,"exclusiveMax":true,"unit":"V"},
+        "toleranceAcrossLH": {"min":-70,"max":70,"unit":"V"},
+        "engineDetectionOverrideL": {"min":8,"exclusiveMin":true,"unit":"V","conditions":"Never apply positive signal with L wired to battery minus."}
+      },
+      "veDirect": "GX / DVCC requires Orion firmware ≥1.03 and GX Venus OS ≥3.20."
+    },
+    "wireless": {
+      "sourceIds": ["manual"],
+      "protocol": "Bluetooth Smart / VictronConnect; VE.Smart Networking receives voltage, temperature and current sense, not synchronised charging.",
+      "band": {"min":2402,"max":2480,"unit":"MHz"},
+      "power": {"value":4,"unit":"dBm"}
+    },
+    "wiring": {
+      "sourceIds": ["manual"],
+      "externalBatteryFuse": {"min":60,"max":70,"unit":"A","conditions":"External protection on both battery feeds per §3.3 diagram."},
+      "minimumCableByLength": [
+        {"length":{"max":5000,"exclusiveMax":true,"unit":"mm","original":"<5 m"},"area":{"min":16,"unit":"mm²"},"alternative":"6 AWG (13.3 mm²)"},
+        {"length":{"min":5000,"max":10000,"unit":"mm","original":"5–10 m"},"area":{"min":21.2,"unit":"mm²","original":"4 AWG (21.2 mm²)"}}
+      ],
+      "terminalCapacity": {"max":21.2,"unit":"mm²","original":"4 AWG"},
+      "conductor": "Flexible multi-strand copper IEC Class 5 / UL Class I; hexagonal crimp required for 16 mm² bootlace ferrule.",
+      "terminalTorqueByGauge": [{"gauge":"4 AWG","torque":{"value":5.6,"unit":"N·m"}},{"gauge":"6–10 AWG","torque":{"value":4.5,"unit":"N·m"}}],
+      "torqueHold": {"min":5,"unit":"s"},
+      "coverTorque": {"max":0.7,"exclusiveMax":true,"unit":"N·m"},
+      "strainReliefOuterDiameter": {"min":9,"exclusiveMin":true,"unit":"mm","conditions":"Increase with shrink tubing if necessary; avoid mechanical loads on terminals."}
+    },
+    "environment": {
+      "sourceIds": ["manual"],
+      "operatingTemperature": {"min":-20,"max":60,"unit":"°C"},
+      "derating": {"value":1.5,"unit":"%/°C","conditions":"Above 40 °C with prescribed cooling; earlier if airflow restricted."},
+      "humidity": {"max":95,"unit":"%","conditions":"Non-condensing"},
+      "altitude": {"max":2000,"unit":"m"},
+      "ingress": "IP65",
+      "pollutionDegree": "PD2",
+      "overvoltageCategory": "OVC 1",
+      "exclusion": "No explosive gas or dust locations.",
+      "standards": ["IEC 62477-1","EN 300 328","EN 301 489-1","EN 301 489-17","FCC 15B","ICES-003","ECE R10-6"],
+      "storageTemperature": "NA"
+    }
+  },
+  "gaps": [
+    {
+      "field": "identity.hardwareRevision",
+      "status": "unverified",
+      "reason": "Confirm 12/12-50A nameplate, hardware and firmware before applying revision-dependent features.",
+      "sourceIds": ["manual","drawing"]
+    },
+    {
+      "field": "specifications.wiring",
+      "status": "unverified",
+      "reason": "§3.4 pairs 4 AWG with 25 mm² for torque but §6.1 limits cable to 4 AWG (21.2 mm²); do not infer 25 mm² fit. Confirm length convention, fuse interrupt rating and trip characteristics.",
+      "sourceIds": ["manual"]
+    },
+    {
+      "field": "specifications.mounting",
+      "status": "unverified",
+      "reason": "Connected envelope, fastener torque, cable bend clearance, storage and vibration ratings not established.",
+      "sourceIds": ["drawing","manual"]
+    },
+    {
+      "field": "views",
+      "status": "unverified",
+      "reason": "Other views are reference links or missing, not approved assets.",
+      "sourceIds": ["product"]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "manufacturer": "Simrad",
+  "model": "Precision-9 Compass",
+  "profile": "simrad-precision-9",
+  "description": "Nine-axis solid-state compass providing magnetic heading, rate of turn, attitude and heave.",
+  "functions": [
+    "Heading",
+    "Rate of turn",
+    "Pitch",
+    "Roll",
+    "Heave"
+  ],
+  "protocols": [
+    "NMEA 2000"
+  ],
+  "simulatedPGNs": []
+}

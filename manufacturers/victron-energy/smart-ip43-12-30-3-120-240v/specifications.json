@@ -1,0 +1,221 @@
+{
+  "identity": {
+    "manufacturer": "Victron Energy",
+    "model": "Smart IP43 Charger 12/30 (3) 120–240 V",
+    "category": "AC battery charger, three outputs",
+    "status": "published",
+    "sourceIds": ["drawingUniversal","manual","sheet"],
+    "partNumber": "PSC123053095",
+    "verification": "modelConfirmed"
+  },
+  "sources": {
+    "product": {
+      "publisher": "Victron Energy",
+      "title": "Smart IP43 Charger",
+      "url": "https://www.victronenergy.com/chargers/phoenix-smart-ip43-charger",
+      "section": "Downloads, photos marked 12V 30A 3 outputs; input variant not specified in captions",
+      "accessed": "2026-12-21"
+    },
+    "drawingUniversal": {
+      "publisher": "Victron Energy",
+      "title": "Dimension Drawing - Smart IP43 Charger (3) 120-240V",
+      "revision": "Rev02",
+      "url": "https://www.victronenergy.com/upload/documents/Smart-IP43-charger-(3)-120-240V.pdf",
+      "section": "Sheet 1, PSC123053095, details A/B",
+      "accessed": "2026-12-21"
+    },
+    "manual": {
+      "publisher": "Victron Energy",
+      "title": "Smart IP43 Charger | (1) (1+1) & (3) Output | 120-240V",
+      "documentNumber": "109244",
+      "url": "https://www.victronenergy.com/upload/documents/Smart_IP43_Charger_120-240V/109244-Smart_IP43_Charger_120-240V-pdf-en.pdf",
+      "section": "12/30 (3) only: §§1–3, 4.2–4.7, 5.1–5.3 including three-output schematic, 6–9, tables pp. 62–63",
+      "accessed": "2026-12-21"
+    },
+    "sheet": {
+      "publisher": "Victron Energy",
+      "title": "Smart IP43 Charger 120-240 V",
+      "url": "https://www.victronenergy.com/upload/documents/Datasheet-Smart-IP43-Charger-120-240V-EN-.pdf",
+      "section": "Three full current outputs, remote on/off, 12/30 column and operating temperature",
+      "accessed": "2026-12-21"
+    }
+  },
+  "views": {
+    "front": {
+      "status": "approved",
+      "caption": "120–240 V · Three outputs",
+      "asset": "images/front.svg",
+      "alt": "Blue Victron Smart IP43 12 V 30 A three-output charger with a mode button, charge-stage indicators, four recessed DC screws and two green control connectors.",
+      "sourceIds": ["product","drawingUniversal"],
+      "referenceUrl": "https://www.victronenergy.com/upload/documents/Smart%20IP43%20Charger%2012V%2030A%203%20outputs%20%28top%29.png",
+      "orientation": "Square to the upright labeled control face, terminals down. Victron calls this view top.",
+      "creator": "Device library, original vector redraw",
+      "permission": "Original catalog illustration; reference photo not redistributed.",
+      "notes": "The photo itself reads 120-240V, 50-60Hz 470W, 12V 30A and 3 outputs. Mounting slots and proportions follow the PSC123053095 drawing. The removable AC cable and QR code are omitted."
+    },
+    "oblique": {
+      "sourceIds": ["product"],
+      "reason": "Angled 12/30 three-output reference with unspecified AC version and the AC cable fitted.",
+      "referenceUrl": "https://www.victronenergy.com/upload/documents/Smart%20IP43%20Charger%2012V%2030A%203%20outputs%20%28front-angle%29.png",
+      "asset": "NA"
+    },
+    "top": {
+      "sourceIds": ["product"],
+      "reason": "Victron's top photograph shows the catalog front, not the edge opposite the terminals.",
+      "asset": "NA"
+    },
+    "left": {"sourceIds":["product"],"reason":"No verified variant-specific left photograph.","asset":"NA"},
+    "right": {"sourceIds":["product"],"reason":"12/50 (3) photograph excluded.","asset":"NA"},
+    "bottom": {"sourceIds":["product"],"reason":"No verified variant-specific bottom photograph.","asset":"NA"},
+    "back": {"sourceIds":["product"],"reason":"No verified variant-specific rear photograph.","asset":"NA"},
+    "axonometric": {"sourceIds":["product"],"reason":"Angled photo is not a verified orthogonal projection.","asset":"NA"}
+  },
+  "specifications": {
+    "sourceIds": ["drawingUniversal","manual","sheet"],
+    "dimensions": {
+      "sourceIds": ["drawingUniversal","manual","sheet"],
+      "drawingWidth": {"value":248.5,"unit":"mm"},
+      "drawingHeight": {"value":179.6,"unit":"mm"},
+      "drawingDepth": {"value":108,"unit":"mm"},
+      "horizontalPitch": {"value":226.5,"unit":"mm"},
+      "verticalPitch": {"value":100.4,"unit":"mm"},
+      "manualWidth": {"value":249,"unit":"mm"},
+      "manualHeight": {"value":180,"unit":"mm"},
+      "manualDepth": {"value":116,"unit":"mm"},
+      "mass": {"value":2.7,"unit":"kg"}
+    },
+    "input": {
+      "sourceIds": ["manual"],
+      "nominalAc": {"min":120,"max":240,"unit":"V"},
+      "operatingAc": {"min":85,"max":250,"unit":"V"},
+      "startupAc": {"min":90,"unit":"V"},
+      "fullPowerAc": {"min":100,"unit":"V"},
+      "frequency": {"min":45,"max":65,"unit":"Hz"},
+      "alternativeDcSupply": {"min":90,"max":375,"unit":"V"},
+      "powerFactor": {"min":0.99,"exclusiveMin":true,"unit":"1"},
+      "maximumEfficiency230Vac": {"value":95,"unit":"%"},
+      "maximumEfficiency120Vac": {"value":93,"unit":"%"}
+    },
+    "outputs": {
+      "sourceIds": ["manual","sheet"],
+      "nominalBatteryDc": {"value":12,"unit":"V"},
+      "banks": {"min":1,"max":3,"unit":"banks"},
+      "sharing": "FET-isolated positive outputs, common negative bus. One charging algorithm, not independently regulated. Each may supply full current but the combined limit applies. No separate 1+1 starter output.",
+      "singleBankCurrent": {"max":30,"unit":"A"},
+      "totalNormal": {"max":30,"unit":"A"},
+      "totalLow": {"max":15,"unit":"A"},
+      "backDrain": {"max":1,"exclusiveMax":true,"unit":"mA"},
+      "protection": "Short-circuit shutdown, thermal derating, reverse polarity blows non-replaceable internal fuse."
+    },
+    "charging": {
+      "sourceIds": ["manual","sheet"],
+      "algorithm": "Six-stage adaptive for lead-acid, three-stage for lithium. Configurable power supply mode.",
+      "normal": {"absorption":{"value":14.4,"unit":"V"},"float":{"value":13.8,"unit":"V"},"storage":{"value":13.2,"unit":"V"}},
+      "high": {"absorption":{"value":14.7,"unit":"V"},"float":{"value":13.8,"unit":"V"},"storage":{"value":13.2,"unit":"V"}},
+      "lithium": {"absorption":{"value":14.2,"unit":"V"},"float":"Not applicable","storage":{"value":13.5,"unit":"V"}},
+      "temperatureCompensation": {"value":-16,"unit":"mV/°C","conditions":"Not Li-ion"},
+      "recommendedCapacity": {"max":300,"unit":"Ah"},
+      "leadNormalCapacity": {"min":120,"unit":"Ah"},
+      "leadLowCapacity": {"min":60,"unit":"Ah"},
+      "lithiumNormalCapacity": {"min":60,"unit":"Ah"},
+      "lithiumLowCapacity": {"min":30,"unit":"Ah"}
+    },
+    "ports": {
+      "sourceIds": ["manual","sheet"],
+      "ac": "IEC 320 C14 inlet with retaining clip; separately ordered cable; earthed outlet required.",
+      "positive1": "Battery bank 1 DC positive",
+      "positive2": "Battery bank 2 DC positive",
+      "positive3": "Battery bank 3 DC positive",
+      "negative": "DC return to common negative bus",
+      "veDirect": "Wired monitoring and configuration",
+      "remote": "Two poles H/L with factory bridge. Switch, relay or BMS contact across H/L; open and floating disables charging. See unresolved L logic.",
+      "relay": {
+        "type": "Programmable SPDT NO/C/NC; requires AC and charging enabled.",
+        "acVoltage": {"max":250,"unit":"V"},
+        "acCurrent": {"max":5,"unit":"A"},
+        "dcVoltage": {"max":28,"unit":"V"},
+        "dcCurrent": {"max":5,"unit":"A"}
+      }
+    },
+    "wireless": {
+      "sourceIds": ["manual","sheet"],
+      "protocol": "Bluetooth / VictronConnect, VE.Smart Networking remote sensing and synchronised charging with matching charger settings",
+      "frequency": {"min":2402,"max":2480,"unit":"MHz"},
+      "power": {"value":4,"unit":"dBm"}
+    },
+    "wiring": {
+      "sourceIds": ["manual"],
+      "protection": "Inline DC fuse or circuit breaker at each connected bank as close to battery as practical. Derated conductor ampacity must exceed both normal current and device rating.",
+      "terminalCapacity": {"value":16,"unit":"mm²","original":"Rising-clamp screw terminals, 16 mm² / AWG6"},
+      "batteryTerminalTorque": {"value":2.4,"unit":"N·m"},
+      "conductor": "Flexible class 5 or 6 fine multi-stranded oxygen-free copper, unbundled and unenclosed for table values. One-way distance, double for circuit length. Retain published boundary overlaps.",
+      "strandDiameter": {"max":0.4,"unit":"mm"},
+      "strandArea": {"max":0.125,"unit":"mm²"},
+      "insulationRating": {"min":90,"unit":"°C","conditions":"105 °C preferred"},
+      "tableAmbient": {"value":30,"unit":"°C"},
+      "voltageDrop": {"max":3,"unit":"%","conditions":"At maximum normal current"},
+      "minimumCableByLength": [
+        {"length":{"max":1500,"exclusiveMax":true,"unit":"mm","original":"<1.5 m"},"area":{"min":10,"unit":"mm²"},"gauge":"8 AWG"},
+        {"length":{"min":1500,"max":3000,"unit":"mm","original":"1.5–3.0 m"},"area":{"min":10,"unit":"mm²"},"gauge":"8 AWG"},
+        {"length":{"min":3000,"max":4500,"unit":"mm","original":"3.0–4.5 m"},"area":{"min":16,"unit":"mm²"},"gauge":"6 AWG"},
+        {"length":{"min":4500,"max":6000,"unit":"mm","original":"4.5–6.0 m"},"guidance":"Not recommended"}
+      ],
+      "branchFuseRating": "NA",
+      "acBreakerRating": "NA",
+      "interruptCapacity": "NA"
+    },
+    "mounting": {
+      "sourceIds": ["manual","drawingUniversal"],
+      "orientation": "Vertical with terminals down, integrated heat sink flanges on non-flammable surface. Ventilate; never over the battery or sealed in with it. Protect from water, moisture, dust and flammable gases.",
+      "clearanceAround": {"min":100,"unit":"mm","original":"10 cm (quick start)"},
+      "fasteners": 4,
+      "fastenerDiameter": {"max":5,"unit":"mm","conditions":"Approximate thread OD, pan/flange head, not countersunk."}
+    },
+    "environment": {
+      "sourceIds": ["manual","sheet"],
+      "housing": "Aluminium, RAL 5012 blue",
+      "ingress": "IP43",
+      "humidity": {"max":95,"unit":"%"},
+      "operatingTemperature": {"min":-20,"max":60,"unit":"°C"},
+      "fullCurrentTemperature": {"max":40,"unit":"°C"},
+      "manualRemainingCurrentAt60C": {"value":25,"unit":"%","sourceIds":["manual"]},
+      "datasheetRemainingCurrentAt60C": {"value":20,"unit":"%","sourceIds":["sheet"]},
+      "safety": ["EN 60335-1","EN 60335-2-29"],
+      "emissions": ["EN 55014-1","EN 61000-6-3","EN 61000-3-2"],
+      "immunity": ["EN 55014-2","EN 61000-6-1","EN 61000-6-2","EN 61000-3-3"]
+    }
+  },
+  "gaps": [
+    {
+      "field": "specifications.dimensions",
+      "status": "unverified",
+      "reason": "Drawing shows 108 mm depth; manual and sheet state 116 mm. Confirm datum, protrusions and connected clearance before fitting.",
+      "sourceIds": ["drawingUniversal","manual","sheet"]
+    },
+    {
+      "field": "specifications.environment",
+      "status": "unverified",
+      "reason": "Both specify linear derating above 40 °C but disagree on remaining current at 60 °C. Obtain revision-specific confirmation.",
+      "sourceIds": ["manual","sheet"]
+    },
+    {
+      "field": "specifications.ports.remote",
+      "status": "unverified",
+      "reason": "§5.2.2 lists pulling L low as an enable option but says below 3.5 V turns off. Confirm before using single-pin L control.",
+      "sourceIds": ["manual"]
+    },
+    {
+      "field": "specifications.wiring",
+      "status": "notPublished",
+      "reason": "No numeric branch fuse rating, interrupt capacity, trip curve or AC breaker size found in §§5 or 9. Do not derive from output current.",
+      "sourceIds": ["manual","sheet"],
+      "value": "NA"
+    },
+    {
+      "field": "views",
+      "status": "unverified",
+      "reason": "No complete variant-specific photographic projection set; the angled photo obscures the AC inlet.",
+      "sourceIds": ["product","drawingUniversal"]
+    }
+  ]
+}

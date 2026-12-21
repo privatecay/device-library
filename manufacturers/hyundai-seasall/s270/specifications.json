@@ -1,0 +1,166 @@
+{
+  "identity": {
+    "manufacturer": "Hyundai SeasAll",
+    "model": "S270",
+    "productName": "S270 Series marine diesel engine",
+    "category": "Marine diesel engine",
+    "status": "published",
+    "variant": "NA",
+    "scope": "Engine family only. The S270P marking identifies the illustrated example, not a selected propulsion package.",
+    "sourceIds": ["series", "ratings"]
+  },
+  "sources": {
+    "series": {
+      "publisher": "Hyundai SeasAll Australia",
+      "title": "S270 Series – S270HP, S270P, S270J",
+      "url": "https://www.hyundaiseasall.com.au/engines/s270hp-series/",
+      "section": "Engine gallery; Technical Description; Engine Mounting; Fuel System; Electrical System; Cooling System; Turbocharger",
+      "accessed": "2026-12-21"
+    },
+    "ratings": {
+      "publisher": "Hyundai SeasAll Australia",
+      "title": "S270HP Specifications",
+      "url": "https://www.hyundaiseasall.com.au/engines/s270hp-series/s270hp-specifications/",
+      "section": "S270HP Series Engine comparison table, S270HP, S270P and S270J columns",
+      "accessed": "2026-12-21"
+    },
+    "engineImage": {
+      "publisher": "Hyundai SeasAll Australia",
+      "title": "S270 Series engine photograph – S270P",
+      "url": "https://www.hyundaiseasall.com.au/wp-content/uploads/2020/05/S270_1000px_b.jpg",
+      "section": "S270 Series gallery, oblique view of the service end; S270P is printed on the gray cover.",
+      "accessed": "2026-12-21"
+    },
+    "brochure": {
+      "publisher": "Hyundai SeasAll",
+      "title": "Hyundai SeasAll Marine Engines",
+      "url": "https://www.hyundaiseasall.com.au/wp-content/uploads/2020/04/Hyundai-Brochure-2020-2.pdf",
+      "section": "Printed pp. 9–10, S series 270 PS (199 kW): S270P photograph, comparison table and installation drawings",
+      "evidence": "The photographed panel reads S270P. The front drawing is labeled S270S Bravo Three X Diesel; the S270P ZF 68A illustration is a side elevation. Neither package is assigned to this record.",
+      "accessed": "2026-12-21"
+    },
+    "frontComparison": {
+      "publisher": "Hyundai SeasAll Australia",
+      "title": "S270 Series engine photograph – S270S",
+      "url": "https://www.hyundaiseasall.com.au/wp-content/uploads/2020/04/NshZ0Axs-xCaHJ.jpg",
+      "section": "S270 Series gallery, straight-on S270S photograph. Used only to check the relative positions of shared engine components.",
+      "accessed": "2026-12-21"
+    }
+  },
+  "views": {
+    "front": {
+      "status": "approved",
+      "caption": "S270P example · Engine only",
+      "asset": "images/front.svg",
+      "sourceIds": ["engineImage", "series", "brochure", "frontComparison"],
+      "referenceUrl": "https://www.hyundaiseasall.com.au/wp-content/uploads/2020/05/S270_1000px_b.jpg",
+      "orientation": "Upright, square to the engine service end with the labeled cover on the left and stacked cooling housings on the right.",
+      "alt": "Hyundai SeasAll S270 marine diesel engine, S270P example with gray identification cover, pale reservoir, brass-colored cap, black hoses and twin silver cooling housings.",
+      "creator": "Device library, original vector redraw",
+      "permission": "Original catalog illustration; reference photo not redistributed.",
+      "notes": "The S270P reference is oblique. The straight-on S270S photograph and brochure front elevation guide the projection of shared engine features only. Hose paths, mounts and partly obscured contours are approximate. No gearbox, sterndrive, shaft or waterjet is depicted or specified; not a fit drawing."
+    },
+    "left": {
+      "status": "unverified",
+      "asset": "NA",
+      "reason": "No matching square-on photograph of the filter side was established.",
+      "sourceIds": ["series", "brochure"]
+    },
+    "right": {
+      "status": "unverified",
+      "asset": "NA",
+      "reason": "The oblique S270P photograph only partly shows the side behind the cooling housings.",
+      "sourceIds": ["engineImage", "brochure"]
+    },
+    "top": {
+      "status": "unverified",
+      "asset": "NA",
+      "reason": "No verified top elevation of the same engine configuration.",
+      "sourceIds": ["series", "brochure"]
+    },
+    "bottom": {
+      "status": "unverified",
+      "asset": "NA",
+      "reason": "Sump and mounting details are not visible from below in the checked references.",
+      "sourceIds": ["series", "brochure"]
+    },
+    "back": {
+      "status": "unverified",
+      "asset": "NA",
+      "reason": "Flywheel-end details depend on the selected propulsion package, which is unknown.",
+      "sourceIds": ["ratings", "brochure"]
+    },
+    "axonometric": {
+      "status": "unverified",
+      "asset": "NA",
+      "reason": "The perspective gallery image is a reference only; no orthogonal three-quarter illustration has been verified.",
+      "sourceIds": ["engineImage", "brochure"]
+    }
+  },
+  "specifications": {
+    "engine": {
+      "sourceIds": ["series", "ratings", "brochure"],
+      "fuel": "Diesel",
+      "configuration": "Four-stroke V6, 24-valve DOHC",
+      "displacement": {"value": 2.959, "unit": "L", "original": "2,959 cc"},
+      "bore": {"value": 84, "unit": "mm"},
+      "stroke": {"value": 89, "unit": "mm"},
+      "block": "Compacted graphite iron",
+      "head": "Aluminum",
+      "aspiration": "Electronic variable geometry turbocharger with intercooler",
+      "injection": "Common rail direct injection with piezo injectors",
+      "cooling": "Fresh water cooling; seawater-cooled intercooler and heat exchanger"
+    },
+    "performance": {
+      "sourceIds": ["ratings", "brochure"],
+      "ratedPower": {"value": 199000, "unit": "W", "original": "270 PS (199 kW)", "conditions": "At rated speed; published kW figure, not a conversion from PS."},
+      "ratedSpeed": {"value": 3800, "unit": "rpm"},
+      "dutyRatings": ["Special Light Commercial (S4)", "Pleasure Duty (S5)"],
+      "maximumTorque": "NA"
+    },
+    "dimensions": {
+      "sourceIds": ["ratings", "brochure"],
+      "dryMass": {"value": 334, "unit": "kg", "original": "Approx. 334", "conditions": "Approximate published engine dry weight; not installed mass or a drive-package weight."},
+      "overallWidth": "NA",
+      "overallHeight": "NA",
+      "overallDepth": "NA"
+    },
+    "mounting": {
+      "sourceIds": ["series"],
+      "type": "Adjustable engine mounts",
+      "mountCenters": "NA"
+    },
+    "electrical": {
+      "sourceIds": ["series", "ratings"],
+      "nominalVoltage": {"value": 12, "unit": "V"},
+      "alternatorOutput": {"value": 150, "unit": "A", "original": "12V-150A"},
+      "nmea2000": "Optional converter listed; native NMEA 2000 support is not established."
+    }
+  },
+  "gaps": [
+    {
+      "field": "identity.variant",
+      "status": "unverified",
+      "reason": "The series spans shaft, stern and waterjet versions. The Australian comparison table calls the sterndrive S270HP while the brochure calls it S270S. Confirm the engine nameplate, revision and drive before assigning a suffix or package.",
+      "sourceIds": ["series", "ratings", "brochure"]
+    },
+    {
+      "field": "specifications.performance.maximumTorque",
+      "status": "unverified",
+      "reason": "The brochure distinguishes 57.6 kg·m at 2,000 rpm for S270S/S270P from 51.0 kg·m at 3,800 rpm for S270J. No common peak torque is assigned.",
+      "sourceIds": ["ratings", "brochure"]
+    },
+    {
+      "field": "specifications.dimensions",
+      "status": "unverified",
+      "reason": "The brochure drawings include particular propulsion packages. Obtain a matching outline, installed mass and service envelope for the selected engine and drive.",
+      "sourceIds": ["ratings", "brochure"]
+    },
+    {
+      "field": "specifications.mounting.mountCenters",
+      "status": "unverified",
+      "reason": "Mount spacing, loads and alignment must be checked against the exact package installation drawing; do not transfer the S270S dimensions to an unidentified S270.",
+      "sourceIds": ["series", "brochure"]
+    }
+  ]
+}

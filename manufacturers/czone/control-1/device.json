@@ -2,7 +2,7 @@
   "manufacturer": "CZone",
   "model": "Control 1",
   "profile": "switch",
-  "description": "Digital switching module with a simulated bank of 14 individually controlled circuits.",
+  "description": "DC switching module with 16 outputs and eight inputs. The simulator models a bank of 14 channels.",
   "functions": [
     "Digital switching",
     "Bilge",

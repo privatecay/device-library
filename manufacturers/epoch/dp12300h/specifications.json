@@ -1,0 +1,467 @@
+{
+  "identity": {
+    "manufacturer": "Epoch Batteries",
+    "model": "DP12300H",
+    "status": "published",
+    "sourceIds": ["product","manual","data","certificate","group31"],
+    "sku": "DP12300H",
+    "mpn": "DP12300H",
+    "gtin12": "850042433492",
+    "productName": "12V 300Ah Cranking & Deep Cycle Lithium Battery (Dual Purpose) - Pro Series",
+    "category": "Battery",
+    "functions": ["Engine cranking","Deep-cycle house power"],
+    "series": "Pro Series",
+    "footprint": "BCI Group 8D",
+    "market": "US",
+    "availability": "Listed in stock on the US product page at access.",
+    "scope": "Single new heated battery. The manual identifies DP12300H on the label and records the serial separately. No additional model suffix established.",
+    "excludedVariant": "The 12V 300Ah Group 31 Essential Series battery is SKU 12300A-H, not this model.",
+    "documentation": "The model-specific V01 set dated 2026-10-01 supersedes product specification V00 and multi-model DP manual V06. This is a document revision, not a hardware identifier.",
+    "hardwareRevision": "NA"
+  },
+  "sources": {
+    "product": {
+      "publisher": "Epoch Batteries",
+      "title": "12V 300Ah Cranking & Deep Cycle Lithium Battery (Dual Purpose) - Pro Series",
+      "url": "https://www.epochbatteries.com/products/12v-300ah-group-8d-lifepo4",
+      "accessed": "2026-12-21",
+      "section": "SKU, Product structured data, gallery, downloadable resources, charging settings, technical specifications, accessories and FAQs",
+      "evidence": "SKU and MPN DP12300H, BCI Group 8D. Links the three V01 documents and Intertek certificate."
+    },
+    "manual": {
+      "publisher": "Epoch Batteries",
+      "title": "DP12300H User Manual — 12V 300Ah LiFePO4 Battery",
+      "revision": "V01, October 2026",
+      "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_DP12300H_User_Manual_Letter_V01.pdf?v=1791025453",
+      "accessed": "2026-12-21",
+      "section": "pp. 8–11 overview and figures 4-1 to 4-3; 14–17 installation and wiring; 18–21 banks and CAN; 22–27 starting, charging and Bluetooth; 28–32 operation, maintenance, faults and warranty; 34 glossary; 36 commissioning",
+      "evidence": "Identifying your battery on p. 9 names printed model DP12300H. Production-dependent labels, accessories and hardware noted on p. 8."
+    },
+    "data": {
+      "publisher": "Epoch Batteries",
+      "title": "DP12300H Technical Data Sheet — Pro Series Group 8D Dual Purpose",
+      "revision": "V01, 2026-10-01",
+      "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_DP12300H_Technical_Data_Sheet_V01.pdf?v=1791025453",
+      "accessed": "2026-12-21",
+      "section": "pp. 1–3 master ratings and electrical limits; 4 mechanical outline; 5 charging; 6 BMS and runtime; 7–8 wiring; 9 compliance and revision history",
+      "evidence": "Explicit DP12300H master ratings and revision history, replacing spec V00 and DP manual V06."
+    },
+    "quick": {
+      "publisher": "Epoch Batteries",
+      "title": "DP12300H Quick Spec Sheet",
+      "revision": "V01, October 2026",
+      "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Epoch_DP12300H_Spec_Sheet_V01.pdf?v=1791025453",
+      "accessed": "2026-12-21",
+      "section": "p. 1, quick specifications and image disclaimer",
+      "evidence": "DP12300H is printed in the heading; the illustration is explicitly a render and labels may vary."
+    },
+    "certificate": {
+      "publisher": "Intertek Testing Services",
+      "title": "Certificate of Compliance — Epoch Batteries LLC, LiFePO4 Battery",
+      "revision": "Report 100013164AHM-001, issued 2025-01-22",
+      "url": "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/240715034GZU_COC_-_Epoch_Batteries_LLC_-_100013164AHM-001_-01.22.2025_Security.pdf?v=1787893158",
+      "accessed": "2026-12-21",
+      "section": "p. 1, Standard(s), Product, Brand Name, Models and Control Number",
+      "evidence": "DP12300H in embedded Models image (OCR). Certificate linked by Epoch on this SKU. Link only."
+    },
+    "warranty": {
+      "publisher": "Epoch Batteries",
+      "title": "Epoch Batteries 11-Year Limited Warranty",
+      "revision": "Effective 2026-10-17",
+      "url": "https://www.epochbatteries.com/pages/11-year-warranty",
+      "accessed": "2026-12-21",
+      "section": "Sections 1–5 and 13",
+      "evidence": "New Pro Series batteries; distinguishes recertified batteries and earlier longer free coverage."
+    },
+    "group31": {
+      "publisher": "Epoch Batteries",
+      "title": "12V 300Ah Group 31 Essential Series LiFePO4 Battery",
+      "url": "https://www.epochbatteries.com/products/12v-300ah-group-31-lithium-battery",
+      "accessed": "2026-12-21",
+      "section": "SKU and downloadable resources",
+      "evidence": "Exclusion only: same capacity class, different SKU 12300A-H."
+    },
+    "gallery": {
+      "publisher": "Epoch Batteries",
+      "title": "DP12300H product gallery — visual corroboration",
+      "url": "https://www.epochbatteries.com/products/12v-300ah-group-8d-lifepo4",
+      "accessed": "2026-12-21",
+      "section": "Images 1–6 in Product image order",
+      "evidence": "First filename differs from SKU, but visible label reads MODEL: DP12300H. Manual p. 8 identifies the matching view as a render. Gallery images 1, 5 and 6 corroborate label text, lid and cap details, not an independent photographic record of production hardware.",
+      "imageUrls": [
+        "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/epoch_battery_dp1300h_professional_reflection.png?v=1781960792",
+        "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Image_2024050613143811.jpg?v=1723138538",
+        "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Image_2024050613144711.jpg?v=1723138747",
+        "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Image_2024050613145511.jpg?v=1723138847",
+        "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Untitled_design_28.png?v=1723138236",
+        "https://cdn.shopify.com/s/files/1/0251/0484/2798/files/Untitled_design_29.png?v=1723138685"
+      ]
+    },
+    "benchPhoto": {
+      "publisher": "RV with Tito DIY",
+      "title": "What's Inside? EPOCH 300Ah 12 Volt Dual-Purpose LiFePO4 Battery (Review, Test and Teardown)",
+      "url": "https://i.ytimg.com/vi/CbmaA8PrExw/maxresdefault.jpg",
+      "section": "Original full-size cover photograph and bench demonstration, https://www.youtube.com/watch?v=CbmaA8PrExw",
+      "accessed": "2026-12-21",
+      "evidence": "The physical battery on the bench reads Dual Purpose, 12V 300Ah Heated, MODEL: DP12300H, 12.8v, 300Ah and 3840Wh. Front ribs, lid recesses, terminal polarity and cap positions match the Epoch gallery. The removable straps and test leads differ between shots.",
+      "imageUrls": [
+        "https://i.ytimg.com/vi/CbmaA8PrExw/maxresdefault.jpg",
+        "https://i.ytimg.com/vi/CbmaA8PrExw/hq1.jpg",
+        "https://i.ytimg.com/vi/CbmaA8PrExw/hq2.jpg"
+      ]
+    },
+    "benchFront": {
+      "publisher": "Clark's Adventure",
+      "title": "Is the Epoch 300ah Dual Purpose LiFePO4 battery worth the cost?",
+      "url": "https://www.youtube.com/watch?v=mdn6ldonkW0",
+      "section": "Bench demonstration, broad face with lifting straps folded down",
+      "accessed": "2026-12-21",
+      "evidence": "Independent physical example corroborates the blue six-groove housing, white lid, two dark strap slots, central fastener and green-trimmed 300Ah Dual Purpose label. Model identification relies on benchPhoto and Epoch, not this shot alone.",
+      "imageUrls": [
+        "https://i.ytimg.com/vi/mdn6ldonkW0/maxresdefault.jpg",
+        "https://i.ytimg.com/vi/mdn6ldonkW0/hq2.jpg"
+      ]
+    }
+  },
+  "views": {
+    "front": {
+      "primary": true,
+      "status": "approved",
+      "asset": "images/front.svg",
+      "sourceIds": ["benchPhoto","benchFront","gallery","manual","product"],
+      "referenceUrl": "https://i.ytimg.com/vi/CbmaA8PrExw/maxresdefault.jpg",
+      "orientation": "Upright, broad face marked FRONT in manual figure 4-1; the long dimension runs horizontally.",
+      "alt": "Epoch DP12300H 12V 300Ah Heated Dual Purpose battery with dark blue ribbed case, green-trimmed label, white finned lid and folded black straps.",
+      "creator": "Device Library (AI-assisted SVG illustration)",
+      "permission": "Original catalog illustration; reference photo not redistributed.",
+      "notes": "Head-on projection of the bench unit with folded straps as seen in the filmed demonstrations. Test wiring omitted. Terminal hardware and covers overlap in elevation. Adapted to the 500 × 248 mm outline, not an installed clearance drawing. Label and accessories can vary by revision."
+    },
+    "left": {
+      "status": "unverified",
+      "reason": "The outline does not identify which side or show features; no verified left photograph.",
+      "sourceIds": ["manual","gallery"],
+      "asset": "NA"
+    },
+    "right": {
+      "status": "unverified",
+      "reason": "No verified right photograph; the generic side outline cannot establish handedness.",
+      "sourceIds": ["manual","gallery"],
+      "asset": "NA"
+    },
+    "top": {
+      "status": "approved",
+      "asset": "images/top.svg",
+      "sourceIds": ["benchPhoto","gallery","manual","product"],
+      "referenceUrl": "https://i.ytimg.com/vi/CbmaA8PrExw/maxresdefault.jpg",
+      "orientation": "Looking directly down on the lid; the long labeled front edge is at the bottom.",
+      "alt": "Epoch DP12300H lid with negative markings and indicator panel on the left, positive markings and two covered link connectors on the right, central metallic inset and safety label.",
+      "creator": "Device Library (AI-assisted SVG illustration)",
+      "permission": "Original catalog illustration; reference photo not redistributed.",
+      "notes": "Lifting straps removed as in the bench photograph. No test wiring; unused link ports shown capped. Indicator layout checked against the filmed lid close-up. Fine decal details simplified. Locations estimated from oblique photographs within the manual’s 500 × 267 mm outline; do not infer link order, pinout, terminal count or clearances from this view."
+    },
+    "bottom": {"status":"unverified","reason":"No confirmed underside reference or mounting drawing.","sourceIds":["gallery","manual"],"asset":"NA"},
+    "back": {"status":"unverified","reason":"No confirmed square rear reference.","sourceIds":["gallery","manual"],"asset":"NA"},
+    "axonometric": {
+      "status": "unverified",
+      "reason": "No verified orthogonal three-quarter projection or cleared asset.",
+      "sourceIds": ["gallery","quick"],
+      "asset": "NA"
+    }
+  },
+  "specifications": {
+    "dimensions": {
+      "sourceIds": ["manual","data","quick","product"],
+      "datum": "Overall outline in manual figure 4-1; Epoch's length is front width, width is front-to-back depth. Use Epoch's published metric dimensions; imperial equivalents are rounded.",
+      "overallWidth": {"value":500,"unit":"mm","original":"500 mm / 19.7 in L"},
+      "overallDepth": {"value":267,"unit":"mm","original":"267 mm / 10.5 in W"},
+      "overallHeight": {"value":248,"unit":"mm","original":"248 mm / 9.75 in H"},
+      "mass": {"value":36.7,"unit":"kg","original":"81 lb / 36.7 kg"},
+      "fitLimit": "Envelope only. The drawing omits case features and terminal hardware. Check tray, hold-down, lid, boots, cable bend and service access separately.",
+      "installedEnvelope": "NA"
+    },
+    "installation": {
+      "sourceIds": ["manual","data","product"],
+      "orientation": "Upright, terminals up only. Never sideways or inverted.",
+      "mounting": "Restrain against movement with the bracket or a suitable tray, strap, box or enclosure rated for the battery mass. Never restrain by terminals or cables.",
+      "recommendedBracketFastener": "M6 stainless steel screws",
+      "enclosure": "Sealed with pressure-relief valve and heat-sink fins. Leave top, valve and fins clear.",
+      "location": "Dry, accessible and ventilated, away from heat, sparks, fuel, prolonged sunlight and standing water. Not in a bilge.",
+      "bracketDrawing": "NA"
+    },
+    "environment": {
+      "sourceIds": ["manual","data","product"],
+      "ingress": "IP67 (IEC 60529), dust-tight, temporary immersion only. No continuous submersion, water jets or pressure washing.",
+      "temporaryImmersionDepth": {"max":1000,"unit":"mm","original":"1 m"},
+      "temporaryImmersionDuration": {"max":1800,"unit":"s","original":"30 minutes"},
+      "chargeTemperature": {"min":-20,"max":55,"unit":"°C","conditions":"With internal heating; cells are warmed before charging below freezing."},
+      "dischargeTemperature": {"min":-20,"max":60,"unit":"°C"},
+      "recommendedStorageTemperature": {"min":0,"max":35,"unit":"°C"},
+      "qualification": "NA"
+    },
+    "battery": {
+      "sourceIds": ["data","manual","quick"],
+      "chemistry": "LiFePO4 (lithium iron phosphate)",
+      "cellConfiguration": "4S3P",
+      "ratingsTemperature": {"value":25,"unit":"°C","conditions":"Electrical ratings unless stated otherwise."},
+      "nominalVoltage": {"value":12.8,"unit":"V","conditions":"DC"},
+      "nominalCapacity": {"value":300,"unit":"Ah"},
+      "nominalEnergy": {"value":3840,"unit":"Wh","original":"3.84 kWh"},
+      "planningEnergy": {
+        "value": 3072,
+        "unit": "Wh",
+        "conditions": "Epoch runtime estimate: 80% × 3840 Wh, not guaranteed usable energy. Reserve charge for starting."
+      },
+      "operatingVoltage": {"min":10,"max":15.4,"unit":"V","conditions":"DC; not charging setpoints."},
+      "endOfDischarge": {
+        "min": 11,
+        "max": 11.6,
+        "unit": "V",
+        "conditions": "Technical data sheet p. 3. Distinct from operating minimum; not a specified BMS trip threshold."
+      },
+      "internalResistance": {"value":30,"unit":"mΩ","operator":"<","conditions":"1 kHz AC"},
+      "selfDischarge": {"max":3,"unit":"%/month","conditions":"Sleep or off"},
+      "cycleLife": {"min":6000,"unit":"cycles","original":"6,000+","conditions":"0.2C, 80% depth of discharge, to 80% of initial capacity at 25 °C."},
+      "capacityTest": "NA"
+    },
+    "discharge": {
+      "sourceIds": ["manual","data","product"],
+      "continuousCurrent": {"max":300,"unit":"A","conditions":"Including all loads lasting longer than 10 s."},
+      "recommendedDailyCurrent": {"value":150,"unit":"A"},
+      "continuousPowerAtNominalVoltage": {"value":3840,"unit":"W","conditions":"Approximate DC load at 12.8 V × 300 A, not a regulated output."},
+      "peakConditions": "Engine cranking and short startup surges only, tested above 60% SOC at 25 °C. Not CCA. Verify engine and alternator compatibility. Frequent peaks reduce life.",
+      "peakLimits": [{"duration":{"max":5,"unit":"s"},"current":{"max":1000,"unit":"A"}},{"duration":{"max":10,"unit":"s"},"current":{"max":800,"unit":"A"}}],
+      "runtimeEstimateConditions": "Data sheet p. 6, DC loads at 25 °C, new fully charged battery, 3072 Wh planning energy divided by load; excludes conversion and wiring losses.",
+      "runtimeEstimates": [
+        {"load":{"value":100,"unit":"W"},"duration":{"value":110520,"unit":"s","original":"≈30.7 h"}},
+        {"load":{"value":500,"unit":"W"},"duration":{"value":21960,"unit":"s","original":"≈6.1 h"}},
+        {"load":{"value":1000,"unit":"W"},"duration":{"value":11160,"unit":"s","original":"≈3.1 h"}},
+        {"load":{"value":1280,"unit":"W"},"duration":{"value":8640,"unit":"s","original":"≈2.4 h"}},
+        {"load":{"value":2000,"unit":"W"},"duration":{"value":5400,"unit":"s","original":"≈1.5 h"}}
+      ]
+    },
+    "charging": {
+      "sourceIds": ["manual","data","product"],
+      "profile": "LiFePO4, constant-current bulk then constant-voltage absorption. Prefer float off per manual p. 25; float values apply if enabled. Disable equalization, desulfation, repair and temperature compensation.",
+      "continuousCurrent": {"max":300,"unit":"A","conditions":"Per battery, all charging sources combined."},
+      "recommendedCurrent": {"max":150,"unit":"A","conditions":"0.5C per battery or single series string."},
+      "maximumInputVoltage": {"max":15.4,"unit":"V","conditions":"Listed maximum, never a charger target."},
+      "bulkAbsorptionRecommended": {"value":14.2,"unit":"V"},
+      "bulkAbsorptionRange": {"min":14.2,"max":14.6,"unit":"V"},
+      "floatRecommendedIfEnabled": {"value":13.8,"unit":"V"},
+      "floatRangeIfEnabled": {"min":13.4,"max":13.8,"unit":"V"},
+      "temperatureCompensation": {"value":0,"unit":"mV/°C"},
+      "sources": "LiFePO4 charger, programmable solar controller, converter or inverter charger. Verify engine requirements; use DC-to-DC charging or compatible lithium-ready alternator regulation.",
+      "heater": "Internal heating film, charger connected. Below freezing the BMS delays charging while warming cells; do not bypass.",
+      "heaterActivationBelow": {"value":0,"unit":"°C","operator":"<"},
+      "warmupTarget": {
+        "value": 10,
+        "unit": "°C",
+        "conditions": "Manual p. 25 says to 10 °C; figure 4-2 says charging resumes above 10 °C. Do not infer exact hysteresis."
+      },
+      "warmupAllowance": {
+        "max": 3600,
+        "unit": "s",
+        "original": "up to 60 minutes",
+        "conditions": "Troubleshooting allowance with charger connected, not a guaranteed time."
+      },
+      "absorptionTermination": "NA"
+    },
+    "bms": {
+      "sourceIds": ["data","manual","product"],
+      "type": "Integrated smart BMS monitors cell voltage, current and temperature, independently of networking.",
+      "selfCheckTime": {"max":10,"unit":"s","conditions":"After power-on"},
+      "balancing": "Passive near full charge per data sheet p. 6. The manual glossary defines active balancing but does not state that this model uses it.",
+      "protection": ["Overcharge","Over-discharge","Overcurrent","Short circuit","High and low temperature disconnects","Cold-charge inhibit during heating"],
+      "shortCircuitCutoff": {"value":1200,"unit":"A"},
+      "shortCircuitResponse": {"max":0.0005,"unit":"s","original":"within 500 µs"},
+      "recovery": "Remove load or charger; check status, temperature, voltage, wiring and external protection. Correct the cause before reconnecting. Recharge promptly after low-voltage protection with a compatible charger. Never bypass or repeatedly reset a fault.",
+      "tripAndRecovery": "NA"
+    },
+    "ports": {
+      "sourceIds": ["manual","data","product"],
+      "documentedCount": {
+        "value": 4,
+        "unit": "connections",
+        "conditions": "Two DC terminals and two CAN ports described in the manual; physical count awaits image confirmation."
+      },
+      "positive": {"label":"+","location":"Top","connector":"M8 bolt","function":"Common DC charge input and discharge output, positive"},
+      "negative": {"label":"−","location":"Top","connector":"M8 bolt","function":"Common DC return for charging and discharging"},
+      "linkIn": {"label":"Link in","protocol":"CAN","function":"External device on master, otherwise previous battery's Link out"},
+      "linkOut": {"label":"Link out","protocol":"CAN","function":"To next battery's Link in; finish each series string before moving to next"},
+      "covers": "Protect terminals with boots or covers. Keep unused CAN ports covered.",
+      "physicalLayout": "NA"
+    },
+    "wiring": {
+      "sourceIds": ["manual","data"],
+      "terminalTorque": {
+        "min": 8,
+        "max": 10,
+        "unit": "N·m",
+        "original": "8–10 Nm (71–89 in-lb)",
+        "conditions": "Both M8 power terminals, clean flat crimp lugs. Use a busbar for multiple conductors."
+      },
+      "polarity": "Isolate sources and loads, verify polarity and voltage with a meter. Positive first when connecting, negative first when disconnecting. Reverse polarity can damage equipment.",
+      "protection": "DC-rated main fuse or breaker as close as practical to positive, rated for system voltage and available fault current. Protect the smallest conductor and fuse branches and individual batteries or strings as applicable. The BMS does not replace external protection.",
+      "cabling": "Size for current, run, voltage drop, ambient and applicable code. Support heavy cables, protect panel penetrations and avoid heat, abrasion, wet areas, fuel and moving parts.",
+      "fixedProtection": "NA"
+    },
+    "bank": {
+      "sourceIds": ["manual","data","product"],
+      "series": {"max":4,"unit":"batteries"},
+      "parallelOnly": {"max":16,"unit":"batteries","conditions":"12 V class only; 4800 Ah, 61.44 kWh."},
+      "parallelWithSeries": {"max":4,"unit":"strings","conditions":"2–4 in series. Maximum 4S4P: 51.2 V nominal, 1200 Ah, 61.44 kWh."},
+      "voltageDifferenceBeforeConnection": {"max":0.5,"unit":"V","conditions":"If exceeded, charge each separately and let rest one hour before connecting."},
+      "requirements": "Fully charge matched DP12300H units of like age, condition and SOC. Switch off, build strings first, then parallel identical strings. Use balanced equal-length and gauge connections to busbars; do not take both parallel outputs from one battery. Rate equipment for the complete bank; precharge large inverters where required."
+    },
+    "controls": {
+      "sourceIds": ["manual"],
+      "powerSwitch": "BMS on/off; ships off. Switch off for transport and long storage.",
+      "runAlarm": "RUN / ALM: green normal, red alarm or protection.",
+      "socIndicators": {"value":4,"unit":"lights","conditions":"25% SOC each; top light blinks while charging."},
+      "configButton": [
+        {"hold":{"value":1,"unit":"s"},"action":"Show SOC"},
+        {"hold":{"value":3,"unit":"s"},"action":"Unlock networking"},
+        {"hold":{"value":10,"unit":"s"},"action":"Assign network addresses on master only; all indicators extinguish on completion."}
+      ]
+    },
+    "communications": {
+      "sourceIds": ["manual","data","product"],
+      "can": "Optional battery chain via Link ports. Configure series/parallel counts and voltage platform in app, connect to master. External equipment connects to master Link in.",
+      "gateway": "Epoch Pro Series communications box for Victron or NMEA 2000 integration. No direct NMEA 2000 interface or native PGNs established.",
+      "bluetooth": "Epoch Pro app (iOS and Android) per V01. Enable Bluetooth permissions, location where required on Android, and select nearby battery in app. Bank setup and over-the-air firmware updates supported.",
+      "readings": ["Estimated state of charge","Terminal voltage","Charge/discharge current","Battery temperature","Status and alerts"],
+      "appNaming": "The product page also calls the app Epoch Batteries. Verify the appropriate app and features for the production revision.",
+      "interfaceDetails": "NA"
+    },
+    "compliance": {
+      "sourceIds": ["certificate","manual","data"],
+      "certificate": "Intertek report 100013164AHM-001, control 5025601, ANSI/CAN/UL 1973:2022 Ed. 3, Batteries for Use in Stationary and Motive Auxiliary Power Applications. Not evidence of marine ignition protection.",
+      "manufacturerClaims": ["CE","RoHS","UN 38.3 transport"],
+      "ignitionProtection": "NA"
+    },
+    "accessories": {
+      "sourceIds": ["manual","product"],
+      "documentedHardware": ["Mounting bracket","M8 terminal hardware"],
+      "optional": ["Epoch 12V 50A Lithium Battery Charger","Pro Series 5 in touchscreen display","Pro Series communications box"],
+      "scope": "Confirm included hardware against production revision; separate accessories are not assumed supplied.",
+      "packingList": "NA"
+    },
+    "service": {
+      "sourceIds": ["manual","data"],
+      "beforeUse": "Fully charge before first use. Inspect case, mounting, wiring, protection and app status before each trip. Recheck terminal tightness after first trip.",
+      "monthly": "During use check terminals, cables, charger, resting voltage and app readings. Fully charge about monthly for SOC accuracy.",
+      "annually": "Inspect hardware, insulation, wiring, protective devices, tray, ventilation and charger settings.",
+      "storage": "Switch off and isolate loads and chargers for long storage; keep dry and protect terminals. Check charge and recharge as needed. Leaving uncharged over three months risks warranty exclusion.",
+      "longStorageSoc": {"value":50,"unit":"%","conditions":"About 50% or higher per manual p. 28."},
+      "storageCheckInterval": {"max":3,"unit":"months"},
+      "faults": "After fault, impact, water exposure or severe vibration, stop use and contact Epoch before reuse. No internal user service or watering."
+    },
+    "warranty": {
+      "sourceIds": ["warranty","manual","product"],
+      "limitedTerm": {"value":11,"unit":"years","conditions":"Original end-user purchaser, new Pro Series battery, qualifying defects; not transferable."},
+      "freeRepairOrReplacement": {"value":3,"unit":"years","conditions":"Longer earlier free coverage preserved where applicable."},
+      "replacementDiscount": {"value":40,"unit":"%","conditions":"Off MSRP in years 4–11, subject to terms."},
+      "registrationWindow": {"value":90,"unit":"days","conditions":"From purchase"},
+      "startDateResolution": "Manual p. 32 defaults unregistered units to manufacture date. The later warranty sections 5 and 13 accept timely registration OR proof of purchase, otherwise manufacture date, for eligible claims from 2026-10-17."
+    }
+  },
+  "gaps": [
+    {
+      "field": "identity.hardwareRevision",
+      "status": "unverified",
+      "reason": "Verify the model and production revision from a redacted label. An extra identifier could be unit-specific; no evidence it changes the published SKU. Firmware, regional differences and replacement history are unconfirmed.",
+      "sourceIds": ["manual","data","product"]
+    },
+    {
+      "field": "views.front",
+      "status": "unverified",
+      "reason": "Terminal hardware, straps and markings may differ between revisions. Side and rear photographs are unverified.",
+      "sourceIds": ["benchPhoto","benchFront","gallery","manual","quick"]
+    },
+    {
+      "field": "specifications.dimensions.installedEnvelope",
+      "status": "unverified",
+      "reason": "Check protruding hardware, bracket and terminal inclusion, installed mass, connected depth, boot and service clearances against the actual revision before fitting.",
+      "sourceIds": ["manual","data"]
+    },
+    {
+      "field": "specifications.installation.bracketDrawing",
+      "status": "notPublished",
+      "reason": "No detailed fastener pattern, tolerances, mounting torque, center of gravity or measured ventilation gaps in checked documents.",
+      "sourceIds": ["manual","data","quick"],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.installation.panelCutout",
+      "status": "notApplicable",
+      "reason": "Upright restrained battery, not a panel instrument.",
+      "sourceIds": ["manual"]
+    },
+    {
+      "field": "specifications.environment.qualification",
+      "status": "notPublished",
+      "reason": "No exact case material, humidity, altitude, shock, vibration, UV, salt fog, heat rejection or per-port mated ingress conditions found.",
+      "sourceIds": ["manual","data","product"],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.battery.capacityTest",
+      "status": "notPublished",
+      "reason": "No explicit capacity test rate and endpoint or guaranteed usable energy. Cycle-life and runtime planning conditions are not capacity test specifications.",
+      "sourceIds": ["data","manual"],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.discharge.coldCrankingAmps",
+      "status": "notApplicable",
+      "reason": "Epoch specifies timed peaks instead of CCA; do not equate them.",
+      "sourceIds": ["manual","product"]
+    },
+    {
+      "field": "specifications.charging.absorptionTermination",
+      "status": "notPublished",
+      "reason": "No dedicated absorption duration, end current, heater power or minimum heater supply current established.",
+      "sourceIds": ["manual","product","data"],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.bms.tripAndRecovery",
+      "status": "notPublished",
+      "reason": "Beyond published short-circuit and heating details, no full cell/pack thresholds, delays, hysteresis, reset values, balancing current or quiescent draw established.",
+      "sourceIds": ["data","manual","product"],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.ports.physicalLayout",
+      "status": "unverified",
+      "reason": "Verify physical count, markings, terminal polarity positions, thread pitch/depth, connector locations, mating parts and caps on the production version.",
+      "sourceIds": ["manual","gallery","product"]
+    },
+    {
+      "field": "specifications.wiring.fixedProtection",
+      "status": "notPublished",
+      "reason": "No universal fuse rating, interrupt rating, trip curve, cable gauge or run length. Selection depends on circuit and available fault current.",
+      "sourceIds": ["manual","data"],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.communications.interfaceDetails",
+      "status": "notPublished",
+      "reason": "No verified CAN pinout, speed, termination, isolation, bus power, message map, gateway PGNs/LEN, Bluetooth band/version, range or measurement accuracy in checked model documents.",
+      "sourceIds": ["manual","data","product"],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.compliance.ignitionProtection",
+      "status": "unverified",
+      "reason": "No marine ignition or hazardous-location approval established. CE, RoHS and UN 38.3 are manufacturer statements; supporting declarations and transport test report not verified.",
+      "sourceIds": ["certificate","data","manual"]
+    },
+    {
+      "field": "specifications.accessories.packingList",
+      "status": "unverified",
+      "reason": "Confirm included bolts, mounting hardware, covers, communication cables and spares for the revision; manual notes variation.",
+      "sourceIds": ["manual","product"]
+    }
+  ]
+}

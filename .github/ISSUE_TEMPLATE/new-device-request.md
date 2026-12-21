@@ -20,6 +20,7 @@ The fastest way to get your device added is to use this agent prompt with your f
 - Part number / SKU:
 - Specific variant:
 - Manual or datasheet URL:
+- NMEA 2000 PGN table or firmware version, if known:
 - Additional notes:
 Please do not include serial numbers or private vessel information.
 ---
@@ -82,12 +83,26 @@ Where applicable, document:
 - Connector types, dimensions, gender and pinouts
 - Required cables, adapters and accessories
 - Supported communication protocols
-- NMEA 2000 transmit and receive PGNs, LEN and update rates
+- NMEA 2000 connector, power and LEN
 - NMEA 0183 sentences
 - Ethernet, CAN, wireless and proprietary interfaces
 - Firmware-dependent capabilities
 Distinguish native device capabilities from gateway translations
 and simulated behavior.
+### 4a. Research NMEA 2000 PGNs for Every Submission
+- Check the exact model and variant for native NMEA 2000 support
+  or a required gateway, even if the submitter supplied no PGNs.
+- Search manufacturer PGN tables, supported-data appendices,
+  installation, operating and commissioning manuals, and firmware notes.
+  If a table is missing, check older editions and archived manuals.
+- Record native transmit and receive PGNs separately, including
+  proprietary numbers, logical devices, fields and rates where published.
+  Cite document revision, pages and firmware scope. Do not assume an
+  older table applies to newer firmware.
+- Follow EQUIPMENT_SPEC.md for structured PGN fields. Never infer
+  support from CANboat, another model, a gateway or a simulator.
+- Record unknowns as "NA" with sources checked in gaps. Explain
+  confirmed non-applicability. Missing PGNs never block listing.
 ### 5. Equipment-Specific Specifications
 Apply every relevant equipment-specific section of
 EQUIPMENT_SPEC.md.
@@ -154,6 +169,8 @@ Before completing the request:
 - Verify JSON structure and source references.
 - Check unit conversions and dimensional consistency.
 - Verify electrical ratings and connection counts.
+- Run npm run build and verify device-to-PGN links and backlinks,
+  including transmit, receive and simulated roles where applicable.
 - Review artwork against verified product references.
 - Confirm that no private information has been included.
 ### Completion Summary
@@ -163,6 +180,7 @@ Report:
 - Catalog directory and files added or updated
 - Primary sources consulted
 - Specifications collected
+- PGN research results, firmware scope and unresolved message coverage
 - Available imagery and manuals
 - Unresolved variants or conflicting information
 - Missing specifications and research gaps

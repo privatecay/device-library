@@ -4,3 +4,5 @@ node_modules/
 *.boat.json
 *.ydraw
 devices.json
+*.local.json
+/dist/

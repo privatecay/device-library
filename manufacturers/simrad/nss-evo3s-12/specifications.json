@@ -1,0 +1,95 @@
+{
+  "identity": {
+    "manufacturer": "Simrad",
+    "model": "NSS evo3S 12",
+    "aliases": ["NSS12 evo3S"],
+    "category": "Chartplotter multifunction display",
+    "status": "published",
+    "scope": "12-inch NSS evo3S display. The reference listing identifies the exterior, not the installed package, chart region or rear port variant.",
+    "sourceIds": ["display","installation","controls"]
+  },
+  "sources": {
+    "display": {
+      "publisher": "NavStore",
+      "title": "Simrad NSS12 evo3S Combo Multi-Function Chartplotter/Fishfinder – No HDMI Video Out Port",
+      "url": "https://navstore.com/products/simrad-nss12-evo3s-combo-multi-function-chartplotter-fishfinder-no-hdmi-video-outport-000-15403-002",
+      "photoUrl": "https://navstore.com/cdn/shop/products/94114XL.jpg?v=1654029301",
+      "section": "000-15403-002 product title and main front photograph. Box dimensions are not display dimensions.",
+      "accessed": "2026-12-21"
+    },
+    "installation": {
+      "publisher": "Navico",
+      "title": "Simrad NSS evo3S Asennusohje",
+      "documentNumber": "988-12578-001",
+      "url": "https://www.marinea.fi/files/products/NSS-Evo3S-asennusohje001586400-1598289525.pdf",
+      "section": "Page 45, Mittapiirustukset, 12 tuuman yksikkö: 12-inch front and side drawings, Finnish installation manual hosted by Marinea.",
+      "accessed": "2026-12-21"
+    },
+    "controls": {
+      "publisher": "Navico Group",
+      "title": "Simrad NSS evo3S Operator Manual",
+      "url": "https://www.manuals.co.uk/simrad/nss-evo3s/manual?p=12",
+      "section": "Introduction, Front controls A–L and Card reader, printed pages 11–12 (viewer pages 12–13), Manuals.co.uk mirror.",
+      "accessed": "2026-12-21"
+    },
+    "outline": {
+      "publisher": "Marinea",
+      "title": "Simrad NSS12 evo3S kaikuplotteri",
+      "url": "https://www.marinea.fi/simrad-nss12-evo3s-kaikuplotteri",
+      "drawingUrl": "https://www.marinea.fi/images/products/nss12-evo3s-mittakuva_orig.jpg",
+      "section": "12-inch front and side dimension drawings in the gallery and Laitteen mitat listing for 000-15406-002. Regional listing used only for outline comparison.",
+      "accessed": "2026-12-21"
+    }
+  },
+  "views": {
+    "front": {
+      "caption": "Illustrative chart and sonar",
+      "asset": "images/front.svg",
+      "status": "approved",
+      "sourceIds": ["display","installation","controls","outline"],
+      "referenceUrl": "https://navstore.com/cdn/shop/products/94114XL.jpg?v=1654029301",
+      "alt": "Simrad NSS12 evo3S with silver-trimmed black bezel, chart and sonar illustration, and seven keys, a rotary knob and a circular arrow pad on the right.",
+      "creator": "Device library, original vector illustration",
+      "permission": "Original catalog illustration; reference photo not redistributed.",
+      "orientation": "Upright, head-on to the landscape touchscreen and keypad, card door closed, without gimbal or sun cover.",
+      "notes": "Matched the 12-inch drawing and front controls to the 000-15403-002 photograph. MOB is the Enter and Exit key combination, not a separate key. The chart, readings and sonar returns are fictional, not a screenshot."
+    },
+    "left": {"asset":"NA","status":"unverified","reason":"No verified left-side illustration of the display alone.","sourceIds":["installation"]},
+    "right": {"asset":"NA","status":"unverified","reason":"The side drawing includes mounting hardware and cable; no isolated right-side illustration.","sourceIds":["installation"]},
+    "top": {"asset":"NA","status":"unverified","reason":"No verified top illustration.","sourceIds":["display","installation"]},
+    "bottom": {"asset":"NA","status":"unverified","reason":"No verified underside illustration.","sourceIds":["display","installation"]},
+    "back": {"asset":"NA","status":"unverified","reason":"Confirm the rear port variant before illustrating it.","sourceIds":["display","installation"]},
+    "axonometric": {"asset":"NA","status":"unverified","reason":"No verified axonometric illustration.","sourceIds":["display","installation"]}
+  },
+  "specifications": {
+    "dimensions": {
+      "sourceIds": ["installation"],
+      "datum": "Outer display face, excluding the gimbal and its knobs. Not a panel cutout or clearance envelope.",
+      "overallWidth": {"value":351.5,"unit":"mm"},
+      "overallHeight": {"value":225.3,"unit":"mm"},
+      "overallDepth": "NA",
+      "gimbalWidth": {"value":377.1,"unit":"mm","conditions":"Including side knobs."},
+      "gimbalHeight": {"value":240.6,"unit":"mm","conditions":"Display upright on bracket."}
+    }
+  },
+  "gaps": [
+    {
+      "field": "specifications.dimensions",
+      "status": "unverified",
+      "reason": "Marinea lists 349 mm wide and 98 mm deep. The installation drawing places 349.0 mm across the bracket base and 351.5 mm across the face; use the latter for the illustration. It shows separate 18.5 mm and 78.1 mm side dimensions and a 170.3 mm connected envelope, not a single bare-unit depth. Verify the matched mounting template before installation.",
+      "sourceIds": ["installation","outline"]
+    },
+    {
+      "field": "identity",
+      "status": "unverified",
+      "reason": "The catalog model alone does not establish the package SKU, transducer, chart region or HDMI variant. Verify the unit label before adding port or electrical ratings.",
+      "sourceIds": ["display","installation"]
+    },
+    {
+      "field": "views",
+      "status": "unverified",
+      "reason": "No verified illustrations for the other six views.",
+      "sourceIds": ["display","installation","controls"]
+    }
+  ]
+}

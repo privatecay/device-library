@@ -1,85 +1,85 @@
 {
   "fields": {
     "ch1": {
-      "label": "Fridge",
+      "label": "Channel 1",
       "min": 0,
       "max": 3,
       "step": 1
     },
     "ch2": {
-      "label": "Anchor Light",
+      "label": "Channel 2",
       "min": 0,
       "max": 3,
       "step": 1
     },
     "ch3": {
-      "label": "Stereo",
+      "label": "Channel 3",
       "min": 0,
       "max": 3,
       "step": 1
     },
     "ch4": {
-      "label": "Aquarium Light",
+      "label": "Channel 4",
       "min": 0,
       "max": 3,
       "step": 1
     },
     "ch5": {
-      "label": "Cabin Lights",
+      "label": "Channel 5",
       "min": 0,
       "max": 3,
       "step": 1
     },
     "ch6": {
-      "label": "VHF Radio",
+      "label": "Channel 6",
       "min": 0,
       "max": 3,
       "step": 1
     },
     "ch7": {
-      "label": "Auto Bilge Pump",
+      "label": "Channel 7",
       "min": 0,
       "max": 3,
       "step": 1
     },
     "ch8": {
-      "label": "Windlass",
+      "label": "Channel 8",
       "min": 0,
       "max": 3,
       "step": 1
     },
     "ch9": {
-      "label": "Solar",
+      "label": "Channel 9",
       "min": 0,
       "max": 3,
       "step": 1
     },
     "ch10": {
-      "label": "Chartplotter",
+      "label": "Channel 10",
       "min": 0,
       "max": 3,
       "step": 1
     },
     "ch11": {
-      "label": "GPS",
+      "label": "Channel 11",
       "min": 0,
       "max": 3,
       "step": 1
     },
     "ch12": {
-      "label": "Fuel Pump",
+      "label": "Channel 12",
       "min": 0,
       "max": 3,
       "step": 1
     },
     "ch13": {
-      "label": "Nav Lights",
+      "label": "Channel 13",
       "min": 0,
       "max": 3,
       "step": 1
     },
     "ch14": {
-      "label": "Cockpit Lights",
+      "label": "Channel 14",
       "min": 0,
       "max": 3,
       "step": 1

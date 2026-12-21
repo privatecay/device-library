@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 120" width="1000" height="600" role="img" aria-labelledby="ep-title">
+  <title id="ep-title">Epoch DP12300H Dual Purpose 12V 300Ah Heated battery, broad labeled face with straps folded down</title>
+  <defs>
+    <linearGradient id="ep-body" x2="0" y2="1">
+      <stop stop-color="#111e31"/><stop offset=".025" stop-color="#1f3049"/><stop offset=".24" stop-color="#293952"/>
+      <stop offset=".64" stop-color="#25364f"/><stop offset=".91" stop-color="#20314a"/><stop offset=".985" stop-color="#1b2c44"/><stop offset="1" stop-color="#101f34"/>
+    </linearGradient>
+    <linearGradient id="ep-edge">
+      <stop stop-color="#2c3d56"/><stop offset=".005" stop-color="#677790"/><stop offset=".014" stop-color="#7185a0" stop-opacity=".1"/>
+      <stop offset=".3" stop-color="#acbfdf" stop-opacity=".05"/><stop offset=".76" stop-color="#0c192f" stop-opacity=".13"/>
+      <stop offset=".987" stop-color="#070e20" stop-opacity=".06"/><stop offset=".997" stop-color="#101e35"/><stop offset="1" stop-color="#35455e"/>
+    </linearGradient>
+    <linearGradient id="ep-groove">
+      <stop stop-color="#3d5068"/><stop offset=".08" stop-color="#17263e"/><stop offset=".24" stop-color="#0c182c"/>
+      <stop offset=".34" stop-color="#23344c"/><stop offset=".59" stop-color="#243349"/><stop offset=".73" stop-color="#0e1c30"/><stop offset=".91" stop-color="#091325"/><stop offset="1" stop-color="#2d3e55"/>
+    </linearGradient>
+    <linearGradient id="ep-white" x2=".03" y2="1">
+      <stop stop-color="#d7d9e0"/><stop offset=".04" stop-color="#fcfcff"/><stop offset=".34" stop-color="#fafafa"/><stop offset=".37" stop-color="#eeeef1"/>
+      <stop offset=".75" stop-color="#f6f6f6"/><stop offset=".96" stop-color="#e9e9eb"/><stop offset="1" stop-color="#b7bbbf"/>
+    </linearGradient>
+    <linearGradient id="ep-sides">
+      <stop stop-color="#9a9aa2"/><stop offset=".005" stop-color="#cbcbd0"/><stop offset=".016" stop-color="#fff" stop-opacity=".3"/><stop offset=".56" stop-color="#fff" stop-opacity=".05"/>
+      <stop offset=".983" stop-color="#c5c6ce" stop-opacity=".08"/><stop offset=".997" stop-color="#bdbec6"/><stop offset="1" stop-color="#9b9fa6"/>
+    </linearGradient>
+    <linearGradient id="ep-channel" x2="0" y2="1">
+      <stop stop-color="#99999e"/><stop offset=".08" stop-color="#b9bbbf"/><stop offset=".3" stop-color="#d5d5d7"/><stop offset="1" stop-color="#e6e5e6"/>
+    </linearGradient>
+    <linearGradient id="ep-slot">
+      <stop stop-color="#77777b"/><stop offset=".13" stop-color="#cfcfd0"/><stop offset=".21" stop-color="#e9e9eb"/><stop offset=".39" stop-color="#b4b5b6"/>
+      <stop offset=".5" stop-color="#e1e1e4"/><stop offset=".79" stop-color="#eeeef0"/><stop offset=".96" stop-color="#cacbcf"/><stop offset="1" stop-color="#b4b5ba"/>
+    </linearGradient>
+    <linearGradient id="ep-metal" x2=".95" y2=".32">
+      <stop stop-color="#686b70"/><stop offset=".15" stop-color="#e6e8ea"/><stop offset=".35" stop-color="#8c8e91"/><stop offset=".6" stop-color="#fbfbee"/><stop offset=".86" stop-color="#b1b1ad"/><stop offset="1" stop-color="#656261"/>
+    </linearGradient>
+    <linearGradient id="ep-rubber">
+      <stop stop-color="#17191c"/><stop offset=".16" stop-color="#414447"/><stop offset=".38" stop-color="#24252a"/><stop offset=".74" stop-color="#16171a"/><stop offset=".94" stop-color="#45454a"/><stop offset="1" stop-color="#101114"/>
+    </linearGradient>
+    <linearGradient id="ep-red">
+      <stop stop-color="#ac2724"/><stop offset=".18" stop-color="#fa6757"/><stop offset=".45" stop-color="#f34336"/><stop offset=".85" stop-color="#cf231c"/><stop offset="1" stop-color="#941413"/>
+    </linearGradient>
+    <linearGradient id="ep-label" x2=".84" y2=".6">
+      <stop stop-color="#11293f"/><stop offset=".4" stop-color="#142d44"/><stop offset="1" stop-color="#12283e"/>
+    </linearGradient>
+    <linearGradient id="ep-green">
+      <stop stop-color="#4c9c31"/><stop offset=".48" stop-color="#60ae37"/><stop offset="1" stop-color="#4ea032"/>
+    </linearGradient>
+    <path id="ep-shell" d="M2 89H998V486Q998 496 988 496H899Q886 484 875 496H744Q732 484 720 496H589Q577 484 565 496H434Q422 484 410 496H279Q267 484 255 496H124Q112 484 100 496H12Q2 496 2 486Z"/>
+    <path id="ep-long" d="M-12 496V140Q-12 129 0 129Q12 129 12 140V496Q0 484-12 496Z"/>
+    <path id="ep-short" d="M-12 496V404Q-12 395 0 395Q12 395 12 404V496Q0 484-12 496Z"/>
+    <path id="ep-lid" d="M0 60L16 41Q21 36 30 36H970Q979 36 984 41L1000 60V96Q1000 101 993 101H7Q0 101 0 96Z"/>
+    <g id="ep-fin">
+      <path d="M0 60H7L24 94H17Z" fill="url(#ep-channel)"/>
+      <path d="M17 93L.5 60H7" fill="none" stroke="#a5a7a9" stroke-width="1.4"/>
+      <path d="M8 60L25 94" stroke="#fff" stroke-width="1.6"/>
+    </g>
+    <g id="ep-fins">
+      <use xlink:href="#ep-fin"/><use xlink:href="#ep-fin" x="12"/><use xlink:href="#ep-fin" x="24"/><use xlink:href="#ep-fin" x="36"/>
+      <use xlink:href="#ep-fin" x="48"/><use xlink:href="#ep-fin" x="60"/><use xlink:href="#ep-fin" x="72"/><use xlink:href="#ep-fin" x="84"/>
+    </g>
+    <g id="ep-screw">
+      <circle r="8" fill="#fafafa" stroke="#e2e3e5" stroke-width="1.5"/>
+      <circle r="3.3" fill="url(#ep-metal)"/><circle r="1.6" fill="#808188"/>
+    </g>
+    <g id="ep-strap">
+      <path d="M-24 38L-23 16Q-23 6-14 6H14Q22 6 23 15L26 38Z" fill="url(#ep-rubber)"/>
+      <path d="M-22 14L-3 37M-13 9L9 37M-3 8L20 37M8 8L23 26M-20 29L-4 9M-16 37L6 9M-5 37L16 11M7 37L22 18" stroke="#898a8c" stroke-width="1.5" opacity=".3"/>
+      <path d="M-20 11Q0 7 20 11" fill="none" stroke="#747578" stroke-width="2"/>
+    </g>
+    <g id="ep-bank">
+      <path d="M15 60H119L136 94H15ZM143 79H264L272 94H150ZM260 60H425L443 94H277Z" fill="url(#ep-channel)"/>
+      <use xlink:href="#ep-fins" x="19"/><use xlink:href="#ep-fin" x="115"/>
+      <use xlink:href="#ep-fins" x="260"/><use xlink:href="#ep-fin" x="356"/><use xlink:href="#ep-fin" x="368"/>
+      <use xlink:href="#ep-fin" x="380"/><use xlink:href="#ep-fin" x="392"/><use xlink:href="#ep-fin" x="404"/><use xlink:href="#ep-fin" x="416"/>
+      <path d="M148 81L155 94M160 81L167 94M172 81L179 94M184 81L191 94M196 81L203 94M208 81L215 94M220 81L227 94M232 81L239 94M244 81L251 94M256 81L263 94" stroke="#f8f8f8" stroke-width="5"/>
+      <use xlink:href="#ep-screw" x="116" y="45"/><use xlink:href="#ep-screw" x="270" y="45"/><use xlink:href="#ep-screw" x="421" y="45"/>
+      <rect x="131" y="43" width="123" height="35" rx="3" fill="url(#ep-slot)" stroke="#d6d6db" stroke-width="2"/>
+      <path d="M133 47H251M136 51V73M145 51V73M241 51V73M249 51V73" stroke="#858589" stroke-width="3" opacity=".48"/>
+      <path d="M166 42H219V72H166Z" fill="url(#ep-rubber)"/>
+      <path d="M170 48H216M170 55H216M170 62H216" stroke-dasharray="3 6" stroke-width="3" stroke="#0a0a0e"/>
+      <path d="M163 46H223M173 37H212" stroke="#f3f3f4" stroke-width="5"/>
+      <path d="M131 76H254" stroke="#fafbfc" stroke-width="3"/>
+    </g>
+    <g id="ep-bolt">
+      <path d="M-15 1L-7 0H7L15 1V15H-15Z" fill="url(#ep-metal)"/>
+      <path d="M-8 2V14M8 2V14" stroke="#f3f1ea" stroke-width="1.4"/>
+      <rect x="-21" y="13" width="42" height="6" rx="2" fill="url(#ep-metal)"/>
+      <path d="M-17 17H17" stroke="#4a4a4c" stroke-width="1.8"/>
+    </g>
+    <path id="ep-cap" d="M-23 36V32L-19 29V20Q-19 15-13 15H13Q19 15 19 20V29L23 32V36Z"/>
+    <g id="ep-socket">
+      <rect x="-13" y="14" width="26" height="21" rx="2" fill="url(#ep-metal)"/>
+      <path d="M-13 20H13M-13 24H13M-13 28H13" stroke="#868686" stroke-width="1.3"/>
+      <rect x="-15" y="9" width="30" height="14" rx="5" fill="url(#ep-rubber)"/>
+      <path d="M-10 12H7" stroke="#75777c" stroke-width="1.5"/>
+    </g>
+    <g id="ep-brand">
+      <path d="M16 1H1V18H16M1 9H14M23 19V1H38V11H23M76 1H62V18H76M84 0V19M99 0V19M84 9H99" stroke="white" stroke-width="3" fill="none"/>
+      <path d="M44 11V1H49V-1H55V1H60V9H57V4H47V11Z" fill="#fff"/>
+      <path d="M44 11L47 10V16H57V8L60 7V19H44Z" fill="#ed1a47"/>
+      <path d="M49 8H55M49 12H55" stroke="#66b64a" stroke-width="2.2"/>
+    </g>
+  </defs>
+  <!-- Hardware projected edge-on above the lid. No top surface is visible. -->
+  <g transform="translate(8 14.368) scale(.184)" font-family="Arial, Helvetica, sans-serif">
+    <use xlink:href="#ep-bolt" x="88"/><use xlink:href="#ep-bolt" x="912"/>
+    <use xlink:href="#ep-cap" x="88" fill="url(#ep-rubber)"/><use xlink:href="#ep-cap" x="912" fill="url(#ep-red)"/>
+    <path d="M69 31H106M893 31H931" stroke="#121620" stroke-opacity=".35" stroke-width="2"/>
+    <use xlink:href="#ep-strap" x="192"/><use xlink:href="#ep-strap" x="808"/>
+    <use xlink:href="#ep-socket" transform="translate(902 9) scale(.77)"/>
+    <path d="M912 22Q938 15 936 28T923 36" fill="none" stroke="#222326" stroke-width="3.5"/>
+    <path d="M65 37V33Q65 31 70 31H106Q111 31 111 33V37Z" fill="url(#ep-slot)"/>
+    <use xlink:href="#ep-shell" fill="url(#ep-body)"/><use xlink:href="#ep-shell" fill="url(#ep-edge)"/>
+    <g fill="url(#ep-groove)">
+      <use xlink:href="#ep-long" x="112"/><use xlink:href="#ep-long" x="887"/>
+      <use xlink:href="#ep-short" x="267"/><use xlink:href="#ep-short" x="422"/>
+      <use xlink:href="#ep-short" x="577"/><use xlink:href="#ep-short" x="732"/>
+    </g>
+    <use xlink:href="#ep-lid" fill="url(#ep-white)"/><use xlink:href="#ep-lid" fill="url(#ep-sides)"/>
+    <use xlink:href="#ep-bank"/><use xlink:href="#ep-bank" transform="translate(1000 0) scale(-1 1)"/>
+    <path d="M448 36H552L572 56L554 96H446L428 56Z" fill="#e5e5e8"/>
+    <path d="M448 36H552L542 81H458Z" fill="url(#ep-channel)"/>
+    <path d="M458 81H542L554 96H446Z" fill="#fafafc"/>
+    <circle cx="500" cy="63" r="16" fill="#39393c" opacity=".25"/>
+    <circle cx="500" cy="58" r="14" fill="url(#ep-metal)" stroke="#55565b" stroke-width="2"/>
+    <path d="M488 57L494 47H506L512 57L506 68H494Z" fill="#c6c2b9" stroke="#f9f8f6" stroke-width="2"/>
+    <!-- Heated Dual Purpose production label -->
+    <rect x="237" y="122" width="526" height="254" rx="10" fill="url(#ep-label)" stroke="#182f46" stroke-width="1.5"/>
+    <path d="M237 360H763V366Q763 376 753 376H247Q237 376 237 366Z" fill="url(#ep-green)"/>
+    <path d="M572 144H763V194H572Z" fill="url(#ep-green)"/>
+    <g font-weight="bold" fill="#fff">
+      <text x="257" y="157" font-size="23" letter-spacing=".6">Dual Purpose</text>
+      <text x="257" y="178" font-size="19.4" letter-spacing=".4">12V 300Ah Heated</text>
+      <text x="257" y="195" font-size="11.5" letter-spacing=".45" fill="#62a4d3">MODEL: DP12300H</text>
+      <g text-anchor="middle" font-size="21">
+        <text x="668" y="166">CRANKING +</text><text x="668" y="188">DEEP CYCLE</text>
+      </g>
+      <g fill="#192b3b">
+        <rect x="257" y="222" width="145" height="45" rx="6"/><rect x="428" y="222" width="145" height="45" rx="6"/><rect x="599" y="222" width="145" height="45" rx="6"/>
+      </g>
+      <g text-anchor="middle" letter-spacing="1" font-size="27" fill="#5ca834">
+        <text x="329" y="249">12.8v</text><text x="500" y="249" fill="#ed2041">300Ah</text><text x="671" y="249">3840Wh</text>
+      </g>
+      <g text-anchor="middle" font-size="9" letter-spacing=".75">
+        <text x="329" y="261">RATED VOLTAGE</text><text x="500" y="261">RATED CAPACITY</text><text x="671" y="261">RATED ENERGY</text>
+      </g>
+    </g>
+    <g font-size="9.5" fill="#f3f5fc" letter-spacing=".22">
+      <path d="M262 293V353" stroke="#e42443" stroke-width="3.2" stroke-dasharray="3 10"/>
+      <text x="268" y="298">14.2V Charge Voltage</text>
+      <text x="268" y="311">300A Maximum Charge Current</text>
+      <text x="268" y="324">300A Maximum Discharge Current</text>
+      <text x="268" y="337">Temperature range: -20°C ~ 60°C (-4°F ~ 140°F)</text>
+      <text x="268" y="350">Cranking Current: 1000A @ 5s / 800A @ 10s</text>
+    </g>
+    <g transform="translate(507 317)">
+      <circle r="22" fill="#19293c" stroke="#d2d7e0" stroke-width="1.1"/>
+      <path d="M-22-19Q-11-23 0-25T18-23L21-6Q10-10-1-5L-16 0Z" fill="#ed2846"/>
+      <path d="M-19-15Q4-25 18-20M-18-11Q4-21 19-16M-17-7Q4-17 20-12M-16-3Q4-13 20-8" fill="none" stroke="#fff" stroke-width="1.9"/>
+      <path d="M-22-19L-9-23L-6-13L-19-9Z" fill="#27446c"/>
+      <path d="M-20-17L-10-20M-19-14L-9-17" stroke="white" stroke-dasharray="1 1.7"/>
+      <g fill="#fff" font-size="5.3" text-anchor="middle" font-weight="bold"><text y="6">ENGINEERED</text><text y="12">IN THE USA</text></g>
+    </g>
+    <use xlink:href="#ep-brand" transform="translate(649 281) scale(.92)"/>
+    <text x="649" y="310" fill="#fff" font-size="9" letter-spacing="4.75" font-weight="bold">BATTERIES</text>
+    <rect x="626" y="317" width="137" height="19" fill="#e72142"/>
+    <text x="695" y="330" fill="#fff" font-size="10.5" font-weight="bold" text-anchor="middle">EpochBatteries.com</text>
+    <g fill="#eef2f6" font-size="9.5" font-weight="bold">
+      <text x="642" y="351">CE</text><text x="716" y="351" font-size="7.6">UN38.3</text>
+      <path d="M661 342H670L669 351H663ZM660 341L672 353M660 353L672 341M678 348L682 342H687L690 348L687 351H680Z" fill="none" stroke="#eef2f6" stroke-width="1.1"/>
+      <circle cx="703" cy="347" r="5.8" fill="none" stroke="#eef2f6"/>
+      <text x="703" y="349" font-size="4.7" text-anchor="middle">ETL</text>
+    </g>
+  </g>
+</svg>

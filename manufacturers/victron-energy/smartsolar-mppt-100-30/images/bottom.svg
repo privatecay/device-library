@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 120" width="1000" height="600" role="img" aria-labelledby="sc-title">
+  <title id="sc-title">SmartSolar MPPT 100/30 terminal edge with chassis ground, four conductor openings, VE.Direct socket and selector</title>
+  <defs>
+    <linearGradient id="sc-blue" x2="0" y2="1">
+      <stop stop-color="#429de1"/><stop offset=".09" stop-color="#67b4e8"/><stop offset=".22" stop-color="#008aca"/>
+      <stop offset=".75" stop-color="#0074af"/><stop offset=".93" stop-color="#006399"/><stop offset="1" stop-color="#005987"/>
+    </linearGradient>
+    <linearGradient id="sc-fillet">
+      <stop stop-color="#69c8ff"/><stop offset=".06" stop-color="#249cdb"/><stop offset=".22" stop-color="#006eab"/>
+      <stop offset=".77" stop-color="#0078b3"/><stop offset=".95" stop-color="#47ace3"/><stop offset="1" stop-color="#006398"/>
+    </linearGradient>
+    <linearGradient id="sc-lip" x2="0" y2="1">
+      <stop stop-color="#74c7f3"/><stop offset=".12" stop-color="#1c9ddb"/><stop offset=".84" stop-color="#0077b5"/><stop offset="1" stop-color="#00649d"/>
+    </linearGradient>
+    <linearGradient id="sc-fin">
+      <stop stop-color="#090a0c"/><stop offset=".17" stop-color="#363838"/><stop offset=".62" stop-color="#242627"/><stop offset=".87" stop-color="#171817"/><stop offset="1" stop-color="#555552"/>
+    </linearGradient>
+    <linearGradient id="sc-white" x2="0" y2="1">
+      <stop stop-color="#7a796c"/><stop offset=".24" stop-color="#bebba7"/><stop offset=".92" stop-color="#dfdcc6"/><stop offset="1" stop-color="#a4a392"/>
+    </linearGradient>
+    <linearGradient id="sc-metal" x2=".74" y2=".65">
+      <stop stop-color="#635c49"/><stop offset=".27" stop-color="#b8bdb7"/><stop offset=".51" stop-color="#e1dfce"/><stop offset="1" stop-color="#72684d"/>
+    </linearGradient>
+    <radialGradient id="sc-led">
+      <stop stop-color="#ecfffb"/><stop offset=".5" stop-color="#abf5ff"/><stop offset="1" stop-color="#54b4d8"/>
+    </radialGradient>
+    <path id="sc-rib" d="M-9 232H9L5 332Q0 338-5 332Z" fill="url(#sc-fin)"/>
+    <g id="sc-wire">
+      <path d="M-23 0H23L19 55H-19Z" fill="url(#sc-white)"/>
+      <path d="M-23 0L-14 16V44L-23 55Z" fill="#868374"/>
+      <path d="M23 0L14 16V44L23 55Z" fill="#e1decd"/>
+      <path d="M-14 16H14V44H-14Z" fill="#121615" stroke="#625e52" stroke-width="2"/>
+      <path d="M-13 19H13V29H-13ZM-13 40H13V43H-13Z" fill="#373c39"/>
+      <path d="M-13 18H13M-13 41H13" stroke="#9e9f91" stroke-width="1.3"/>
+      <circle cx="-10" cy="34" r="2.5" fill="#484940"/><circle cx="10" cy="34" r="2.5" fill="#484940"/>
+    </g>
+  </defs>
+  <g transform="translate(8 24.88172) scale(.19784946)">
+    <!-- The heat sink is shown end-on, without the perspective visible in the photograph. -->
+    <path d="M0 355V337H71V235H91V355ZM839 355V235H859V337H930V355Z" fill="url(#sc-fin)"/>
+    <path d="M0 338H73V245M857 245V338H930" fill="none" stroke="#666765" stroke-width="2"/>
+    <use xlink:href="#sc-rib" x="177"/><use xlink:href="#sc-rib" x="241"/><use xlink:href="#sc-rib" x="305"/>
+    <use xlink:href="#sc-rib" x="369"/><use xlink:href="#sc-rib" x="433"/><use xlink:href="#sc-rib" x="497"/>
+    <use xlink:href="#sc-rib" x="561"/><use xlink:href="#sc-rib" x="625"/><use xlink:href="#sc-rib" x="689"/><use xlink:href="#sc-rib" x="753"/>
+    <path d="M71 261H65Q56 278 65 295H71Z" fill="url(#sc-metal)" stroke="#545047" stroke-width="1.5"/>
+    <path d="M91 269H120V287H91Z" fill="url(#sc-fin)"/>
+    <path d="M95 268L99 288M100 268L104 288M105 268L109 288M110 268L114 288M115 268L119 288" stroke="#5e5b50" stroke-width="2"/>
+    <circle cx="732" cy="13" r="13" fill="url(#sc-led)"/><circle cx="765" cy="13" r="13" fill="url(#sc-metal)"/><circle cx="798" cy="13" r="13" fill="url(#sc-metal)"/>
+    <rect x="714" y="12" width="101" height="43" rx="6" fill="url(#sc-lip)"/>
+    <path d="M83 220L93 67Q96 17 148 17H220L235 25H695L710 17H782Q834 17 837 67L847 220Z" fill="url(#sc-blue)"/>
+    <path d="M87 214L98 67Q102 24 144 22M843 214L832 67Q828 24 786 22" fill="none" stroke="#60b6ea" stroke-width="6" opacity=".62"/>
+    <path d="M214 17H222L227 219H211ZM708 17H716L719 219H703Z" fill="url(#sc-fillet)"/>
+    <path d="M340 215L344 15H586L590 215Z" fill="url(#sc-fillet)" stroke="#66b7e3" stroke-width="1.5"/>
+    <path d="M281 240L287 116Q288 96 309 96H796Q812 96 816 113L821 239" stroke="#88c4e2" stroke-width="1.5" fill="none"/>
+    <rect x="350" y="105" width="230" height="92" rx="9" fill="#006299" stroke="#319ddd" stroke-width="3"/>
+    <rect x="358" y="112" width="214" height="78" rx="4" fill="#0c1b20" stroke="#003859" stroke-width="3"/>
+    <rect x="364" y="116" width="202" height="69" fill="url(#sc-white)"/>
+    <use xlink:href="#sc-wire" x="390" y="124"/><use xlink:href="#sc-wire" x="440" y="124"/>
+    <use xlink:href="#sc-wire" x="490" y="124"/><use xlink:href="#sc-wire" x="540" y="124"/>
+    <path d="M59 216L85 213H342L357 215H574L589 213H844L871 216V242H59Z" fill="url(#sc-lip)"/>
+    <path d="M212 215V242M341 215V242M589 215V242M708 215V242" stroke="#6fb5e0" opacity=".72" stroke-width="2"/>
+    <path d="M693 241V169Q693 154 706 154H764Q778 139 794 151Q806 158 806 180V215H833V241Z" fill="url(#sc-blue)" stroke="#4ca6d9" stroke-width="2"/>
+    <rect x="705" y="165" width="57" height="30" rx="2" fill="#0c191f"/>
+    <rect x="710" y="168" width="47" height="24" fill="url(#sc-metal)"/>
+    <path d="M725 190H711V169H756V190H742" stroke="#f1f0e5" stroke-width="3" fill="none"/>
+    <path d="M718 175V179M728 175V179M738 175V179M748 175V179" stroke="#635c47" stroke-width="3"/>
+    <text x="733" y="163" text-anchor="middle" font-size="10" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="white">VE.Direct</text>
+    <path d="M693 196H769V215H778V241H693Z" fill="url(#sc-lip)"/>
+    <circle cx="784" cy="170" r="11" fill="#1c2225" stroke="#065d8d"/>
+    <path d="M775 168H793" stroke="#070a0b" stroke-width="3"/>
+    <path d="M777 170H791L790 173L788 175L786 174L784 176L781 175L779 173Z" fill="#424644"/>
+    <path d="M782 153H786M782 187H786M765 170H769M799 170H803" stroke="#f7fbfd" stroke-width="4"/>
+    <g fill="white" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" text-anchor="middle">
+      <text transform="translate(794 161) rotate(45)">1</text><text transform="translate(794 180) rotate(135)">3</text>
+      <text transform="translate(774 180) rotate(225)">5</text><text transform="translate(774 161) rotate(315)">7</text>
+    </g>
+  </g>
+</svg>

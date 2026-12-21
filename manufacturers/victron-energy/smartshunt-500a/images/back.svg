@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 120" width="1000" height="600" role="img" aria-labelledby="sb-title">
+  <title id="sb-title">SmartShunt 500A/50mV rear, brass terminal blocks and exposed black shunt elements</title>
+  <defs>
+    <linearGradient id="sb-base" x2="0" y2="1">
+      <stop stop-color="#525450"/><stop offset=".07" stop-color="#181915"/><stop offset=".2" stop-color="#363837"/>
+      <stop offset=".3" stop-color="#222321"/><stop offset="1" stop-color="#141513"/>
+    </linearGradient>
+    <linearGradient id="sb-bar" x2="0" y2="1">
+      <stop stop-color="#54524c"/><stop offset=".07" stop-color="#242420"/><stop offset=".69" stop-color="#11110f"/>
+      <stop offset=".76" stop-color="#414038"/><stop offset=".88" stop-color="#060705"/><stop offset="1" stop-color="#181915"/>
+    </linearGradient>
+    <linearGradient id="sb-block" x2=".15" y2="1">
+      <stop stop-color="#f2deae"/><stop offset=".03" stop-color="#cbb278"/><stop offset=".44" stop-color="#c4aa6b"/>
+      <stop offset=".75" stop-color="#bca05d"/><stop offset=".96" stop-color="#bea361"/><stop offset="1" stop-color="#8f753b"/>
+    </linearGradient>
+    <linearGradient id="sb-cap">
+      <stop stop-color="#7e6228"/><stop offset=".09" stop-color="#c0a471"/><stop offset=".24" stop-color="#fbeab7"/>
+      <stop offset=".26" stop-color="#b99a56"/><stop offset=".62" stop-color="#bca166"/><stop offset=".72" stop-color="#c6a769"/>
+      <stop offset=".75" stop-color="#fbebbc"/><stop offset=".94" stop-color="#b29a61"/><stop offset="1" stop-color="#715a26"/>
+    </linearGradient>
+    <linearGradient id="sb-disc">
+      <stop stop-color="#6c5520"/><stop offset=".12" stop-color="#e4c97c"/><stop offset=".25" stop-color="#fff9e3"/>
+      <stop offset=".5" stop-color="#b18c36"/><stop offset=".72" stop-color="#fffde2"/><stop offset="1" stop-color="#856927"/>
+    </linearGradient>
+    <pattern id="sb-brush" width="240" height="21" patternUnits="userSpaceOnUse">
+      <path d="M0 2H240M30 9H165M0 15H240M0 19H215" stroke="#6a5122" stroke-width="1.5" opacity=".24"/>
+      <path d="M0 4H219M0 11H240M125 17H240" stroke="#fff7d3" stroke-width="1.8" opacity=".38"/>
+    </pattern>
+    <g id="sb-pole">
+      <path d="M-51 54H51V113H-51Z" fill="url(#sb-cap)"/>
+      <path d="M-78 78Q-73 60-59 59L73 66L78 76V99Q10 85-78 96Z" fill="url(#sb-disc)" stroke="#8a6d37" stroke-width="2"/>
+      <path d="M-77 79Q-9 68 75 91V103Q-5 82-77 93Z" fill="url(#sb-disc)" stroke="#fbebbb" stroke-width="2"/>
+      <path d="M-90 15Q-87 3-48 0H45Q84 2 90 14V57Q89 60 83 60H-83Q-90 60-90 57Z" fill="url(#sb-cap)"/>
+      <path d="M-45 15Q-42 3 0 3Q42 3 45 15V57H-45Z" fill="#705018" opacity=".38"/>
+      <path d="M-89 15Q-84 5-46 4L-45 15Q-30 4 0 4T45 15L46 4Q86 6 89 15M-45 15V57M45 15V57" stroke="#fff4c4" stroke-width="2.5" fill="none"/>
+      <path d="M-88 22Q-15 16 88 25M-88 48H88" stroke="#ffefbc" stroke-width="3" opacity=".6"/>
+      <rect x="-101" y="110" width="202" height="14" rx="3" fill="url(#sb-cap)"/>
+      <rect x="-120" y="118" width="240" height="244" rx="4" fill="url(#sb-block)"/>
+      <rect x="-120" y="118" width="240" height="244" rx="4" fill="url(#sb-brush)"/>
+      <path d="M-119 357V120H117" fill="none" stroke="#f6dfa3" stroke-width="2.6"/>
+    </g>
+    <rect id="sb-plate" x="447" width="306" height="43" rx="5" fill="url(#sb-bar)"/>
+  </defs>
+  <g transform="translate(8 24.35) scale(.15333333)">
+    <path d="M0 396Q0 385 11 385H205Q205 364 219 362H981Q994 362 995 385H1189Q1200 385 1200 396V465H955V456H245V465H0Z" fill="url(#sb-base)"/>
+    <path d="M4 390H207M993 390H1196M209 369H991" stroke="#888981" stroke-width="2.7" opacity=".58"/>
+    <rect x="410" y="118" width="380" height="244" fill="#080907"/>
+    <use xlink:href="#sb-plate" y="118"/><use xlink:href="#sb-plate" y="161"/><use xlink:href="#sb-plate" y="204"/>
+    <use xlink:href="#sb-plate" y="247"/><use xlink:href="#sb-plate" y="290"/>
+    <use xlink:href="#sb-pole" x="325"/><use xlink:href="#sb-pole" x="875"/>
+    <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif" fill="#f2dfb5" opacity=".49">
+      <circle cx="305" cy="199" r="39" fill="none" stroke="#f2dfb5" stroke-width="1.6"/>
+      <text x="305" y="211" font-size="34">0.5</text><text x="315" y="304" font-size="46">500A</text>
+      <text x="875" y="244" font-size="46">50mV</text>
+    </g>
+  </g>
+</svg>

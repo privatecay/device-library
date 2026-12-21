@@ -1,0 +1,269 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 120" width="1000" height="600" role="img" aria-labelledby="nss-title">
+  <title id="nss-title">Simrad NSS12 evo3S with rotary knob, arrow pad, seven keys and illustrative chart and sonar</title>
+  <defs>
+    <linearGradient id="nss-rail" x2="0" y2="1">
+      <stop stop-color="#16171a"/><stop offset=".09" stop-color="#393a3b"/><stop offset=".2" stop-color="#777879"/>
+      <stop offset=".32" stop-color="#969797"/><stop offset=".5" stop-color="#414244"/><stop offset=".58" stop-color="#2b2c2d"/>
+      <stop offset=".88" stop-color="#1b1c1d"/><stop offset=".95" stop-color="#09090a"/><stop offset="1" stop-color="#030304"/>
+    </linearGradient>
+    <linearGradient id="nss-inlay" x2=".2" y2="1">
+      <stop stop-color="#babdc3"/><stop offset=".34" stop-color="#fff"/><stop offset=".58" stop-color="#d6d8d9"/><stop offset=".89" stop-color="#fafafa"/><stop offset="1" stop-color="#a3a4a7"/>
+    </linearGradient>
+    <linearGradient id="nss-edge">
+      <stop stop-color="#444547"/><stop offset=".25" stop-color="#141517"/><stop offset=".6" stop-color="#29292b"/><stop offset=".84" stop-color="#171719"/><stop offset="1" stop-color="#050507"/>
+    </linearGradient>
+    <linearGradient id="nss-bezel" x2=".16" y2="1">
+      <stop stop-color="#262629"/><stop offset=".48" stop-color="#18181a"/><stop offset="1" stop-color="#0e0e10"/>
+    </linearGradient>
+    <radialGradient id="nss-reflection" cx=".94" cy="0" r=".88">
+      <stop stop-color="#e5e5e5" stop-opacity=".17"/><stop offset=".65" stop-color="#eeeef2" stop-opacity=".04"/><stop offset="1" stop-color="#e0e4ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nss-keys" x2=".25" y2="1">
+      <stop stop-color="#49494b"/><stop offset=".34" stop-color="#353537"/><stop offset=".65" stop-color="#262628"/><stop offset="1" stop-color="#1c1c1e"/>
+    </linearGradient>
+    <linearGradient id="nss-socket" x2=".36" y2="1">
+      <stop stop-color="#7c7c80"/><stop offset=".27" stop-color="#4d4e50"/><stop offset=".6" stop-color="#141415"/><stop offset="1" stop-color="#545457"/>
+    </linearGradient>
+    <linearGradient id="nss-metal" x1=".25" x2=".77" y2="1">
+      <stop stop-color="#dddddf"/><stop offset=".13" stop-color="#939497"/><stop offset=".37" stop-color="#3c3c40"/>
+      <stop offset=".6" stop-color="#111113"/><stop offset=".8" stop-color="#636366"/><stop offset="1" stop-color="#a5a6a6"/>
+    </linearGradient>
+    <radialGradient id="nss-button" cx=".45" cy=".83" r=".85">
+      <stop stop-color="#424346"/><stop offset=".6" stop-color="#2c2c2f"/><stop offset=".86" stop-color="#1a1a1c"/><stop offset="1" stop-color="#08080a"/>
+    </radialGradient>
+    <radialGradient id="nss-knob" cx=".7" cy=".12" r=".93">
+      <stop stop-color="#55565a"/><stop offset=".48" stop-color="#2b2c2f"/><stop offset=".84" stop-color="#0a0a0c"/><stop offset="1" stop-color="#1d1d20"/>
+    </radialGradient>
+    <radialGradient id="nss-dimple" cx=".28" cy=".23" r=".88">
+      <stop stop-color="#070709"/><stop offset=".61" stop-color="#161619"/><stop offset=".94" stop-color="#343438"/><stop offset="1" stop-color="#666669"/>
+    </radialGradient>
+    <linearGradient id="nss-status" x2="0" y2="1">
+      <stop stop-color="#2d3a43"/><stop offset="1" stop-color="#111d28"/>
+    </linearGradient>
+    <linearGradient id="nss-water" x2=".68" y2=".9">
+      <stop stop-color="#2fbec4"/><stop offset=".57" stop-color="#0a82b5"/><stop offset="1" stop-color="#0c548f"/>
+    </linearGradient>
+    <linearGradient id="nss-column" x2="0" y2="1">
+      <stop stop-color="#125463"/><stop offset=".12" stop-color="#0c2634"/><stop offset=".65" stop-color="#040e1c"/><stop offset="1" stop-color="#0c202d"/>
+    </linearGradient>
+    <linearGradient id="nss-bank" x2=".12" y2="1">
+      <stop stop-color="#f6c855"/><stop offset=".3" stop-color="#c4852c"/><stop offset=".65" stop-color="#705025"/><stop offset="1" stop-color="#151c21"/>
+    </linearGradient>
+    <pattern id="nss-rock" width="27" height="28" patternUnits="userSpaceOnUse">
+      <path d="M1 4v6m-1 8v4M6 12v2m1-13v5m2 10v6m4 3v3m4-25v7m3-5v8m3 4v8m3-23v4M12 9v4m3 3v2" stroke="#ffe294" stroke-width="1.6"/>
+      <path d="M3 2v5m1 7v5m2 3v4m5-21v4m1 9v7m4-17v4m2 7v5m3 2v2m3-18v6" stroke="#1d231e" stroke-width="2"/>
+    </pattern>
+    <pattern id="nss-graticule" width="79" height="84" patternUnits="userSpaceOnUse">
+      <path d="M0 84V0H79" fill="none" stroke="#e0f7f4" stroke-width="1.4" opacity=".46"/>
+    </pattern>
+    <clipPath id="nss-map"><rect width="420" height="381"/></clipPath>
+    <clipPath id="nss-scan"><rect width="281" height="381"/></clipPath>
+    <g id="nss-ridge">
+      <path d="M-26 279L-5 276 9 271 12 266 18 268 22 262 29 263 39 253 42 256 45 248 52 249 59 238 61 241 67 233 70 234 80 208 83 211 87 199 91 201 94 187 102 175 106 177 114 161 119 154 126 158 130 151 135 161 139 159 145 177 151 178 158 203 161 201 170 225 178 232 182 229 187 239 191 236 199 249 207 249 220 263 226 261 234 273 237 271 247 282 263 284 274 292 280 290 286 295 308 298V411H-26Z"/>
+    </g>
+    <g id="nss-target" fill="none" stroke-linecap="round">
+      <path d="M0 1q17-19 36-3" stroke="#1ec7bd" stroke-width="2.1"/>
+      <path d="M4 1q15-15 29-2" stroke="#f8d955" stroke-width="2.6"/>
+      <path d="M10-1q9-9 18 0" stroke="#ff6645" stroke-width="2"/>
+    </g>
+    <g id="nss-key">
+      <circle cy=".5" r="17.1" fill="url(#nss-socket)"/>
+      <circle r="16.1" fill="#040406"/>
+      <circle cy="-.5" r="14.3" fill="url(#nss-button)" stroke="#3a3a3d" stroke-width=".8"/>
+      <path d="M-13-4Q-10-15 2-14" stroke="#848487" stroke-width=".9" fill="none" opacity=".8"/>
+    </g>
+    <g id="nss-trim">
+      <path d="M0 20V6Q0 0 4 0H938Q942 0 942 6V20Z" fill="url(#nss-rail)"/>
+      <path d="M2 6H940" stroke="#c9c9ca" stroke-width="1.3" opacity=".4"/>
+      <path d="M52 18L71 0H81L62 18ZM861 0H871L890 18H880Z" fill="#030305"/>
+      <path d="M55 18L74 0H79L60 18ZM864 0H869L888 18H883Z" fill="url(#nss-inlay)"/>
+    </g>
+    <path id="nss-buoy" d="M0 0l-4-9h7L2 0ZM-3 1a3 3 0 1 0 6 0a3 3 0 1 0-6 0" stroke="#283741" stroke-width="1.3"/>
+  </defs>
+  <!-- Front outline from the 12-inch drawing, without the detachable gimbal. -->
+  <g transform="translate(13.8814 4.8) scale(.182842)">
+    <rect width="942" height="603.8" rx="5" fill="#060607"/>
+    <rect x="0" y="19" width="7" height="566" fill="url(#nss-edge)"/>
+    <rect x="935" y="19" width="7" height="566" fill="url(#nss-edge)"/>
+    <rect x="8" y="21" width="813" height="562" fill="url(#nss-bezel)"/>
+    <rect x="8" y="21" width="813" height="562" fill="url(#nss-reflection)"/>
+    <path d="M9 582V22H820" stroke="#78797c" stroke-opacity=".23" fill="none"/>
+    <use xlink:href="#nss-trim"/>
+    <use xlink:href="#nss-trim" transform="translate(0 603.8) scale(1 -1)"/>
+    <g transform="translate(355 39) scale(1.22 1.1)" fill="#b5b8c3" fill-rule="evenodd">
+      <path d="M14.7 6H9.5Q9.2 4 7.1 4Q5 4 5.2 5.4C5.5 7.8 15.4 6.5 15.4 13.8Q15.4 20.1 7.6 20.1Q.2 20.1 0 13.3H5.4Q5.6 16 8 16Q10.3 16 10 14.5C9.7 12 0 13 0 6Q0 0 7.4 0Q14.2 0 14.7 6Z"/>
+      <path d="M16.6.4H22V19.7H16.6ZM23.6.4H31L33.3 10.8L35.5.4H43V19.7H38V8L35.2 19.7H31.3L28.5 8V19.7H23.6Z"/>
+      <path d="M44.7.4H54Q61 .4 61 6.3Q61 9.8 58 10.7C61 12 60.3 16 61.6 19.7H55.7L54.8 15Q54.4 13 52.3 13H50.1V19.7H44.7ZM50.1 5V8.8H53.3Q55.4 8.8 55.4 6.9T53.3 5Z"/>
+      <path d="M61.5 19.7L67.8.4H74L80.3 19.7H74.7L73.8 16.5H67.9L67 19.7ZM69 12.3H72.7L70.9 5.8Z"/>
+      <path d="M81 .4H88.5Q97 .4 97 10T88.4 19.7H81ZM86.4 5V15H88Q91.5 15 91.5 10T88 5Z"/>
+    </g>
+    <!-- Recessed display. Chart and returns are fictional, not a firmware screen. -->
+    <rect x="75" y="78" width="708" height="447" fill="#0a0b0c"/>
+    <rect x="76" y="79" width="706" height="445" fill="#57626c"/>
+    <g transform="translate(77 80)" font-family="Arial, Helvetica, sans-serif">
+      <rect width="704" height="443" fill="url(#nss-status)"/>
+      <path d="M166 9V51M324 9V51M485 9V51M0 60H704" stroke="#607580" stroke-width="1.4"/>
+      <g font-size="11" fill="#a2dce3" letter-spacing="1.7">
+        <text x="15" y="17">SPEED</text><text x="183" y="17">COURSE</text><text x="342" y="17">DEPTH</text><text x="506" y="17">NEXT • NORTH REEF</text>
+      </g>
+      <g font-size="34" font-weight="bold" fill="#fafbfc">
+        <text x="13" y="50">8.6</text><text x="181" y="50">054°</text><text x="340" y="50">38.2</text><text x="505" y="50">2.14</text>
+      </g>
+      <g font-size="16" fill="#c9d6db"><text x="68" y="49">kn</text><text x="410" y="49">m</text><text x="578" y="49">NM</text></g>
+      <path d="M109 47a21 21 0 1 1 41 0" fill="none" stroke="#667c8b" stroke-width="4"/>
+      <path d="M109 47a21 21 0 0 1 27-25" fill="none" stroke="#56e6d8" stroke-width="4"/>
+      <path d="M132 45l-5-2 12-16Z" fill="#fff"/>
+      <path d="M658 43l21-22m-18 0h18v18" fill="none" stroke="#ffbe54" stroke-width="4"/>
+      <g transform="translate(0 62)"><g clip-path="url(#nss-map)">
+        <rect width="420" height="381" fill="url(#nss-water)"/>
+        <g stroke="#16759b" stroke-width="1.2">
+          <path d="M-4 380C48 353 74 369 96 311S169 310 196 234S240 211 257 137S385 111 421 17V-5H-5Z" fill="#47c7cf"/>
+          <path d="M-4 343C61 344 62 267 109 265S172 243 178 205S226 214 235 122S333 98 390-4H-4Z" fill="#85e1d8"/>
+          <path d="M-4 308C40 329 57 242 106 242S164 227 151 184S175 164 197 158S207 129 212 93S272 70 316-4H-5Z" fill="#c4efcf"/>
+          <path d="M425 139C363 137 365 211 315 216S247 274 273 307S209 367 210 390H425Z" fill="#249ec1"/>
+          <path d="M424 164C374 158 392 228 333 236S283 282 301 307S253 375 251 389H425Z" fill="#4bc9d1"/>
+          <path d="M425 213C402 206 400 249 365 251S325 268 337 308S276 369 299 389H425Z" fill="#a1ebdc"/>
+          <path d="M233 166Q256 121 301 133T313 175Q290 190 275 214T223 211Q214 201 233 166Z" fill="#54cdd5"/>
+          <path d="M247 169Q263 138 287 145T294 169Q274 178 259 196T235 191Z" fill="#aff1da"/>
+        </g>
+        <g fill="none" stroke="#165881" stroke-width="1.1" opacity=".8">
+          <path d="M101 390C134 354 114 313 151 310S192 284 219 249S277 261 303 215S390 180 380 131S434 107 433 90"/>
+          <path d="M130 390Q166 350 145 338T204 290Q228 238 273 251M192 388Q219 330 235 329T246 273Q257 241 302 224"/>
+          <path d="M296 101C355 85 347 131 330 154S352 176 356 152S403 122 392 90S414 80 428 66"/>
+          <path d="M319 103C348 108 350 117 337 132M165 327Q217 305 198 337T156 376"/>
+        </g>
+        <g fill="#e5c888" stroke="#485f55" stroke-width="1.8" stroke-linejoin="round">
+          <path d="M-5 287L30 265 43 219 58 211 66 224 84 224 87 211 105 210 111 224 137 215 130 180 115 175 133 155 144 143 176 142 191 131 183 113 194 85 222 66 241 64 265 41 250 32 237 35 241 17 264-5H-5Z"/>
+          <path d="M425 251L398 266 387 293 375 294 365 285 350 294 362 316 350 341 337 342 310 381 426 387Z"/>
+          <path d="M252 178l9-18 11-4 6 10-8 9-12 10ZM162 186l10-12 12 8-13 17-8-4ZM293 25l11-12 17 2-13 18Z"/>
+        </g>
+        <path d="M-4 49L45 8 106 15 135 64 99 111 82 111 56 147 8 135ZM166 86L184 42 217 27 219 61 186 80 175 117 140 122ZM419 291L392 308 375 366 416 352Z" fill="#a6bb76"/>
+        <g fill="none" stroke-linejoin="round">
+          <path d="M71-4L91 53 75 89 104 136 78 189 84 224M3 239L22 201 78 189M104 136L140 96 168 81 162 5M140 96L162 132M168 81L193 48 216 35 232 2M327 384L379 335 423 316" stroke="#fff1c4" stroke-width="6"/>
+          <path d="M71-4L91 53 75 89 104 136 78 189 84 224M104 136L140 96 168 81 162 5M168 81L193 48 216 35 232 2" stroke="#cf885a" stroke-width="2"/>
+          <path d="M-3 98L44 96 75 89M30 255L47 171 124 163M36 182L77 174M96 201L124 193M66 158L68 206M145 62L202 46M127-3L137 51 183 28" stroke="#f8e6b9" stroke-width="3"/>
+          <path d="M89 215v17h23v-7M96 215v11M103 215v11M120 221v10h13M139 146l6 10 17-2M188 121l12 2 3-12" stroke="#293e43" stroke-width="3"/>
+        </g>
+        <rect width="420" height="381" fill="url(#nss-graticule)"/>
+        <g font-size="11" font-style="italic" fill="#155774">
+          <text x="22" y="290">3</text><text x="64" y="246">4</text><text x="97" y="260">5</text><text x="151" y="236">7</text>
+          <text x="113" y="287">9</text><text x="139" y="269">10</text><text x="212" y="150">8</text><text x="242" y="103">12</text>
+          <text x="279" y="73">11</text><text x="349" y="29">8</text><text x="289" y="161">4</text><text x="182" y="213">8</text>
+          <text x="263" y="205">11</text><text x="218" y="185">9</text><text x="332" y="270">6</text><text x="365" y="277">4</text>
+          <text x="390" y="207">12</text><text x="292" y="361">10</text>
+        </g>
+        <g fill="#c0ebf1" font-size="11" font-style="italic">
+          <text x="94" y="339">19</text><text x="147" y="365">32</text><text x="198" y="325">38</text><text x="214" y="364">35</text>
+          <text x="251" y="297">26</text><text x="302" y="248">16</text><text x="221" y="231">18</text><text x="311" y="193">17</text>
+          <text x="354" y="154">23</text><text x="377" y="111">35</text><text x="304" y="108">20</text><text x="398" y="74">21</text>
+        </g>
+        <g fill="#344139" font-size="12" font-weight="bold">
+          <text x="33" y="125">Sandy Bay</text><text x="107" y="58">Cedar Hill</text><text x="333" y="371">Fox Point</text>
+        </g>
+        <path d="M110 234L144 260 201 244 206 165 257 104 334 50" fill="none" stroke="#77548a" stroke-dasharray="9 3 1 3" stroke-width="1.8"/>
+        <g fill="#fd4d4f"><use xlink:href="#nss-buoy" x="157" y="249"/><use xlink:href="#nss-buoy" x="218" y="222"/><use xlink:href="#nss-buoy" x="255" y="138"/></g>
+        <g fill="#11d174"><use xlink:href="#nss-buoy" x="145" y="277"/><use xlink:href="#nss-buoy" x="180" y="164"/><use xlink:href="#nss-buoy" x="229" y="95"/></g>
+        <path d="M101 390Q136 359 171 339L200 283 296 213 336 82 410 30" stroke="#39336c" stroke-width="5" fill="none"/>
+        <path d="M101 390Q136 359 171 339L200 283 296 213 336 82 410 30" stroke="#ffbe36" stroke-width="3.2" fill="none"/>
+        <g fill="#ffdc57" stroke="#4b4054" stroke-width="2">
+          <circle cx="296" cy="213" r="6"/><circle cx="336" cy="82" r="6"/>
+        </g>
+        <g transform="translate(200 283) rotate(53)">
+          <circle r="37" fill="none" stroke="#e8f7f5" stroke-dasharray="2 5"/>
+          <path d="M0-30L13 18 0 12-13 18Z" fill="#f8fff9" stroke="#0e3259" stroke-width="2"/>
+          <path d="M0-22L9 13 0 8Z" fill="#439ad5"/>
+        </g>
+        <g transform="translate(385 34)">
+          <circle r="23" fill="#123045" opacity=".87"/>
+          <path d="M0-18L10 15 0 10-10 15Z" fill="#fff"/><path d="M0-18L10 15 0 10Z" fill="#ff6c5d"/>
+        </g>
+        <path d="M16 355v7h78v-7" stroke="#fff" stroke-width="2" fill="none"/>
+        <text x="38" y="351" fill="#fff" font-size="12">1 NM</text>
+      </g></g>
+      <!-- Dark water column over a gold bottom return and a cyan ledge. -->
+      <g transform="translate(423 62)"><g clip-path="url(#nss-scan)">
+        <rect width="281" height="381" fill="url(#nss-column)"/>
+        <path d="M0 3H281M0 8H281" stroke="#17ebe2" stroke-width="5"/>
+        <path d="M0 10H281M0 15H281M0 19H281" stroke="#36dacc" stroke-width="6" stroke-dasharray="2 2 1 5 2 1 3 2 1 1 1 6" opacity=".55"/>
+        <path d="M0 76H281M0 152H281M0 228H281M0 304H281M0 380H281" stroke="#56777f" stroke-dasharray="5 5" opacity=".62"/>
+        <g stroke-linejoin="round" fill="none">
+          <use xlink:href="#nss-ridge" stroke="#086480" stroke-width="32"/>
+          <use xlink:href="#nss-ridge" stroke="#15989d" stroke-width="22"/>
+          <use xlink:href="#nss-ridge" stroke="#2de9d0" stroke-width="12"/>
+          <use xlink:href="#nss-ridge" stroke="#fff09e" stroke-width="4" fill="url(#nss-bank)"/>
+          <use xlink:href="#nss-ridge" fill="url(#nss-rock)" opacity=".69"/>
+        </g>
+        <path d="M0 296L26 285 60 257 80 239 107 198 123 180 139 189 163 240 189 260 219 279 263 303 281 310M0 305L28 287 63 267 85 246 109 204 124 193 140 202 164 246 192 269 216 282 262 306 281 314" stroke="#ffd561" stroke-dasharray="2 2 4 3 1 1" stroke-width="6" opacity=".7" fill="none"/>
+        <path d="M0 316Q65 310 96 245L125 227 146 256 172 298 240 313 281 332V381H0Z" fill="#051723" opacity=".48"/>
+        <g fill="none" stroke="#47ccc7" stroke-width="1.8">
+          <path id="nss-sprat" d="M0 8l5-2m3-4h3m4 8h2m2-5h4m5-5h3m-5 12h4m1-6h3m4-5h2m-24 16h2m5-3h2m10 1h4m5-8h2m4-4h4m-7 9h2"/>
+          <use xlink:href="#nss-sprat" x="24" y="163"/><use xlink:href="#nss-sprat" x="16" y="149" opacity=".6"/>
+          <use xlink:href="#nss-sprat" x="167" y="99"/><use xlink:href="#nss-sprat" x="189" y="87" opacity=".7"/>
+          <use xlink:href="#nss-sprat" x="199" y="107"/><use xlink:href="#nss-sprat" x="183" y="192" opacity=".6"/>
+          <use xlink:href="#nss-sprat" x="94" y="66" opacity=".3"/><use xlink:href="#nss-sprat" x="41" y="83" opacity=".25"/>
+        </g>
+        <use xlink:href="#nss-target" transform="translate(12 204) scale(.9)"/>
+        <use xlink:href="#nss-target" transform="translate(41 189) scale(.63)"/>
+        <use xlink:href="#nss-target" transform="translate(78 121) scale(.73)"/>
+        <use xlink:href="#nss-target" transform="translate(157 134) scale(.88)"/>
+        <use xlink:href="#nss-target" transform="translate(183 149) scale(1.14)"/>
+        <use xlink:href="#nss-target" transform="translate(214 163) scale(.76)"/>
+        <use xlink:href="#nss-target" transform="translate(211 217) scale(.61)"/>
+        <rect x="251" width="30" height="381" fill="#071322" opacity=".63"/>
+        <path d="M252 38h4m-4 38h8m-8 38h4m-4 38h8m-8 38h4m-4 38h8m-8 38h4m-4 38h8m-8 38h4m-4 38h8" stroke="#d4ebf1"/>
+        <g fill="#f7ffff" text-anchor="end" font-size="12">
+          <text x="277" y="80">10</text><text x="277" y="156">20</text><text x="277" y="232">30</text><text x="277" y="308">40</text><text x="277" y="377">50</text>
+        </g>
+        <text x="14" y="49" fill="#fff" font-size="23" font-weight="bold">16.4 °C</text>
+        <text x="15" y="66" fill="#72d9e0" font-size="11" letter-spacing="1.2">200 kHz</text>
+      </g></g>
+    </g>
+    <!-- Right-hand keypad bezel; MOB is a two-key chord, not a separate button. -->
+    <rect x="826" y="21" width="107" height="563" fill="url(#nss-keys)"/>
+    <path d="M827 498V22H932" fill="none" stroke="#66666a" stroke-width="1.1"/>
+    <path d="M826 97H837L860 113M933 97H922L901 113M826 152H837L860 136M933 152H921L901 136M826 221H933" fill="none" stroke="#111115" stroke-width="2"/>
+    <path d="M838 98L861 111 858 114ZM920 98L901 111 903 113ZM837 151L860 136 861 139ZM922 151L901 136 900 139Z" fill="#e21e27"/>
+    <use xlink:href="#nss-key" transform="translate(880 45) scale(1.2)"/>
+    <use xlink:href="#nss-key" x="851" y="80"/>
+    <use xlink:href="#nss-key" x="908" y="80"/>
+    <use xlink:href="#nss-key" x="851" y="169"/>
+    <use xlink:href="#nss-key" x="908" y="169"/>
+    <use xlink:href="#nss-key" x="851" y="273"/>
+    <use xlink:href="#nss-key" x="908" y="273"/>
+    <path d="M873 40h14m-14 5h14m-14 5h14" stroke="#fcfcfe" stroke-dasharray="3.6 1.6" stroke-width="3.5"/>
+    <g fill="none" stroke="#f4f5f6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="851" cy="80" r="6.9"/><path d="M844 79Q851 77 858 79M851 79V87"/>
+      <path d="M903 75H913M903 80H913M903 85H913"/>
+      <path d="M845 169l4 4 8-9M903 164l10 10m0-10-10 10"/>
+      <path d="M851 279Q846 273 846 271a5 5 0 0 1 10 0Q856 273 851 279Z"/>
+      <path d="M908 265v7m-3-4a6.5 6.5 0 1 0 6 0"/>
+    </g>
+    <path d="M872 169h3m10 0h3m-12-5 7 10m0-10-7 10" stroke="#121214" stroke-width="2.5" fill="none"/>
+    <g transform="translate(880 123)">
+      <circle cy="1.5" r="32" fill="url(#nss-socket)"/>
+      <circle cy="1" r="30.3" fill="#080809"/>
+      <circle r="28.9" fill="url(#nss-metal)"/>
+      <circle cy="-.6" r="27.5" fill="url(#nss-knob)"/>
+      <path d="M-23-15Q-11-34 12-25" fill="none" stroke="#dadbdd" opacity=".6"/>
+      <circle cx="5" cy="-.5" r="13.5" fill="url(#nss-dimple)"/>
+      <path d="M-6 7Q0 17 14 10" stroke="#949497" stroke-width="1.2" fill="none" opacity=".47"/>
+    </g>
+    <g transform="translate(880 221)">
+      <circle r="40" fill="url(#nss-socket)"/><circle r="38.2" fill="#09090b"/>
+      <circle r="34" fill="url(#nss-metal)"/><circle r="32" fill="url(#nss-knob)"/>
+      <circle r="30.5" fill="url(#nss-metal)"/>
+      <circle r="24" fill="#111113"/><circle cy="-.5" r="23.2" fill="url(#nss-knob)"/>
+      <path d="M0-30v4M0 26v4M-30 0h4M26 0h4" stroke="#fff" stroke-width="2.7"/>
+    </g>
+    <path d="M859 312h4m15 0h4m14 0h4" stroke="#0d0d0f" stroke-width="2"/>
+    <path d="M826 499H933V555H826Z" fill="#212123" stroke="#0d0d0e" stroke-width="2"/>
+    <path d="M828 501H930M827 502V549" stroke="#373739" stroke-width="1.1" fill="none"/>
+    <path d="M933 512Q926 517 930 540L934 542 937 527Z" fill="#09090a"/>
+    <path d="M827 557H933V583H827Z" fill="#151517"/>
+    <g font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#414145">
+      <text x="854" y="580" font-size="12" font-style="italic">NSS</text>
+      <rect x="881" y="568" width="47" height="13" rx="1.5"/>
+      <text x="883" y="579" font-size="12" fill="#1c1c1e" letter-spacing="-.2">evo3S</text>
+    </g>
+  </g>
+</svg>

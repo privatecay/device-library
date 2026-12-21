@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 120" width="1000" height="600" role="img" aria-labelledby="ss-title">
+  <title id="ss-title">Victron Energy SmartSolar MPPT 100/30, control face with battery and PV terminals</title>
+  <defs>
+    <linearGradient id="ss-metal">
+      <stop stop-color="#49494a"/><stop offset=".08" stop-color="#232326"/><stop offset=".47" stop-color="#323236"/>
+      <stop offset=".89" stop-color="#191b1d"/><stop offset="1" stop-color="#090c10"/>
+    </linearGradient>
+    <linearGradient id="ss-flange" x2=".05" y2="1">
+      <stop stop-color="#389bd3"/><stop offset=".03" stop-color="#067ab5"/><stop offset=".34" stop-color="#096fa3"/>
+      <stop offset=".9" stop-color="#005989"/><stop offset="1" stop-color="#0092cd"/>
+    </linearGradient>
+    <linearGradient id="ss-face" x2="0" y2="1">
+      <stop stop-color="#307fb3"/><stop offset=".05" stop-color="#65abdd"/><stop offset=".22" stop-color="#61a7db"/>
+      <stop offset=".53" stop-color="#4399d5"/><stop offset=".82" stop-color="#168dd1"/><stop offset=".94" stop-color="#0086cb"/>
+      <stop offset=".985" stop-color="#006daf"/><stop offset="1" stop-color="#00598a"/>
+    </linearGradient>
+    <linearGradient id="ss-wing">
+      <stop stop-color="#087aaf"/><stop offset=".07" stop-color="#208cd2"/><stop offset=".18" stop-color="#83bce8"/>
+      <stop offset=".25" stop-color="#4da3e2"/><stop offset=".4" stop-color="#379ad9"/><stop offset=".85" stop-color="#268ecf"/>
+      <stop offset=".94" stop-color="#248bc6"/><stop offset=".96" stop-color="#67b4ec"/><stop offset="1" stop-color="#1879b8"/>
+    </linearGradient>
+    <linearGradient id="ss-roll" x2="0" y2="1">
+      <stop stop-color="#206ba3" stop-opacity=".83"/><stop offset=".08" stop-color="#6daee0" stop-opacity=".63"/>
+      <stop offset=".82" stop-color="#158fde" stop-opacity="0"/><stop offset=".935" stop-color="#168bd4" stop-opacity=".21"/>
+      <stop offset=".98" stop-color="#007bbf" stop-opacity=".88"/><stop offset="1" stop-color="#00578a"/>
+    </linearGradient>
+    <linearGradient id="ss-panel" x2=".1" y2="1">
+      <stop stop-color="#0085c9"/><stop offset=".53" stop-color="#009ce0"/><stop offset="1" stop-color="#0074ad"/>
+    </linearGradient>
+    <radialGradient id="ss-lamp" cx=".38" cy=".31" r=".65">
+      <stop stop-color="#8796a2"/><stop offset=".65" stop-color="#515d65"/><stop offset=".87" stop-color="#4c545a"/><stop offset="1" stop-color="#838e9c"/>
+    </radialGradient>
+    <radialGradient id="ss-blue">
+      <stop stop-color="#fff"/><stop offset=".33" stop-color="#c4faff"/><stop offset=".68" stop-color="#62ccf7"/><stop offset="1" stop-color="#62d4ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ss-steel" x2=".72" y2="1">
+      <stop stop-color="#ced5cc"/><stop offset=".15" stop-color="#727776"/><stop offset=".47" stop-color="#3b4242"/>
+      <stop offset=".87" stop-color="#625f5a"/><stop offset="1" stop-color="#282b28"/>
+    </linearGradient>
+    <radialGradient id="ss-well">
+      <stop offset=".65" stop-color="#071319"/><stop offset=".91" stop-color="#053952"/><stop offset="1" stop-color="#06628c"/>
+    </radialGradient>
+    <path id="ss-cheek" d="M53 77Q54 31 107 29L188 22L198 34V633L189 647L95 642Q54 639 53 589Z"/>
+    <g id="ss-head">
+      <circle r="23" fill="url(#ss-well)" stroke="#54b7e9" stroke-width="1.7"/>
+      <circle cy="-2" r="19" fill="#1c2323" stroke="#7b817d"/>
+      <circle cy="-4" r="17.5" fill="url(#ss-steel)" stroke="#222a30" stroke-width="1.4"/>
+      <path d="M-17-6H17V-1H-17" fill="#161c1e"/><path d="M-17-1H17" stroke="#a2a59e" stroke-width="1.4"/>
+    </g>
+    <g id="ss-brand" fill="none" stroke="#fff" stroke-width="4.9" stroke-linecap="round">
+      <path d="M1 21Q2 6 9 2M9 21Q10 6 17 2M17 21Q18 6 25 2M25 21C26-5 46-4 46 21M34 4Q26 19 34 38"/>
+      <path d="M68 21Q67 36 60 40M60 21Q59 36 52 40M52 21Q51 36 44 40M44 21C43 47 23 46 23 21M35 38Q43 23 35 4"/>
+    </g>
+  </defs>
+  <!-- Five drawing units per millimetre; mounting notches cut through the dark rails. -->
+  <g transform="translate(21.62443 4.8) scale(.16854962)" font-family="Arial, Helvetica, sans-serif" fill="#f9fafb">
+    <path fill="url(#ss-metal)" d="M83 23H4Q0 23 0 28V128H25A20 20 0 0 1 25 168H0V486H25A20 20 0 0 1 25 526H0V629Q0 633 5 633H83Z"/>
+    <path fill="url(#ss-metal)" d="M841 23H926Q930 23 930 28V128H905A20 20 0 0 0 905 168H930V486H905A20 20 0 0 0 905 526H930V629Q930 633 926 633H841Z"/>
+    <path d="M1 128H24M1 486H24M929 128H905M929 486H905M1 630H43M929 630H884" stroke="#b2bac2" opacity=".5" stroke-width="2"/>
+    <circle cx="30" cy="439" r="23" fill="none" stroke="#16171a" stroke-width="2"/>
+    <path d="M28 422V438M13 438H41M17 444H37M22 450H32" stroke="#171819" stroke-width="2"/>
+    <ellipse cx="44" cy="439" rx="10" ry="21" fill="url(#ss-steel)" stroke="#dac8a1" stroke-width="2"/>
+    <path fill="url(#ss-flange)" d="M42 37Q42 14 64 12L204 0L217 12Q463 1 713 12L726 0L865 12Q888 14 888 37V620Q888 642 865 643L727 655L714 643H216L203 655L65 643Q42 641 42 620Z"/>
+    <path fill="url(#ss-face)" d="M129 36Q465 9 801 36V635L129 636Z"/>
+    <path d="M191 33Q465 16 739 33" stroke="#95d1f5" stroke-width="2" fill="none" opacity=".45"/>
+    <g fill="url(#ss-wing)">
+      <use xlink:href="#ss-cheek"/><use xlink:href="#ss-cheek" transform="translate(930 0) scale(-1 1)"/>
+    </g>
+    <g fill="url(#ss-roll)" stroke="#91d0f2" stroke-width="1.5" stroke-opacity=".31">
+      <use xlink:href="#ss-cheek"/><use xlink:href="#ss-cheek" transform="translate(930 0) scale(-1 1)"/>
+    </g>
+    <path d="M187 32V625M743 32V625" stroke="#b7ddf6" stroke-width="2" opacity=".39"/>
+    <use xlink:href="#ss-brand" x="240" y="69"/>
+    <text x="311" y="86" font-size="24" font-weight="bold" letter-spacing="-.9">victron energy</text>
+    <text x="328" y="99" font-weight="bold" font-size="9" letter-spacing="5">BLUE POWER</text>
+    <g transform="translate(231 227) scale(1.01 1)" font-size="39" letter-spacing="-1.25">
+      <text font-weight="bold" stroke="#f9fafb" stroke-width="1.6">SmartSolar</text><text x="197">charge controller</text>
+    </g>
+    <g fill="none" stroke="#f8f9fb" stroke-width="10.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M241 296L246 258L262 296L278 258L283 296M298 296V258H310A11 11 0 0 1 310 280H298M335 296V258H347A11 11 0 0 1 347 280H335M370 258H398M384 258V296M425 258H434V296"/>
+      <ellipse cx="463" cy="277" rx="13" ry="20"/><ellipse cx="502" cy="277" rx="13" ry="20"/>
+      <path d="M546 258V296M581 262C591 249 610 259 603 271L594 276C614 276 606 310 580 293"/>
+      <ellipse cx="636" cy="277" rx="13" ry="20"/>
+    </g>
+    <rect x="674" y="260" width="25" height="33" rx="12"/>
+    <path d="M680 270L692 282L686 288V265L692 271L680 283" stroke="#4197cf" stroke-width="2.5" fill="none"/>
+    <rect x="227" y="331" width="476" height="35" rx="1" fill="#ff7e00"/>
+    <g fill="none" stroke="#f8fcff" stroke-width="3.2" stroke-linejoin="round">
+      <path d="M229 432L244 405L259 432ZM245 411L240 422H246L243 429M273 409L287 407L301 409V431L287 429L273 431ZM287 407V429M315 432L327 407L339 432ZM321 428H333"/>
+      <path d="M324 426Q320 422 324 417M328 426Q324 422 328 417M332 426Q328 422 332 417" stroke-width="1.5"/>
+      <path d="M430 407A12 12 0 0 0 430 431M454 407A12 12 0 0 0 454 431M443 419H453" stroke-width="4"/>
+      <path d="M466 432L482 407L499 432ZM490 419A8 8 0 1 1 483 414M479 420L483 424L491 415"/>
+      <circle cx="530" cy="419" r="14"/><circle cx="247" cy="475" r="24" stroke-width="1.6"/>
+    </g>
+    <text x="292" y="424" font-size="14" font-weight="bold">i</text>
+    <text x="348" y="429" font-size="25">IP43</text><text x="518" y="425" font-size="16" font-weight="bold">LC</text>
+    <text x="231" y="486" font-size="31">E<tspan font-size="19">4</tspan></text>
+    <text x="225" y="526" font-size="22">10 R - 05 4364</text>
+    <!-- Three separate indicator lenses in the recessed right shoulder. -->
+    <rect x="746" y="550" width="115" height="42" rx="16" fill="url(#ss-panel)" stroke="#85c5f0" stroke-width="2"/>
+    <g transform="translate(765 544) rotate(-90)" font-size="17" font-weight="bold">
+      <text>Bulk</text><text y="37">Absorption</text><text y="74">Float</text>
+    </g>
+    <g fill="url(#ss-lamp)" stroke="#9abacb" stroke-width="1.2">
+      <circle cx="766" cy="571" r="14"/><circle cx="803" cy="571" r="14"/><circle cx="840" cy="571" r="14"/>
+    </g>
+    <circle cx="766" cy="571" r="27" fill="url(#ss-blue)"/>
+    <rect x="321" y="557" width="289" height="86" rx="30" fill="#025687" opacity=".45"/>
+    <rect x="326" y="562" width="278" height="89" rx="25" fill="url(#ss-panel)" stroke="#56b8ea" stroke-width="2.5"/>
+    <rect x="349" y="579" width="232" height="56" rx="24" fill="#0065a3" stroke="#58b8e9" stroke-width="2"/>
+    <path d="M357 623Q361 633 379 633H551Q567 633 573 623" fill="none" stroke="#0089cd" stroke-width="4"/>
+    <use xlink:href="#ss-head" transform="translate(379 607) rotate(69)"/>
+    <use xlink:href="#ss-head" transform="translate(436 607) rotate(-39)"/>
+    <use xlink:href="#ss-head" transform="translate(494 607) rotate(94)"/>
+    <use xlink:href="#ss-head" transform="translate(551 607) rotate(-15)"/>
+    <g font-size="13" font-weight="bold"><text x="374" y="576">BATTERY</text><text x="507" y="576">PV</text></g>
+    <path d="M373 642H385M379 637V647M431 642H441M489 642H499M545 642H557M551 637V647" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M463 565V576M467 565V576M463 637V647M467 637V647" stroke="#80cefa" stroke-width="2"/>
+  </g>
+</svg>

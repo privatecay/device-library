@@ -1,0 +1,16 @@
+{
+  "manufacturer": "Victron Energy",
+  "model": "Smart IP43 Charger 12/30 (3) 120–240 V",
+  "profile": "victron-energy-smart-ip43-12-30-3-120-240v",
+  "description": "120–240 V AC charger for 12 V batteries. Three isolated outputs share a 30 A limit.",
+  "functions": [
+    "AC battery charging",
+    "Power supply"
+  ],
+  "protocols": [
+    "VE.Direct",
+    "Bluetooth",
+    "VE.Smart Networking"
+  ],
+  "simulatedPGNs": []
+}

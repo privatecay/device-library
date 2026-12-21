@@ -1,0 +1,19 @@
+{
+  "manufacturer": "Simrad",
+  "model": "NSX 3012UW",
+  "profile": "simrad-nsx-3012uw",
+  "description": "NSX ULTRAWIDE 12-inch chartplotter and multifunction display. Chart and transducer bundles vary.",
+  "functions": [
+    "Chartplotter",
+    "Navigation",
+    "Sonar",
+    "GPS"
+  ],
+  "protocols": [
+    "NMEA 2000",
+    "Ethernet",
+    "Wi-Fi",
+    "Bluetooth"
+  ],
+  "simulatedPGNs": []
+}

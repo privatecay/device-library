@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="600" viewBox="0 0 200 120" role="img" aria-labelledby="e4-title e4-desc">
+  <title id="e4-title">Glendinning EEC-4 control processor</title>
+  <desc id="e4-desc">Upright ivory processor enclosure with a blank dark oval cover, four mounting bushings and seven harness connections on the right. No helm control head is shown.</desc>
+  <defs>
+    <linearGradient id="e4-paint" x2=".38" y2="1">
+      <stop stop-color="#fffef6"/><stop offset=".24" stop-color="#f9f9f1"/>
+      <stop offset=".69" stop-color="#ebebdf"/><stop offset="1" stop-color="#d9d9cc"/>
+    </linearGradient>
+    <linearGradient id="e4-lip" x2=".2" y2="1">
+      <stop stop-color="#f9f8f0"/><stop offset=".12" stop-color="#dcdcd0"/>
+      <stop offset=".71" stop-color="#c9c9ba"/><stop offset=".95" stop-color="#b1b1a4"/><stop offset="1" stop-color="#858477"/>
+    </linearGradient>
+    <linearGradient id="e4-rail">
+      <stop stop-color="#fffff6"/><stop offset=".09" stop-color="#d8d8cc"/>
+      <stop offset=".61" stop-color="#cfcec0"/><stop offset=".86" stop-color="#acada1"/><stop offset="1" stop-color="#77796f"/>
+    </linearGradient>
+    <linearGradient id="e4-rim" x1=".18" y1=".06" x2=".75" y2=".94">
+      <stop stop-color="#706e63"/><stop offset=".12" stop-color="#403e39"/><stop offset=".34" stop-color="#252426"/>
+      <stop offset=".62" stop-color="#14141a"/><stop offset=".85" stop-color="#2a2928"/><stop offset="1" stop-color="#101015"/>
+    </linearGradient>
+    <linearGradient id="e4-plate" x2=".27" y2="1">
+      <stop stop-color="#726b5f"/><stop offset=".18" stop-color="#5e574d"/><stop offset=".64" stop-color="#49443e"/>
+      <stop offset=".94" stop-color="#383432"/><stop offset="1" stop-color="#302e2b"/>
+    </linearGradient>
+    <pattern id="e4-brush" width="80" height="4.3" patternUnits="userSpaceOnUse">
+      <path d="M0 .4H80M3 3.1H68" fill="none" stroke="#ede4cf" stroke-width=".23" opacity=".1"/>
+      <path d="M0 1.7H80M12 3.7H73" fill="none" stroke="#080914" stroke-width=".32" opacity=".12"/>
+    </pattern>
+    <linearGradient id="e4-nickel" x1=".13" y1=".2" x2=".85" y2=".82">
+      <stop stop-color="#544e43"/><stop offset=".15" stop-color="#dddaca"/><stop offset=".34" stop-color="#fffff6"/>
+      <stop offset=".5" stop-color="#b7ac93"/><stop offset=".67" stop-color="#786852"/><stop offset=".83" stop-color="#d2cec0"/><stop offset="1" stop-color="#393832"/>
+    </linearGradient>
+    <linearGradient id="e4-barrel" x2="0" y2="1">
+      <stop stop-color="#534e42"/><stop offset=".09" stop-color="#b2a693"/><stop offset=".25" stop-color="#fffff7"/>
+      <stop offset=".43" stop-color="#d5cfc3"/><stop offset=".58" stop-color="#9a876e"/><stop offset=".82" stop-color="#423a31"/>
+      <stop offset=".96" stop-color="#c7b997"/><stop offset="1" stop-color="#6d5c48"/>
+    </linearGradient>
+    <radialGradient id="e4-rubber" cx=".34" cy=".29" r=".71">
+      <stop stop-color="#53534f"/><stop offset=".4" stop-color="#2a2a2c"/><stop offset=".75" stop-color="#17171b"/>
+      <stop offset=".91" stop-color="#0c0d10"/><stop offset="1" stop-color="#29292a"/>
+    </radialGradient>
+    <linearGradient id="e4-grey" x2="0" y2="1">
+      <stop stop-color="#5d574b"/><stop offset=".055" stop-color="#d8d4bf"/><stop offset=".13" stop-color="#f3f0df"/>
+      <stop offset=".21" stop-color="#bab7a6"/><stop offset=".73" stop-color="#989585"/><stop offset=".89" stop-color="#767365"/>
+      <stop offset=".967" stop-color="#4d483f"/><stop offset="1" stop-color="#aa9b78"/>
+    </linearGradient>
+    <linearGradient id="e4-black" x2="0" y2="1">
+      <stop stop-color="#09090c"/><stop offset=".11" stop-color="#3f3e40"/><stop offset=".19" stop-color="#242429"/>
+      <stop offset=".38" stop-color="#17171b"/><stop offset=".86" stop-color="#0c0d11"/><stop offset=".97" stop-color="#322f2c"/><stop offset="1" stop-color="#08080a"/>
+    </linearGradient>
+    <g id="e4-mount">
+      <path fill="url(#e4-rubber)" fill-rule="evenodd" stroke="#393931" stroke-width=".4" d="M-9.3 0a9.3 9.3 0 1 0 18.6 0a9.3 9.3 0 1 0-18.6 0M-3.5 0a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0-7 0"/>
+      <path fill="none" stroke="#716f66" stroke-width=".65" d="M-8 1A8 8 0 0 1 4-7"/>
+      <circle r="4.2" fill="none" stroke="url(#e4-nickel)" stroke-width="1.4"/>
+      <circle r="3.5" fill="none" stroke="#292622" stroke-width=".5"/>
+    </g>
+    <g id="e4-cap">
+      <circle r="4.55" fill="#595448"/>
+      <circle cy="-.45" r="4.1" fill="url(#e4-nickel)"/>
+      <path fill="#4b453b" stroke="#bab097" stroke-width=".45" d="M-2.45-.35l1.2-2.1h2.5l1.2 2.1-1.2 2.1h-2.5Z"/>
+      <path fill="#ede9d7" d="M-1.6-.4l.8-1.4H.8l.8 1.4-.8 1.3H-.8Z"/>
+    </g>
+    <g id="e4-screw">
+      <circle cy=".3" r="4.25" fill="#191819" stroke="#635c50" stroke-width=".5"/>
+      <circle r="3.42" fill="url(#e4-nickel)" stroke="#08090b" stroke-width=".45"/>
+      <path d="M-3 .6H3" stroke="#e3d6bc" stroke-width=".55"/>
+      <path d="M-3.2 0H3.2" stroke="#2d2821" stroke-width="1.08"/>
+      <path d="M-2.55-1A2.75 2.75 0 0 1 1-2.55" fill="none" stroke="#fff" stroke-width=".46"/>
+    </g>
+    <g id="e4-deutsch">
+      <path d="M179-20H183V-17H192.4L194-15V15L192 17H183V20H179Z" stroke="#3f3e37" stroke-width=".5"/>
+      <path d="M181-16H193M181 15H193M191-14V14" fill="none" stroke="#fffef5" stroke-opacity=".35" stroke-width=".6"/>
+      <path d="M182-16V16M193-13V13" stroke="#09090a" stroke-opacity=".48" stroke-width=".7"/>
+      <path d="M188-17V-19H191V-17M188 17V19H191V17" stroke="#3b3934" stroke-width=".52"/>
+    </g>
+    <g id="e4-station">
+      <path d="M179-8H185L187-6V6L185 8H179Z" fill="url(#e4-barrel)" stroke="#544d3e" stroke-width=".45"/>
+      <rect x="185" y="-5.6" width="12" height="11.2" fill="url(#e4-barrel)"/>
+      <path d="M186-5.6l1 11.2M188-5.6l1 11.2M190-5.6l1 11.2M192-5.6l1 11.2M194-5.6l1 11.2" stroke="#564c39" stroke-width=".56"/>
+      <path d="M197-5V5" stroke="#dda429" stroke-width="1.2"/>
+    </g>
+  </defs>
+  <!-- Upright elevation, based on the 200 by 324 mm envelope on manual p. 20. -->
+  <g transform="translate(65.92593 4.8) scale(.34074074)">
+    <path fill="url(#e4-rail)" fill-rule="evenodd" stroke="#878679" stroke-width=".46" d="M7 2H24V322H7Q.5 322 .5 315V9Q.5 2 7 2Z
+      M6 22a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0-7 0M6 289a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0-7 0"/>
+    <path fill="url(#e4-rail)" fill-rule="evenodd" stroke="#88877b" stroke-width=".46" d="M176 2H193Q199.5 2 199.5 9V315Q199.5 322 193 322H176Z
+      M187 22a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0-7 0M187 289a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0-7 0"/>
+    <path d="M2 315V9Q2 3.5 7 3.5H17M183 3.5H193Q198 3.5 198 9V315" fill="none" stroke="#fffff6" stroke-width=".92"/>
+    <use xlink:href="#e4-mount" x="9.5" y="22"/><use xlink:href="#e4-mount" x="190.5" y="22"/>
+    <use xlink:href="#e4-mount" x="9.5" y="289"/><use xlink:href="#e4-mount" x="190.5" y="289"/>
+    <use xlink:href="#e4-cap" x="12.5" y="38"/><use xlink:href="#e4-cap" x="12.5" y="121"/>
+    <use xlink:href="#e4-cap" x="12.5" y="204"/><use xlink:href="#e4-cap" x="12.5" y="306"/>
+    <use xlink:href="#e4-cap" x="187.5" y="121"/><use xlink:href="#e4-cap" x="187.5" y="204"/>
+    <g fill="url(#e4-barrel)" stroke="#50483a" stroke-width=".4">
+      <path d="M179 8H185V10H191V14H185V16H179Z"/>
+      <rect x="182" y="7.6" width="4" height="8.8" rx=".65"/>
+      <path d="M187 10V14M188.5 10V14M190 10V14"/>
+    </g>
+    <!-- Connector shells seen edge-on: power, two gear and two throttle, then the overlapping station fittings. -->
+    <use xlink:href="#e4-deutsch" transform="translate(0 37) scale(1 .53)" fill="url(#e4-grey)"/>
+    <use xlink:href="#e4-deutsch" transform="translate(0 89)" fill="url(#e4-grey)"/>
+    <use xlink:href="#e4-deutsch" transform="translate(0 150)" fill="url(#e4-grey)"/>
+    <use xlink:href="#e4-deutsch" transform="translate(0 210) scale(1 .92)" fill="url(#e4-black)"/>
+    <use xlink:href="#e4-deutsch" transform="translate(0 267) scale(1 .92)" fill="url(#e4-black)"/>
+    <use xlink:href="#e4-station" y="309"/>
+    <rect x="19" width="162" height="324" rx="2.6" fill="url(#e4-lip)"/>
+    <rect x="19.35" y=".35" width="161.3" height="323.3" rx="2.25" fill="none" stroke="#9c9b8c" stroke-width=".7"/>
+    <rect x="21.2" y="1.9" width="157.5" height="319.4" rx="2.4" fill="url(#e4-paint)"/>
+    <path d="M20.6 320V4Q20.6 1.5 24 1.5H177" stroke="#fffef6" stroke-width="1.7" fill="none"/>
+    <path d="M178.7 4V319Q178.7 322 176 322H23" fill="none" stroke="#b5b5a7" stroke-width="1" opacity=".74"/>
+    <!-- Unlettered brushed oval with six individual slotted screws, as photographed. -->
+    <ellipse cx="100" cy="118.3" rx="75" ry="47.8" fill="url(#e4-rim)" stroke="#282827" stroke-width=".66"/>
+    <ellipse cx="99.5" cy="117.2" rx="72.7" ry="45.7" fill="url(#e4-plate)" stroke="#161518" stroke-width="1.1"/>
+    <ellipse cx="99.5" cy="117.2" rx="72.3" ry="45.3" fill="url(#e4-brush)"/>
+    <path d="M27.3 119C26 94 58 72 99 72C130 72 153 83 164 97" fill="none" stroke="#bfb49c" stroke-width="1.05" opacity=".56"/>
+    <use xlink:href="#e4-screw" transform="translate(100 79.5) rotate(-59)"/>
+    <use xlink:href="#e4-screw" transform="translate(42.8 99.5) rotate(58)"/>
+    <use xlink:href="#e4-screw" transform="translate(42.8 137.5) rotate(-77)"/>
+    <use xlink:href="#e4-screw" transform="translate(100 157) rotate(46)"/>
+    <use xlink:href="#e4-screw" transform="translate(157.2 137.5) rotate(-56)"/>
+    <use xlink:href="#e4-screw" transform="translate(157.2 99.5) rotate(-14)"/>
+  </g>
+</svg>

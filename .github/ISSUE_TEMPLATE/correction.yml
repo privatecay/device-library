@@ -1,0 +1,43 @@
+name: Equipment correction
+description: Correct an existing catalog entry or supply missing information.
+title: "Equipment correction: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the [catalog](https://github.com/privatecay/device-library/tree/main/manufacturers) and [existing issues](https://github.com/privatecay/device-library/issues) for the model, aliases and part numbers.
+        Confirm the exact variant before suggesting changes. If you found duplicate entries, link both.
+
+        Follow [EQUIPMENT_SPEC.md](https://github.com/privatecay/device-library/blob/main/EQUIPMENT_SPEC.md). Use `NA` for missing facts or sources. Keep conflicting claims separate and mark unresolved ones as unverified.
+  - type: input
+    id: model
+    attributes:
+      label: Manufacturer and model
+      description: Include the variant, catalog link or profile ID if known. Never include a serial number.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What needs to change?
+      description: Identify the field, current value and proposed correction. Include units, conditions and why the change applies to this variant.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources checked
+      description: Cite the manufacturer's public URL, document revision and page or figure for each change. Note any disagreements. Enter NA if no source was found.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked for duplicate entries and reports, including aliases and part numbers.
+          required: true
+        - label: I verified the proposed changes against available sources for this variant or marked them as unverified.
+          required: true
+        - label: I removed serial numbers, boat identifiers, network addresses and all sensitive or private data from text, links and attachments.
+          required: true

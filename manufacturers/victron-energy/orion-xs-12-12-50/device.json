@@ -1,0 +1,15 @@
+{
+  "manufacturer": "Victron Energy",
+  "model": "Orion XS 12/12-50A DC-DC battery charger",
+  "profile": "victron-energy-orion-xs-12-12-50",
+  "description": "Non-isolated 12/12 V, 50 A DC-DC alternator charger with adjustable current limits.",
+  "functions": [
+    "DC-DC charging",
+    "Power supply"
+  ],
+  "protocols": [
+    "VE.Direct",
+    "Bluetooth"
+  ],
+  "simulatedPGNs": []
+}

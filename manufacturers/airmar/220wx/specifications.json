@@ -1,0 +1,143 @@
+{
+  "identity": {
+    "manufacturer": "Airmar",
+    "model": "220WX",
+    "productName": "220WX WeatherStation® Instrument",
+    "partNumber": "44-854-1-01",
+    "category": "Ultrasonic weather station",
+    "status": "published",
+    "sourceIds": ["product", "marine"]
+  },
+  "sources": {
+    "product": {
+      "publisher": "Airmar Technology Corporation",
+      "title": "220WX WeatherStation® Instrument",
+      "url": "https://www.airmar.com/Product/220WX",
+      "section": "Main photograph labeled WeatherStation® 220WX; Specifications, Mounting Thread; Documents, Dimensions D-92-262-02",
+      "accessed": "2026-12-21"
+    },
+    "marine": {
+      "publisher": "Airmar Technology Corporation",
+      "title": "WeatherStation® Multisensor – Ultrasonic Instruments for Marine Applications",
+      "documentNumber": "WX_Series_MARINE_APP",
+      "revision": "rL, 05/18/22",
+      "url": "https://assets-7484b3de52.cdn.insitecloud.net/7c920f7ddbda167/WX_MARINE_APP.pdf",
+      "section": "Page 2, 220WX photograph and WX Series dimensions; page 3, Weight, Mounting-thread Size on Base and Part Numbers, separate 220WX and 220WXH entries",
+      "accessed": "2026-12-21"
+    },
+    "outline": {
+      "publisher": "Airmar Technology Corporation",
+      "title": "Outline Drawing, WX Series Weather Station",
+      "documentNumber": "92-262-02",
+      "revision": "04",
+      "url": "https://d3fyi2ud8f6h0p.cloudfront.net/userfiles/documents/9/92-262-02.pdf",
+      "section": "Sheet 1 of 1, assembled elevations and elevation with nut and adapter omitted. Linked by Airmar for 220WX; assembled size agrees with the marine brochure.",
+      "accessed": "2026-12-21"
+    }
+  },
+  "views": {
+    "front": {
+      "asset": "images/front.svg",
+      "status": "approved",
+      "sourceIds": ["product", "marine", "outline"],
+      "referenceUrl": "https://assets-7484b3de52.cdn.insitecloud.net/0be303243075919_lg.png",
+      "alt": "White Airmar WeatherStation 220WX with black lettering, a silver band, open ultrasonic sensing gap and fluted white mounting nut.",
+      "creator": "Device library, original vector illustration",
+      "permission": "Original catalog illustration; reference photo not redistributed.",
+      "orientation": "Upright with the pole adapter down, square to the printed 220WX face.",
+      "notes": "The outline supplies the straight-on projection: the support pairs align behind one another. The model marking and finish are from the 220WX photograph. Nut and adapter fitted; pole and cable excluded."
+    },
+    "left": {
+      "asset": "NA",
+      "sourceIds": ["product", "outline"],
+      "reason": "The series outline does not establish the exact model's side markings and finish."
+    },
+    "right": {
+      "asset": "NA",
+      "sourceIds": ["product", "outline"],
+      "reason": "No square-on photograph verifies the opposite side and its fittings."
+    },
+    "top": {
+      "asset": "NA",
+      "sourceIds": ["product", "outline"],
+      "reason": "Only a circular outline is shown; the crown surface is not documented in plan."
+    },
+    "bottom": {
+      "asset": "NA",
+      "sourceIds": ["product", "outline"],
+      "reason": "No verified photograph looking into the fitted adapter and connector."
+    },
+    "back": {
+      "asset": "NA",
+      "sourceIds": ["product", "outline"],
+      "reason": "Rear details cannot be established from the labeled elevation."
+    },
+    "axonometric": {
+      "asset": "NA",
+      "sourceIds": ["product", "marine", "outline"],
+      "reason": "The slightly elevated product photo does not establish a complete three-quarter projection."
+    }
+  },
+  "specifications": {
+    "dimensions": {
+      "overallDiameter": {
+        "value": 72, "unit": "mm", "original": "Ø 72 [2.83]",
+        "conditions": "Maximum body diameter across the cylindrical head, perpendicular to the pole axis.",
+        "sourceIds": ["outline", "marine"]
+      },
+      "overallHeight": {
+        "value": 131, "unit": "mm", "original": "131 [5.16]",
+        "conditions": "Crown to bottom of fitted adapter, excluding the mounting pole.",
+        "sourceIds": ["outline", "marine"]
+      },
+      "housingHeight": {
+        "value": 88, "unit": "mm", "original": "88 [3.46]",
+        "conditions": "Crown to underside of the main housing, excluding projecting hardware.",
+        "sourceIds": ["outline"]
+      },
+      "heightToFasteners": {
+        "value": 90, "unit": "mm", "original": "90 [3.54]",
+        "conditions": "Crown to lower fastener heads under the housing, excluding the central mounting boss.",
+        "sourceIds": ["outline", "marine"]
+      },
+      "heightWithoutNutAndAdapter": {
+        "value": 102, "unit": "mm", "original": "102 [4.01]",
+        "conditions": "Crown to end of exposed threaded boss.",
+        "sourceIds": ["outline"]
+      },
+      "mountingNutDiameter": {
+        "value": 45, "unit": "mm", "original": "Ø 45 [1.77]",
+        "conditions": "Outside diameter of the fluted nut, not the pole thread diameter.",
+        "sourceIds": ["outline", "marine"]
+      }
+    },
+    "physical": {
+      "mass": {
+        "value": 0.3, "unit": "kg", "original": "300 grams (0.7 lbs) — 220WX",
+        "conditions": "Manufacturer's 220WX weight; not a connected or installed assembly.",
+        "sourceIds": ["marine"]
+      },
+      "housingMaterial": {
+        "value": "Chemical resistant, weatherable plastic",
+        "sourceIds": ["outline"]
+      },
+      "reflectorMaterial": "NA"
+    },
+    "mounting": {
+      "poleThread": {
+        "standard": "1\"-14 UNS",
+        "optional": "3/4\" NPT",
+        "sourceIds": ["product", "marine"]
+      }
+    }
+  },
+  "gaps": [
+    {
+      "field": "specifications.physical.reflectorMaterial",
+      "status": "unverified",
+      "value": "NA",
+      "reason": "The series drawing allows plastic or aluminum. The silver finish alone does not distinguish them for this part number.",
+      "sourceIds": ["outline", "product"]
+    }
+  ]
+}

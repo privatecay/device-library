@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="600" viewBox="0 0 200 120" role="img" aria-labelledby="nac-title">
+  <title id="nac-title">NAC-2 autopilot computer, cover face</title>
+  <defs>
+    <linearGradient id="nac-rim" x2=".18" y2="1">
+      <stop stop-color="#74787c"/><stop offset=".036" stop-color="#34363a"/><stop offset=".52" stop-color="#151618"/><stop offset=".96" stop-color="#252629"/><stop offset="1" stop-color="#070709"/>
+    </linearGradient>
+    <linearGradient id="nac-case">
+      <stop stop-color="#33353a"/><stop offset=".026" stop-color="#6a6b6f"/><stop offset=".055" stop-color="#171719"/>
+      <stop offset=".11" stop-color="#404144"/><stop offset=".61" stop-color="#767678"/><stop offset=".88" stop-color="#a0a1a3"/>
+      <stop offset=".93" stop-color="#cccdce"/><stop offset=".963" stop-color="#606164"/><stop offset="1" stop-color="#242528"/>
+    </linearGradient>
+    <linearGradient id="nac-edge" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".17"/><stop offset=".12" stop-color="#fff" stop-opacity="0"/><stop offset=".83" stop-color="#000" stop-opacity="0"/><stop offset=".96" stop-color="#000" stop-opacity=".5"/><stop offset="1" stop-color="#15171b"/>
+    </linearGradient>
+    <linearGradient id="nac-fin">
+      <stop stop-color="#28282a"/><stop offset=".06" stop-color="#88898a"/><stop offset=".3" stop-color="#444447"/><stop offset=".86" stop-color="#aaa"/><stop offset=".94" stop-color="#e9e9e9"/><stop offset="1" stop-color="#464748"/>
+    </linearGradient>
+    <linearGradient id="nac-socket">
+      <stop stop-color="#07080a"/><stop offset=".16" stop-color="#2f3033"/><stop offset=".32" stop-color="#515256"/><stop offset=".48" stop-color="#232427"/><stop offset=".9" stop-color="#0d0e10"/><stop offset="1" stop-color="#3f4044"/>
+    </linearGradient>
+    <path id="nac-slot" d="M0-3.2a3.2 3.2 0 1 1-.01 6.4H-9a5 5 0 1 1 0-6.4Z"/>
+    <mask id="nac-holes" maskUnits="userSpaceOnUse" x="0" y="0" width="204" height="190">
+      <rect width="204" height="190" fill="white"/>
+      <g fill="black">
+        <use xlink:href="#nac-slot" x="23" y="10"/><use xlink:href="#nac-slot" x="192" y="10"/>
+        <use xlink:href="#nac-slot" x="23" y="164"/><use xlink:href="#nac-slot" x="192" y="164"/>
+      </g>
+    </mask>
+    <g id="nac-rib">
+      <rect width="172" height="5.65" rx="1.3" fill="#09090b"/>
+      <rect y="1.4" width="172" height="1.65" rx=".8" fill="url(#nac-fin)"/>
+      <path d="M4 1.65H168" stroke="#dbdce0" stroke-width=".3" opacity=".53"/>
+    </g>
+    <g id="nac-bank">
+      <rect width="174" height="43" rx="4" fill="#111113"/>
+      <use xlink:href="#nac-rib" x="1" y="1"/><use xlink:href="#nac-rib" x="1" y="7"/>
+      <use xlink:href="#nac-rib" x="1" y="13"/><use xlink:href="#nac-rib" x="1" y="19"/>
+      <use xlink:href="#nac-rib" x="1" y="25"/><use xlink:href="#nac-rib" x="1" y="31"/>
+      <use xlink:href="#nac-rib" x="1" y="37"/>
+    </g>
+    <g id="nac-port">
+      <path d="M-13 0h26v6l-4 2H-9l-4-2Z" fill="#0a0b0c"/>
+      <path d="M-9 0h18v7H-9Z" fill="#252527"/>
+      <path d="M-8 7H8v9H-8Z" fill="url(#nac-socket)" stroke="#151618"/>
+      <path d="M-8 10H8M-8 14H8" stroke="#111214" stroke-width="1"/>
+      <path d="M-7 15.7H7" stroke="#777"/>
+    </g>
+  </defs>
+  <g transform="translate(40.73 4.8) scale(.58105)">
+    <path mask="url(#nac-holes)" fill="url(#nac-rim)" d="M8 0H196Q204 0 204 9V165L187 178H17L0 165V9Q0 0 8 0Z"/>
+    <path d="M31 2H173Q183 2 184 13L188 166Q188 175 181 177H23Q16 175 16 166L20 13Q21 2 31 2Z" fill="url(#nac-case)" stroke="#141517"/>
+    <path d="M31 3H173Q183 3 184 13L188 166Q188 175 181 177H23Q16 175 16 166L20 13Q21 3 31 3Z" fill="url(#nac-edge)"/>
+    <use xlink:href="#nac-bank" x="15" y="18"/><use xlink:href="#nac-bank" x="15" y="108"/>
+    <rect x="73" y="75.5" width="58" height="17" rx="4" fill="#101114"/>
+    <rect x="73.6" y="76.4" width="56.8" height="15.7" rx="3.5" fill="#3e4043"/>
+    <path d="M74 88H130Q130 92 126 92H78Q74 92 74 88" fill="#d2d2d2"/>
+    <g font-family="Arial,Helvetica,sans-serif" font-weight="bold" text-anchor="middle">
+      <text x="102" y="86.7" font-size="11.7" letter-spacing="1.1" fill="#f1f2f2">NAC-2</text>
+      <text x="102" y="95.8" font-size="3.1" fill="#202124">AUTOPILOT COMPUTER</text>
+      <use xlink:href="#nac-port" x="39" y="173"/><use xlink:href="#nac-port" x="81" y="173"/>
+      <use xlink:href="#nac-port" x="123" y="173"/><use xlink:href="#nac-port" transform="translate(165 174) scale(.8 .95)"/>
+      <path d="M159 183h12m-12 1.4h12m-12 1.4h12m-12 1.4h12" stroke="#777" stroke-width=".45"/>
+      <rect x="22" y="154" width="160" height="19" rx="2" fill="#232427" stroke="#161719" stroke-width=".7"/>
+      <g font-size="3.6" fill="#c5c6c8">
+        <text x="39" y="169">POWER</text><text x="81" y="169">DRIVE</text>
+        <text x="123" y="169">FEEDBACK</text><text x="165" y="169">NETWORK</text>
+      </g>
+      <g fill="none" stroke="#b2b4b5" stroke-width=".65">
+        <circle cx="39" cy="160" r="2.7"/><path d="M39 156.5V160M78 158h6v4h-6Zm6 1h1v2h-1"/>
+        <circle cx="123" cy="160" r="2.6"/><path d="m123 160 1.5-1.8M162 158h6v4h-6Zm1 5h4"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,157 @@
+{
+  "identity": {
+    "manufacturer": "Airmar",
+    "model": "DST810",
+    "productName": "DST810 Smart™ Multisensor",
+    "category": "Retractable through-hull multisensor",
+    "status": "published",
+    "sourceIds": ["product", "installation"]
+  },
+  "sources": {
+    "product": {
+      "publisher": "Airmar Technology Corporation",
+      "title": "DST810 Smart™ Multisensor",
+      "url": "https://www.airmar.com/Product/DST810",
+      "section": "Main DST810 photograph showing the rounded paddlewheel; Specifications, plastic low-profile housing, Hole Size and Usable Shaft Length. The separate Gen2 paddlewheel graphic and updated speed claims are not used.",
+      "accessed": "2026-12-21"
+    },
+    "installation": {
+      "publisher": "Airmar Technology Corporation",
+      "title": "Owner’s Guide & Installation Instructions – Thru-Hull Mount: Retractable with Valve, TRIDUCER® Multisensor, Models DST800, DST810",
+      "documentNumber": "17-435-01",
+      "revision": "16, 09/16/21",
+      "url": "https://www.airmarweb.com/uploads/InstallGuide/17-435-01.pdf",
+      "section": "Page 1, P617V plastic low-profile housing and Applications; page 2, Figure 1, Tools & Materials and Mounting Location; page 4, Installation in a Cored Fiberglass Hull and Figure 5; page 5, Figure 6, DST810.",
+      "accessed": "2026-12-21"
+    },
+    "housing": {
+      "publisher": "Airmar Technology Corporation",
+      "title": "DST810 Smart™ Multisensor with Gen2 Paddlewheel",
+      "documentNumber": "DST810",
+      "revision": "rI, 02/11/26",
+      "url": "https://www.airmarweb.com/uploads/brochures/DST810.pdf",
+      "section": "Page 4, Dimensions, P617V Plastic only. The 2021 guide identifies this same housing. Only its flange, nut and stem dimensions are used, not the later insert, wheel or assembly envelope.",
+      "accessed": "2026-12-21"
+    }
+  },
+  "views": {
+    "front": {
+      "caption": "Original paddlewheel · Underwater face",
+      "asset": "images/front.svg",
+      "status": "approved",
+      "sourceIds": ["product", "installation"],
+      "referenceUrl": "https://assets-7484b3de52.cdn.insitecloud.net/31e1b9770ee81c8_lg.png",
+      "alt": "Airmar DST810 underwater face with a dark circular plastic flange, molded lettering, a gray acoustic window on the left and a rounded brown paddlewheel in the right-hand recess.",
+      "creator": "Device library, original vector illustration",
+      "permission": "Original catalog illustration; reference photo not redistributed.",
+      "orientation": "Viewed from the water along the through-hull axis, square to the working face. Molded AIRMAR lettering at upper left; paddlewheel to the right.",
+      "notes": "The oblique main photo was redrawn as an orthographic face. The original rounded blades match the 2021 guide, not the squared Gen2 wheel shown separately. The inboard cap, threaded stem, retaining nut and cable are behind the flange in this view."
+    },
+    "left": {
+      "asset": "NA",
+      "sourceIds": ["product", "installation"],
+      "reason": "No square-on photograph confirms the left profile of the complete original assembly."
+    },
+    "right": {
+      "asset": "NA",
+      "sourceIds": ["product", "installation"],
+      "reason": "The oblique photograph only partly shows the cap, nut and cable exit."
+    },
+    "top": {
+      "asset": "NA",
+      "sourceIds": ["product", "installation"],
+      "reason": "No verified edge view from the lettered end of the wet face."
+    },
+    "bottom": {
+      "asset": "NA",
+      "sourceIds": ["product", "installation"],
+      "reason": "No complete photograph looking along the paddlewheel channel from the opposite edge."
+    },
+    "back": {
+      "asset": "NA",
+      "sourceIds": ["product", "installation"],
+      "reason": "The inboard cap and its alignment markings are not visible head-on."
+    },
+    "axonometric": {
+      "asset": "NA",
+      "sourceIds": ["product", "installation"],
+      "reason": "The perspective photo obscures part of the inboard assembly and does not establish an orthogonal three-quarter view."
+    }
+  },
+  "specifications": {
+    "dimensions": {
+      "flangeDiameter": {
+        "value": 75, "unit": "mm", "original": "Ø 75 mm (2.94\")",
+        "conditions": "Outside diameter of the P617V plastic housing's underwater flange.",
+        "sourceIds": ["installation", "housing"]
+      },
+      "flangeThickness": {
+        "value": 5, "unit": "mm", "original": "5 mm (0.20\")",
+        "conditions": "P617V flange from hull seating plane to wet face, excluding paddlewheel projection and sealant.",
+        "sourceIds": ["installation", "housing"]
+      },
+      "hullNutDiameter": {
+        "value": 75, "unit": "mm", "original": "Ø 75 mm (2.94\")",
+        "conditions": "P617V plastic hull nut, not the knurled cap nut.",
+        "sourceIds": ["installation", "housing"]
+      },
+      "usableShaftLength": {
+        "value": 57, "unit": "mm", "original": "57 mm (2.25\")",
+        "conditions": "Plastic housing; not the through-hull bore or a maximum hull thickness rating.",
+        "sourceIds": ["product"]
+      },
+      "overallLength": "NA"
+    },
+    "mounting": {
+      "housing": {
+        "model": "P617V",
+        "material": "Plastic",
+        "style": "Low-profile through-hull with retractable insert and self-closing valve",
+        "conditions": "For fiberglass or metal hulls, not wood. Do not use a fairing with this plastic housing.",
+        "sourceIds": ["installation", "product"]
+      },
+      "stemThread": {
+        "value": "2\"-12",
+        "conditions": "P617V external housing thread.",
+        "sourceIds": ["installation", "housing"]
+      },
+      "boreDiameter": {
+        "value": 51, "unit": "mm", "original": "Ø 51 mm or 2\"",
+        "conditions": "Plastic housing; for cored fiberglass this is the outer skin hole.",
+        "sourceIds": ["product", "installation"]
+      },
+      "coredHullInnerHoleDiameter": {
+        "value": 60, "unit": "mm", "original": "Ø 60 mm or 2-3/8\"",
+        "conditions": "Cored fiberglass only: inner skin and core, not the final bore through the outer skin.",
+        "sourceIds": ["installation"]
+      },
+      "inboardClearance": {
+        "min": 280, "unit": "mm", "original": "minimum of 280 mm (11\")",
+        "conditions": "Inside the vessel for housing height, tightening nuts and installing the insert.",
+        "sourceIds": ["installation"]
+      },
+      "hullDeadrise": {
+        "max": 22, "unit": "°", "original": "up to a 22° deadrise angle",
+        "conditions": "Maximum accommodated; best performance through 7°.",
+        "sourceIds": ["installation", "product"]
+      },
+      "alignment": {
+        "value": "Point the arrow on top of the insert toward the bow. The flat side of the blade faces the bow.",
+        "sourceIds": ["installation"]
+      },
+      "warning": {
+        "value": "The valve is not a watertight seal. Fully seat and secure the insert or blanking plug, attach the safety wire and check for leaks as directed in the installation guide.",
+        "sourceIds": ["installation"]
+      }
+    }
+  },
+  "gaps": [
+    {
+      "field": "specifications.dimensions.overallLength",
+      "status": "unverified",
+      "value": "NA",
+      "reason": "The 2021 guide does not dimension the complete original assembly through the protruding blade. The later brochure's 125 mm dimension stops at the hull seating plane and is not the overall length.",
+      "sourceIds": ["installation", "housing"]
+    }
+  ]
+}

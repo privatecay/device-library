@@ -16,7 +16,10 @@ for (const make of folders(new URL("manufacturers/", import.meta.url))) {
     const { manufacturer, model, ...device } = read(new URL("device.json", folder));
     const models = manufacturers[manufacturer] ??= Object.create(null);
     if (models[model]) throw new Error(`Duplicate model: ${manufacturer} ${model}`);
-    models[model] = device;
+    // A summary is enough for catalog membership. Research and simulation are independent.
+    const details = new URL("specifications.json", folder);
+    const record = existsSync(details) ? read(details) : { specifications: "NA" };
+    models[model] = { ...record, ...device };
     const definition = new URL("simulation.json", folder);
     if (!existsSync(definition)) continue;
     if (!device.profile || simulations[device.profile]) throw new Error(`Missing or duplicate profile: ${folder}`);

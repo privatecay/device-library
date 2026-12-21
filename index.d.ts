@@ -4,6 +4,18 @@ export interface Instrument {
   functions: string[];
   protocols: string[];
   simulatedPGNs: number[];
+  /** NA means unavailable, never a numeric rating or an installation recommendation. */
+  specifications: Record<string, unknown> | "NA";
+  identity?: { manufacturer: string; model: string; status: "published"; [key: string]: unknown };
+  sources?: Record<string, { title: string; url: string; [key: string]: unknown }>;
+  views?: Record<string, { asset: string; [key: string]: unknown }>;
+  gaps?: Array<{
+    field: string;
+    status: "notPublished" | "notApplicable" | "unverified";
+    value?: "NA";
+    reason: string;
+    sourceIds: string[];
+  }>;
 }
 
 export interface Simulation {

@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 120" width="1000" height="600" role="img" aria-labelledby="ox-title">
+  <title id="ox-title">Victron Energy Orion XS 12/12-50A, labeled face with three indicators and bottom terminal cover</title>
+  <defs>
+    <linearGradient id="ox-shell" x2="0" y2="1">
+      <stop stop-color="#24709a"/><stop offset=".035" stop-color="#008cdb"/>
+      <stop offset=".27" stop-color="#059df0"/><stop offset=".72" stop-color="#299be4"/>
+      <stop offset=".91" stop-color="#2895d6"/><stop offset=".97" stop-color="#007fc3"/><stop offset="1" stop-color="#07578c"/>
+    </linearGradient>
+    <linearGradient id="ox-flange" x2="1" y2=".2">
+      <stop stop-color="#1a98dc"/><stop offset=".22" stop-color="#076da8"/>
+      <stop offset=".85" stop-color="#005583"/><stop offset="1" stop-color="#176796"/>
+    </linearGradient>
+    <linearGradient id="ox-rib">
+      <stop stop-color="#1674a2"/><stop offset=".06" stop-color="#0098e3"/><stop offset=".19" stop-color="#189ddf"/>
+      <stop offset=".28" stop-color="#78c6f6"/><stop offset=".37" stop-color="#24a5ed"/>
+      <stop offset=".64" stop-color="#09a1ee"/><stop offset=".88" stop-color="#0393df"/><stop offset=".94" stop-color="#0075b5"/><stop offset="1" stop-color="#075b94"/>
+    </linearGradient>
+    <linearGradient id="ox-right">
+      <stop stop-color="#0874b4"/><stop offset=".08" stop-color="#11a6f2"/><stop offset=".14" stop-color="#008fdc"/>
+      <stop offset=".57" stop-color="#189ce6"/><stop offset=".72" stop-color="#67bcee"/><stop offset=".82" stop-color="#0c88ce"/>
+      <stop offset=".93" stop-color="#05629a"/><stop offset="1" stop-color="#234f71"/>
+    </linearGradient>
+    <linearGradient id="ox-edges" x2="0" y2="1">
+      <stop stop-color="#102b3e" stop-opacity=".6"/><stop offset=".09" stop-color="#15a5ff" stop-opacity=".12"/>
+      <stop offset=".81" stop-color="#fff" stop-opacity=".05"/><stop offset=".94" stop-color="#0096ee" stop-opacity=".04"/>
+      <stop offset=".99" stop-color="#015481" stop-opacity=".5"/><stop offset="1" stop-color="#9adfff" stop-opacity=".5"/>
+    </linearGradient>
+    <linearGradient id="ox-polymer" x2=".55" y2="1">
+      <stop stop-color="#838380"/><stop offset=".22" stop-color="#666766"/><stop offset=".8" stop-color="#515250"/><stop offset="1" stop-color="#424343"/>
+    </linearGradient>
+    <linearGradient id="ox-steel" x2="1" y2=".35">
+      <stop stop-color="#5f6462"/><stop offset=".2" stop-color="#a3b4bd"/><stop offset=".46" stop-color="#d6dcce"/>
+      <stop offset=".68" stop-color="#98b6c7"/><stop offset=".88" stop-color="#c9d7e3"/><stop offset="1" stop-color="#686f71"/>
+    </linearGradient>
+    <radialGradient id="ox-lens" cx=".4" cy=".35" r=".66">
+      <stop stop-color="#9aa7ac"/><stop offset=".45" stop-color="#637984"/><stop offset=".8" stop-color="#515f62"/><stop offset="1" stop-color="#9daab1"/>
+    </radialGradient>
+    <path id="ox-side" d="M47 130Q47 119 64 119Q107 118 110 78L111 61Q111 55 120 55L172 53Q181 53 187 66L186 765L175 780H117Q110 780 110 769Q109 714 64 713Q47 713 47 707Z"/>
+    <g id="ox-screw">
+      <circle r="23" fill="#262729" stroke="#777a79" stroke-width="2"/>
+      <circle cy="-2" r="19" fill="url(#ox-steel)" stroke="#444a4d" stroke-width="1.6"/>
+      <path transform="rotate(32)" d="M-3-12H3V-6H10V0H3V8H-3V0H-10V-6H-3Z" fill="#777765" stroke="#eee9be" stroke-width="1.3"/>
+    </g>
+    <g id="ox-mark" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round">
+      <path d="M0 29Q1 6 13 2M11 29Q13 6 24 2M22 29Q23 6 34 2M33 29C37-7 62-7 63 29M44 7Q39 13 39 29T46 55"/>
+      <path d="M93 29Q92 52 80 56M82 29Q80 52 69 56M71 29Q70 52 59 56M60 29C56 65 31 65 30 29M49 51Q54 45 54 29T47 3"/>
+    </g>
+  </defs>
+  <!-- Orthographic face: the cast base, raised shoulders and cap are separate parts. -->
+  <g transform="translate(46.095 -1.342) scale(.136465)">
+    <path fill="url(#ox-flange)" fill-rule="evenodd" d="M89 59L134 55Q138 45 185 45L196 56H593L605 45Q651 45 656 55L702 60Q744 63 744 103V143Q751 144 751 184V670Q751 696 745 696V740Q741 781 700 781H659Q655 793 611 792H181Q138 793 133 781H87Q47 779 47 737V695Q39 693 39 668V175Q39 145 47 144V100Q47 61 89 59Z
+      M74 101a13 13 0 1 0 26 0a13 13 0 1 0-26 0M691 101a13 13 0 1 0 26 0a13 13 0 1 0-26 0M74 739a13 13 0 1 0 26 0a13 13 0 1 0-26 0M694 739a13 13 0 1 0 26 0a13 13 0 1 0-26 0"/>
+    <g stroke="#095078" stroke-width="4" fill="none">
+      <circle cx="87" cy="101" r="14.8"/><circle cx="704" cy="101" r="14.8"/>
+      <circle cx="87" cy="739" r="14.8"/><circle cx="707" cy="739" r="14.8"/>
+    </g>
+    <path d="M44 161V665M747 162V676" stroke="#61b7ef" stroke-width="3" opacity=".7"/>
+    <path fill="url(#ox-shell)" d="M152 54Q395 50 640 55V769H152Z"/>
+    <use xlink:href="#ox-side" fill="url(#ox-rib)"/>
+    <use xlink:href="#ox-side" fill="url(#ox-right)" transform="translate(790 0) scale(-1 1)"/>
+    <g fill="url(#ox-edges)" stroke="#6dbfec" stroke-opacity=".38" stroke-width="2">
+      <use xlink:href="#ox-side"/><use xlink:href="#ox-side" transform="translate(790 0) scale(-1 1)"/>
+    </g>
+    <path d="M189 65Q400 56 600 65M605 84V747" fill="none" stroke="#b0e0ff" stroke-opacity=".35" stroke-width="2"/>
+    <rect x="544" y="158" width="40" height="94" rx="20" fill="#0067a4" stroke="#36a5e9" stroke-width="3"/>
+    <rect x="549" y="162" width="30" height="84" rx="15" fill="#0287cd"/>
+    <circle cx="564" cy="177" r="10" fill="#56c9ed"/><circle cx="561" cy="174" r="4" fill="#95e2fa" opacity=".55"/>
+    <circle cx="564" cy="204" r="10" fill="url(#ox-lens)"/><circle cx="564" cy="232" r="10" fill="url(#ox-lens)"/>
+    <g fill="#f8fcff" font-family="Arial, Helvetica, sans-serif" font-weight="bold">
+      <use xlink:href="#ox-mark" x="207" y="127" color="#f8fcff"/>
+      <text x="304" y="152" font-size="32">victron energy</text>
+      <text x="338" y="167" font-size="10" letter-spacing="6">BLUE POWER</text>
+      <g font-size="12"><text x="624" y="179">Bulk</text><text x="624" y="205">Absorption</text><text x="624" y="232">Float</text></g>
+      <text x="198" y="292" font-size="45" letter-spacing="-1">Orion XS</text>
+      <rect x="393" y="261" width="23" height="32" rx="11"/>
+      <path d="M398 270L410 282L404 288V265L410 271L398 283" stroke="#1398e1" stroke-width="2.3" fill="none"/>
+      <text x="199" y="339" font-size="35">12 | 12 - 50A</text>
+      <text x="199" y="381" font-weight="normal" font-size="31">DC/DC battery charger</text>
+      <rect x="197" y="395" width="397" height="25" rx="1.5" fill="#ff794c"/>
+      <g fill="none" stroke="#f8fcff" stroke-width="4" stroke-linejoin="round">
+        <path d="M204 474L220 441L237 474ZM253 444Q260 446 273 442Q286 445 293 444V474Q282 471 273 473Q265 471 253 474ZM273 442V473M329 444A14 14 0 0 0 329 472M355 444A14 14 0 0 0 355 472M341 458H353"/>
+        <path d="M215 469H226M219 456Q215 460 219 465M224 456Q220 460 224 465" stroke-width="2"/>
+        <path d="M204 541H585M204 629H585" stroke-width="5"/>
+      </g>
+      <text x="280" y="467" font-size="20">i</text>
+      <text x="202" y="523" font-size="41" font-weight="normal" letter-spacing="2">IP65</text>
+      <g font-size="20">
+        <text x="364" y="567">Input</text><text x="452" y="567">: 9 - 17V</text>
+        <text x="364" y="593">Output</text><text x="452" y="593">: 10 - 17V</text>
+        <text x="364" y="618">Power</text><text x="452" y="618">: 700W (50A)</text>
+      </g>
+      <g font-size="30"><text x="291" y="666">IN</text><text x="364" y="666">GND</text><text x="459" y="666">OUT</text></g>
+      <g font-size="13"><text x="194" y="697">Remote</text><text x="202" y="714">L</text><text x="231" y="714">H</text><text x="539" y="716">VE.Direct</text></g>
+    </g>
+    <path d="M180 770H606L612 780H180Z" fill="#282c2d"/>
+    <path d="M532 771H601L606 777H532Z" fill="#bab796"/>
+    <rect x="178" y="784" width="65" height="55" rx="4" fill="url(#ox-polymer)"/>
+    <path d="M178 791H243V824H178Z" fill="#929491"/>
+    <g stroke="#4f5858" stroke-width="2" fill="url(#ox-steel)">
+      <circle cx="195" cy="807" r="12"/><circle cx="225" cy="807" r="12"/>
+      <path d="M195 797V817M218 800L232 814" stroke-width="3"/>
+    </g>
+    <rect x="253" y="684" width="285" height="113" rx="17" fill="#06324a" opacity=".8"/>
+    <rect x="256" y="688" width="277" height="165" rx="15" fill="url(#ox-polymer)" stroke="#24282a" stroke-width="2"/>
+    <rect x="269" y="702" width="251" height="140" rx="8" fill="#73716b" opacity=".58" stroke="#232628" stroke-width="3"/>
+    <path d="M270 833V711Q270 703 279 703H510Q519 703 519 711" fill="none" stroke="#282b2b" stroke-width="2"/>
+    <use xlink:href="#ox-mark" transform="translate(352 724) scale(.9)" color="#343534"/>
+    <use xlink:href="#ox-screw" x="348" y="818"/><use xlink:href="#ox-screw" x="441" y="818"/>
+  </g>
+</svg>

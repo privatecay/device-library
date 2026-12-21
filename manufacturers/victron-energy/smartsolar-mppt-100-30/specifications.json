@@ -1,0 +1,208 @@
+{
+  "identity": {
+    "manufacturer": "Victron Energy",
+    "model": "SmartSolar MPPT 100/30",
+    "category": "Solar charge controller",
+    "status": "published",
+    "sourceIds": ["drawing","smartManual"],
+    "partNumber": "SCC110030210",
+    "verification": "modelConfirmed"
+  },
+  "sources": {
+    "drawing": {
+      "publisher": "Victron Energy",
+      "title": "Dimension Drawing - SmartSolar charge controller",
+      "revision": "Rev00",
+      "url": "https://www.victronenergy.com/upload/documents/BS-SS-MPPT-100-30.pdf",
+      "section": "Sheet 1 and detail A, explicitly lists both BlueSolar and SmartSolar 100/30 codes",
+      "accessed": "2026-12-21"
+    },
+    "smartManual": {
+      "publisher": "Victron Energy",
+      "title": "MPPT solar charger manual - SmartSolar MPPT 100/30 & 100/50",
+      "documentNumber": "29694",
+      "revision": "Rev 13 - 10/2026",
+      "url": "https://www.victronenergy.com/upload/documents/Manual_SmartSolar_MPPT_100-30__100-50/29694-MPPT_solar_charger_manual-pdf-en.pdf",
+      "section": "§§1, 3–5, 9.1 (100/30 column and notes), 9.2.1",
+      "accessed": "2026-12-21"
+    },
+    "smartSheet": {
+      "publisher": "Victron Energy",
+      "title": "SmartSolar charge controller MPPT 100/30 & 100/50",
+      "url": "https://www.victronenergy.com/upload/documents/Datasheet-SmartSolar-charge-controller-MPPT-100-30-%26-100-50-EN.pdf",
+      "section": "Bluetooth Smart built-in; 100/30 table",
+      "accessed": "2026-12-21"
+    },
+    "smartGallery": {
+      "publisher": "Victron Energy",
+      "title": "SmartSolar MPPT 100/30 & 100/50",
+      "url": "https://www.victronenergy.com/solar-charge-controllers/smartsolar-100-30-100-50",
+      "section": "Downloads, photos marked SmartSolar MPPT 100-30 only",
+      "accessed": "2026-12-21"
+    }
+  },
+  "views": {
+    "front": {
+      "status": "approved",
+      "asset": "images/front.svg",
+      "alt": "Blue Victron SmartSolar MPPT 100/30 charge controller, with three charge indicators at right and four battery and PV screws below the orange stripe.",
+      "sourceIds": ["smartGallery","drawing"],
+      "referenceUrl": "https://www.victronenergy.com/upload/documents/SmartSolar%20MPPT%20100-30%20%28top%29.png",
+      "orientation": "Upright label and charge indicators, terminals down. Victron calls this view top.",
+      "creator": "Device library, original vector redraw",
+      "permission": "Original catalog illustration; reference photo not redistributed.",
+      "notes": "100/30 face and indicator order taken from the labeled SmartSolar photograph. Proportions and mounting flanges follow the SCC110030210 drawing. QR code omitted; small compliance marks simplified."
+    },
+    "oblique": {
+      "reason": "Victron's front photo looks obliquely at the terminals and label.",
+      "sourceIds": ["smartGallery"],
+      "referenceUrl": "https://www.victronenergy.com/upload/documents/SmartSolar%20MPPT%20100-30%20%28front%29.png",
+      "asset": "NA"
+    },
+    "left": {
+      "sourceIds": ["smartGallery"],
+      "reason": "Oblique photograph only; no verified square-on left label view.",
+      "referenceUrl": "https://www.victronenergy.com/upload/documents/SmartSolar%20MPPT%20100-30%20%28left%29.png",
+      "asset": "NA"
+    },
+    "right": {
+      "sourceIds": ["smartGallery"],
+      "reason": "Oblique photograph only; no verified square-on right label view.",
+      "referenceUrl": "https://www.victronenergy.com/upload/documents/SmartSolar%20MPPT%20100-30%20%28right%29.png",
+      "asset": "NA"
+    },
+    "top": {
+      "sourceIds": ["smartGallery"],
+      "reason": "Victron's top photograph shows the catalog front, not the edge opposite the terminals.",
+      "asset": "NA"
+    },
+    "bottom": {
+      "status": "approved",
+      "asset": "images/bottom.svg",
+      "alt": "SmartSolar terminal edge with a ground screw at left, four wire openings, VE.Direct socket, rotary selector and black cooling fins.",
+      "sourceIds": ["smartGallery","drawing","smartManual"],
+      "referenceUrl": "https://www.victronenergy.com/upload/documents/SmartSolar%20MPPT%20100-30%20%28conn%29.png",
+      "orientation": "Looking up at the connection edge with the labeled cover above the heat sink.",
+      "creator": "Device library, original vector redraw",
+      "permission": "Original catalog illustration; reference photo not redistributed.",
+      "notes": "Connector detail from the 100/30 photo, projected square-on using the drawing's terminal elevation. Selector position is illustrative, not a charging recommendation."
+    },
+    "back": {"sourceIds":["smartGallery"],"reason":"No verified rear photo.","asset":"NA"},
+    "axonometric": {"sourceIds":["smartGallery"],"reason":"No verified axonometric projection.","asset":"NA"}
+  },
+  "specifications": {
+    "dimensions": {
+      "sourceIds": ["drawing","smartManual"],
+      "drawingEnvelope": {"overallWidth":{"value":186,"unit":"mm"},"overallHeight":{"value":131,"unit":"mm"},"overallDepth":{"value":71,"unit":"mm"}},
+      "manualTable": {"width":{"value":186,"unit":"mm"},"height":{"value":130,"unit":"mm"},"depth":{"value":70,"unit":"mm"}},
+      "mass": {"value":1.3,"unit":"kg"},
+      "colour": "Blue RAL 5012"
+    },
+    "mounting": {
+      "sourceIds": ["drawing","smartManual"],
+      "orientation": "Vertical on non-flammable substrate, terminals down; never directly above battery. Fit optional WireBox base before mounting.",
+      "mountingFeatures": 4,
+      "horizontalPitch": {"value":176,"unit":"mm"},
+      "verticalPitch": {"value":122,"unit":"mm"},
+      "topAndBottomClearanceEach": {"min":100,"unit":"mm","original":"10 cm"},
+      "batteryDistance": {"max":3000,"unit":"mm","original":"3 m"},
+      "recommendedAmbientDifferenceFromBattery": {"max":5,"unit":"°C","conditions":"Use direct battery temperature sensing for larger differences."}
+    },
+    "solarInput": {
+      "sourceIds": ["smartManual"],
+      "openCircuitVoltageDc": {"max":100,"unit":"V","conditions":"Include cold-weather Voc rise."},
+      "shortCircuitCurrent": {"max":35,"unit":"A","conditions":"Excess Isc can cause damage if PV polarity is reversed."},
+      "startupAboveBattery": {"min":5,"exclusiveMin":true,"unit":"V"},
+      "runningAboveBattery": {"min":1,"unit":"V"},
+      "array": "Mono- or polycrystalline; no panel optimizers. Excess available power is limited; Voc and Isc limits still apply."
+    },
+    "charging": {
+      "sourceIds": ["smartManual"],
+      "ratedChargeCurrent": {"value":30,"unit":"A"},
+      "maximumEfficiencyTable": {"value":98,"unit":"%"},
+      "algorithm": "Automatic battery voltage selection; adaptive multistage, eight presets or user-defined. Adjustable voltages. Equalization disabled by default.",
+      "cases": [
+        {
+          "batteryDc": {"value":12,"unit":"V"},
+          "nominalPvPower": {"value":440,"unit":"W"},
+          "selfConsumption": {"value":30,"unit":"mA"},
+          "absorption": {"value":14.4,"unit":"V"},
+          "float": {"value":13.8,"unit":"V"},
+          "equalizationTable": {"value":16.2,"unit":"V"},
+          "temperatureCompensation": {"value":-16,"unit":"mV/°C"}
+        },
+        {
+          "batteryDc": {"value":24,"unit":"V"},
+          "nominalPvPower": {"value":880,"unit":"W"},
+          "selfConsumption": {"value":20,"unit":"mA"},
+          "absorption": {"value":28.8,"unit":"V"},
+          "float": {"value":27.6,"unit":"V"},
+          "equalizationTable": {"value":28.8,"unit":"V","conditions":"As printed in SmartSolar §9.1; unverified, not a setting recommendation."},
+          "temperatureCompensation": {"value":-32,"unit":"mV/°C"}
+        }
+      ]
+    },
+    "ports": {
+      "sourceIds": ["smartManual"],
+      "chassis": "A: ground screw; chassis isolated from positive and negative terminals",
+      "battery": "B: battery positive and negative screw terminals",
+      "pv": "C: PV array positive and negative screw terminals",
+      "veDirect": "D: one VE.Direct socket, shared by data accessories or configurable TX/RX functions; optional TX digital output cable for virtual load control, no physical load output.",
+      "indicators": "E: LEDs",
+      "selector": "F: rotary switch"
+    },
+    "wiring": {
+      "sourceIds": ["smartManual"],
+      "batteryFuse": {"min":35,"max":40,"unit":"A","conditions":"C22.2 compliance required in Canada."},
+      "terminalCapacity": {"value":16,"unit":"mm²","original":"16 mm² / AWG6"},
+      "batteryAndPvTorque": {"value":1.6,"unit":"N·m"},
+      "conductor": "Flexible multi-stranded copper; terminal capacity is not a run-length sizing recommendation.",
+      "strandDiameter": {"max":0.4,"unit":"mm"},
+      "strandArea": {"max":0.125,"unit":"mm²","original":"AWG26"},
+      "grounding": "Single system ground near battery, positive or negative. Ground PV frame, not PV conductors. No internal ground fault protection; see §4.4 for US external GFPD requirement.",
+      "protection": "Provide PV isolation per §4.3. PV reverse polarity and reverse current protection, output short-circuit and thermal protection.",
+      "minimumCableByLength": "NA",
+      "pvBranchFuseRating": "NA"
+    },
+    "environment": {
+      "sourceIds": ["smartManual","smartSheet"],
+      "operatingTemperature": {"min":-30,"max":60,"unit":"°C"},
+      "fullOutputTemperature": {"max":40,"unit":"°C","conditions":"Fanless; current derates above this limit."},
+      "altitude": {"max":5000,"unit":"m"},
+      "fullOutputAltitude": {"max":2000,"unit":"m"},
+      "humidity": {"max":95,"unit":"%","conditions":"Non-condensing"},
+      "environmentClass": "Indoor type 1, unconditioned; PD3 for 100/30",
+      "electronicsIngress": "IP43",
+      "connectionAreaIngress": "IP22",
+      "safety": ["EN/IEC 62109-1","UL 1741","CSA C22.2"]
+    },
+    "interfaces": {"sourceIds":["smartManual","smartSheet"],"bluetooth":"Built-in Bluetooth Smart for VictronConnect; VE.Direct available separately."}
+  },
+  "gaps": [
+    {
+      "field": "specifications.dimensions",
+      "status": "unverified",
+      "reason": "Drawing differs from the manual in height and depth. Confirm mounting detail A and connected clearance before fitting.",
+      "sourceIds": ["drawing","smartManual"]
+    },
+    {
+      "field": "specifications.charging",
+      "status": "unverified",
+      "reason": "The 24 V equalization entry matches absorption in the manual; verify the preset. The sheet describes efficiency above 98% but tabulates 98%.",
+      "sourceIds": ["smartManual","smartSheet"]
+    },
+    {
+      "field": "specifications.wiring",
+      "status": "notPublished",
+      "reason": "No run-specific minimum conductor table or universal PV branch fuse rating found in the installation chapters. Verify ampacity, voltage drop and array protection separately.",
+      "sourceIds": ["smartManual"],
+      "value": "NA"
+    },
+    {
+      "field": "views",
+      "status": "unverified",
+      "reason": "Side photos are angled; the remaining projections lack square-on photographic references.",
+      "sourceIds": ["smartGallery","drawing"]
+    }
+  ]
+}

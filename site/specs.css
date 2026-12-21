@@ -1,0 +1,70 @@
+:is(.specs, .spec-notice) {
+  color: var(--ink);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+:is(.specs, .spec-notice) h2 { margin: 0 0 .75rem; font-size: 1.35rem; }
+:is(.specs, .spec-notice) a { color: var(--accent); text-underline-offset: .16em; }
+:is(.specs, .spec-notice) small { display: block; color: var(--muted); font-size: .875rem; }
+.specs p { margin: .5rem 0 1rem; color: var(--muted); }
+.specs, .specs :is(details, section, li) { scroll-margin-top: 6rem; }
+.specs details {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: .65rem;
+  margin-block: .55rem;
+  padding-inline: 1rem;
+}
+.specs details[open] { padding-bottom: .9rem; }
+.specs summary {
+  cursor: pointer;
+  padding: .85rem 1rem;
+  margin-inline: -1rem;
+  font-weight: 650;
+}
+.specs summary:hover, .specs summary::marker, .specs li::marker { color: var(--accent); }
+:is(.specs, .spec-notice) dl { margin: 0; }
+:is(.specs, .spec-notice) dl > div {
+  display: grid;
+  grid-template-columns: minmax(0, 30%) minmax(0, 1fr);
+  gap: .2rem 1rem;
+  padding-block: .65rem;
+  border-top: 1px solid var(--line);
+}
+:is(.specs, .spec-notice) dt { color: var(--muted); font-weight: 550; }
+:is(.specs, .spec-notice) dd { margin: 0; }
+.specs dl > .spec-group { display: block; }
+.specs .spec-group > dt { margin-bottom: .5rem; color: var(--ink); font-weight: 650; }
+.specs .spec-group > dd { border-left: 2px solid var(--line); padding-left: .9rem; }
+.specs dd dl > div { padding-block: .35rem; }
+.specs dd dl > div:first-child { border-top: none; }
+.specs :is(ol, ul) { margin: 0; padding-left: 1.45rem; }
+.specs li + li { margin-top: .45rem; }
+.specs .spec-na, .specs .spec-empty { color: var(--muted); }
+.specs .spec-na {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: .3rem;
+  padding: .1rem .35rem;
+  font-size: .8rem;
+  font-weight: 650;
+}
+.specs .spec-cites { font-size: .85rem; }
+.specs #references { margin-top: 2rem; }
+.specs #references li { padding-block: .75rem; border-top: 1px solid var(--line); }
+.specs #references li:target { outline: 2px solid var(--accent); outline-offset: .25rem; }
+.spec-notice {
+  margin-block: 1rem;
+  padding: 1rem;
+  background: color-mix(in srgb, #e88a17 10%, var(--panel));
+  border-left: .3rem solid #e88a17;
+  border-radius: .4rem;
+}
+.spec-notice dl { margin-bottom: .65rem; }
+.spec-notice dt { color: var(--ink); }
+
+@media (max-width: 40rem) {
+  :is(.specs, .spec-notice) dl > div { grid-template-columns: minmax(0, 1fr); }
+  .specs .spec-group > dd { padding-left: .55rem; }
+}

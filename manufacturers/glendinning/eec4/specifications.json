@@ -1,0 +1,383 @@
+{
+  "identity": {
+    "manufacturer": "Glendinning Products, LLC",
+    "model": "EEC-4",
+    "productName": "Complete Controls EEC-4 Electronic Engine Controls",
+    "aliases": ["EEC4","EEC 4"],
+    "category": "Electronic propulsion control system",
+    "status": "published",
+    "scope": "System identified; shifter head, processor suffix and generation not identified. EEC-4 is not a unique helm head part number.",
+    "sourceIds": ["product","system","manual"],
+    "helmHead": "NA",
+    "variant": "NA"
+  },
+  "sources": {
+    "product": {
+      "publisher": "Glendinning Products, LLC",
+      "title": "Electronic Engine Controls",
+      "url": "https://www.glendinningprods.com/products/complete-controls/electronic-engine-controls/",
+      "section": "EEC 4 – Basic Control Operation; Models; EEC-4 Documentation",
+      "evidence": "Models table separates EEC-4 11235 variants from EEC-3 11230 variants.",
+      "accessed": "2026-12-21"
+    },
+    "system": {
+      "publisher": "Glendinning Products, LLC",
+      "title": "Complete Controls – EEC3 & EEC4",
+      "url": "https://www.glendinningprods.com/wp-content/uploads/2026/03/Glendinning-EEC3-EEC4-Spec-Sheet.pdf",
+      "section": "pp. 1–2, standard systems, style options and layout",
+      "evidence": "Names EEC4 single and twin systems and shows Genesys and ProGrade head options.",
+      "accessed": "2026-12-21"
+    },
+    "manual": {
+      "publisher": "Glendinning Marine Products, Inc.",
+      "title": "EEC4 Electronic Engine Controls Installation Manual",
+      "revision": "3.3, July 2006",
+      "url": "https://www.glendinningprods.com/wp-content/uploads/2017/09/EEC-4_-_Installation_Manual.v3.3.pdf",
+      "section": "Printed pp. 1–11 installation, 12–14 checkout, 17–19 Cummins example and pinouts, 20–23 drawings, 25–32 setup",
+      "evidence": "EEC4-specific installation reference linked by manufacturer; legacy configuration, not universal across engines or newer heads.",
+      "accessed": "2026-12-21"
+    },
+    "operator": {
+      "publisher": "Glendinning Marine Products, Inc.",
+      "title": "Complete Controls Operator’s Guide",
+      "revision": "v2 (file name)",
+      "url": "https://www.glendinningprods.com/wp-content/uploads/2017/09/Engine_Controls_-_Operators_Guide.v2.pdf",
+      "section": "Applicable systems",
+      "evidence": "Lists EEC-4 and is linked under EEC-4 Documentation.",
+      "accessed": "2026-12-21"
+    },
+    "processorImage": {
+      "publisher": "Glendinning Products, LLC",
+      "title": "EEC-4 Control Processor",
+      "url": "https://www.glendinningprods.com/wp-content/uploads/2018/01/EEC-4-Control-Processor-transparent.png",
+      "section": "Electronic Engine Controls product page",
+      "evidence": "Processor reference only, not the helm control.",
+      "accessed": "2026-12-21"
+    },
+    "proGrade": {
+      "publisher": "Glendinning Products, LLC",
+      "title": "CH2001 Top Mount Control Head",
+      "url": "https://www.glendinningprods.com/products/complete-controls/top-mount-control-heads/ch2001/",
+      "section": "CH2001 succession, ProGrade features and keypad configurations",
+      "evidence": "Identifies successor families and differences, not the installed variant.",
+      "accessed": "2026-12-21"
+    },
+    "template": {
+      "publisher": "Glendinning Products, LLC",
+      "title": "11419 Pro Grade CH – Mounting Template",
+      "revision": "DWG 11419 Rev B, 11419-TWIN-2B, 2018-04-19",
+      "url": "https://www.glendinningprods.com/wp-content/uploads/2026/09/11419-Mounting-Template.pdf",
+      "section": "Sheet 2 of 3, cutout and port information",
+      "evidence": "Twin ProGrade only. Marked DO NOT USE after 09/06/2026; historical reference, not an installation template.",
+      "accessed": "2026-12-21"
+    },
+    "genesys": {
+      "publisher": "Glendinning Products, LLC",
+      "title": "Complete Controls – Genesys Series (IP68) Top Mount Control Heads",
+      "revision": "Mar22 (file name)",
+      "url": "https://www.glendinningprods.com/wp-content/uploads/2022/03/Genesys-Complete-Controls-Spec-Sheet-Mar22.pdf",
+      "section": "p. 1 single black and twin chrome photos; p. 2 options, drawings and ordering codes",
+      "evidence": "Names 11420 configurations; style appears in EEC4 system sheet.",
+      "accessed": "2026-12-21"
+    },
+    "legacyDrawing": {
+      "publisher": "Glendinning Marine Products, Inc.",
+      "title": "Complete Controls Component Dimensions",
+      "revision": "EEC3D_V2.0",
+      "url": "https://www.glendinningprods.com/wp-content/uploads/2017/09/Engine_Controls_-_Component_Dimensions.v2.pdf",
+      "section": "First sheet, Control Head",
+      "evidence": "Linked in EEC-4 documentation but identifies 11413-XXXX head and EEC-3 processor. Neither establishes the actual shifter SKU.",
+      "accessed": "2026-12-21"
+    }
+  },
+  "views": {
+    "front": {
+      "status": "approved",
+      "caption": "EEC-4 processor · Helm head not shown",
+      "asset": "images/front.svg",
+      "sourceIds": ["processorImage","manual"],
+      "referenceUrl": "https://www.glendinningprods.com/wp-content/uploads/2018/01/EEC-4-Control-Processor-transparent.png",
+      "orientation": "EEC-4 control processor, square to the broad oval-cover face, bonding stud at upper right and harness edge on the right.",
+      "alt": "Glendinning EEC-4 control processor with an ivory housing, six-screw dark oval cover, four mounting bushings and right-hand connector shells.",
+      "creator": "Device library, original vector redraw",
+      "permission": "Original catalog illustration; reference photo not redistributed.",
+      "notes": "Processor only, not a helm control head. The photo and installation manual p. 20 show the same unlettered oval cover. The drawing supplies the straight-on proportions; the two station connectors overlap in this projection. No processor suffix, installation generation or helm head is assigned."
+    },
+    "left": {"status":"unverified","reason":"No selected head or matching side reference.","sourceIds":["manual","genesys"],"asset":"NA"},
+    "right": {"status":"unverified","reason":"Handle and trim configuration unknown.","sourceIds":["genesys","proGrade"],"asset":"NA"},
+    "top": {"status":"unverified","reason":"Keypad layout and lever count unknown.","sourceIds":["proGrade","manual"],"asset":"NA"},
+    "bottom": {
+      "status": "unverified",
+      "reason": "Legacy underside photo on p. 3 and ProGrade port drawing relate to different configurations.",
+      "sourceIds": ["manual","template"],
+      "asset": "NA"
+    },
+    "back": {"status":"unverified","reason":"No variant-matched rear reference.","sourceIds":["system"],"asset":"NA"},
+    "axonometric": {"status":"unverified","reason":"No confirmed variant or cleared orthogonal artwork.","sourceIds":["system","genesys"],"asset":"NA"}
+  },
+  "specifications": {
+    "system": {
+      "sourceIds": ["product","system","manual","operator"],
+      "configurations": ["Single engine","Twin engine"],
+      "components": "Factory-configured processor, dedicated engine and station harnesses, helm control and CAN terminators. System diagram identifies installer-supplied enable switch.",
+      "functions": [
+        "Combined throttle and shift per engine",
+        "Engine synchronization",
+        "Neutral start interlock",
+        "Warm mode",
+        "Adjustable high idle",
+        "Station lockout and transfer",
+        "Keypad dimming",
+        "Audible neutral indication",
+        "Alarms and diagnostics"
+      ],
+      "stationCount": {"max":6,"unit":"stations","conditions":"EEC4-specific limit overrides the general CH2001 page's unlimited-station statement."},
+      "accessories": ["Handheld remote","ProPilot joystick for drivetrain and thruster integration"],
+      "trollingValveControl": false,
+      "modelCandidates": [
+        {"partNumber":"11235","application":"EEC-4, no engine specified in table"},
+        {"partNumber":"11235-IV","application":"Twin Iveco"},
+        {"partNumber":"11235-L","application":"Twin Lugger/John Deere"},
+        {"partNumber":"11235-PC","application":"Twin Pleasure Craft"},
+        {"partNumber":"11235-ST","application":"Twin Steyr"},
+        {"partNumber":"11235-V2","application":"Twin Volvo"}
+      ],
+      "backup": "NA"
+    },
+    "headCandidates": {
+      "sourceIds": ["system","proGrade","genesys","legacyDrawing"],
+      "proGrade": {
+        "sourceIds": ["proGrade","template","system"],
+        "model": "CH2001 ProGrade",
+        "construction": "IP68, polished stainless steel body and handles, dual-channel Hall sensing, neutral and forward/reverse idle detents.",
+        "handles": ["Single","Dual"],
+        "keypads": [{"buttons":2,"type":"Basic"},{"buttons":4,"type":"Full with diagnostic lights"},{"buttons":6,"type":"Integrated trim"}],
+        "relatedVariant": "CH2001 ProGradeXD has a four-button stainless touch keypad. Both supersede CH2001 Classic; XD compatibility not established here.",
+        "historicalTwinExample": "11419-TWIN-2B drawing shows two CANbus ports, one capped programming port and two nylon 1/4-20 wing nuts for clamps. Expired drawing; obtain replacement before fitting."
+      },
+      "genesys": {
+        "sourceIds": ["genesys","system"],
+        "model": "Genesys 11420",
+        "construction": "IP68, stainless handles, dual-channel Hall sensing, forward idle, neutral and reverse idle detents. Black or chrome body.",
+        "inboardSingleU": {"black":"11420-SGIN-UB","chrome":"11420-SGIN-UC"},
+        "inboardTwin": {"black":"11420-TWIN-B","chrome":"11420-TWIN-C"},
+        "trimSingleU": {"black":"11420-SGTR-UB","chrome":"11420-SGTR-UC"},
+        "trimTwin": {"black":"11420-TWTR-B","chrome":"11420-TWTR-C"},
+        "scope": "Non-troll examples from the head ordering table, not confirmed EEC-4 packages. Verify trim and engine compatibility."
+      },
+      "legacy": {
+        "sourceIds": ["manual","legacyDrawing"],
+        "candidate": "11413-XXXX top mount appears on the linked component sheet. The EEC4 manual does not establish that part number for its drawing; keep dimensions separate."
+      }
+    },
+    "dimensions": {
+      "sourceIds": ["manual"],
+      "processorV33": {
+        "datum": "p. 20, label upright, harness edge on right, unconnected; manufacturer metric callouts retained with rounded inch labels.",
+        "overallWidth": {"value":200,"unit":"mm","original":"7.88 in (200 mm)"},
+        "overallHeight": {"value":324,"unit":"mm","original":"12.75 in (324 mm)"},
+        "overallDepth": {"value":88,"unit":"mm","original":"3.5 in (88 mm)"},
+        "bodyWidth": {"value":162,"unit":"mm","original":"6.38 in (162 mm)"},
+        "bodyDepth": {"value":75,"unit":"mm","original":"2.95 in (75 mm)"},
+        "horizontalMountCenters": {"value":181,"unit":"mm","original":"7.13 in (181 mm)"},
+        "verticalMountCenters": {"value":267,"unit":"mm","original":"10.5 in (267 mm)"},
+        "mass": "NA"
+      },
+      "unidentifiedTopMountV33": {
+        "datum": "p. 21 legacy twin-lever drawing only; neutral position above console and side-view travel envelope. Do not apply to Genesys or ProGrade.",
+        "widthAcrossHandles": {"value":146.6,"unit":"mm","original":"5.8 in (146.6 mm)"},
+        "baseWidth": {"value":107.9,"unit":"mm","original":"4.25 in (107.9 mm)"},
+        "baseForeAft": {"value":146.6,"unit":"mm","original":"5.8 in (146.6 mm)"},
+        "heightAbovePanel": {"value":173.9,"unit":"mm","original":"6.85 in (173.9 mm)"},
+        "leverSweepForeAft": {"value":261.8,"unit":"mm","original":"10.31 in (261.8 mm)"},
+        "mountingStuds": {"count":2,"designation":"1/4 in","length":{"value":53.975,"unit":"mm","original":"2.125 in"}}
+      },
+      "head": "NA"
+    },
+    "mountingV33": {
+      "sourceIds": ["manual"],
+      "processor": "Accessible engine compartment wall, deck or overhead. Keep plugs from facing up. Avoid spray, saltwater, exhaust and excessive heat.",
+      "maximumAmbient": {"value":70,"unit":"°C","original":"70 °C (158 °F)","conditions":"Processor only"},
+      "plugSideClearance": {"min":152.4,"unit":"mm","original":"6 in minimum; also approximately 15 cm"},
+      "fasteners": {
+        "count": 4,
+        "designation": "1/4 in (manual also says 7 mm), machine bolts with lockwashers or locknuts, or lag screws",
+        "lagLength": {"min":25.4,"unit":"mm","original":"1 in (25 mm)"}
+      },
+      "head": "Console clamps and supplied wing nuts. Allow full travel, drain standing water; legacy head is not submersible.",
+      "legacyCutoutClaims": [
+        {"value":76.2,"unit":"mm","original":"3 in diameter","conditions":"p. 6 instruction"},
+        {
+          "value": 82.55,
+          "unit": "mm",
+          "original": "3.25 in",
+          "conditions": "p. 23 template callout; verify contour and datum. Neither claim is drilling authorization."
+        }
+      ]
+    },
+    "power": {
+      "sourceIds": ["manual","system"],
+      "familySupplyDc": {
+        "min": 12,
+        "max": 24,
+        "unit": "V",
+        "original": "Dual battery input (12V–24V DC)",
+        "conditions": "EEC3/EEC4 sheet, not verified operating limits for a specific processor."
+      },
+      "legacyV33": {
+        "sourceIds": ["manual"],
+        "nominalPerSourceDc": {"value":12,"unit":"V"},
+        "recommendedSourceCount": 2,
+        "wiring": "Independent, not paralleled. Red positives from batteries or battery side of disconnects. One yellow negative to one source; common negatives elsewhere, bonded. Single source possible but cranking dips can interrupt control.",
+        "protectionPerPositive": {"value":10,"unit":"A","conditions":"Fuse or breaker at source; §1.6 specifies breaker as close as possible."},
+        "protectionDistance": {"max":177.8,"unit":"mm","original":"7 in","conditions":"Manual p. 10 ABYC note"},
+        "bond": "Green #12 AWG to vessel bond strip from 1/4 in stud at upper right on connection side."
+      },
+      "operatingLimits": "NA"
+    },
+    "processorPortsV33": {
+      "sourceIds": ["manual"],
+      "scope": "Twin-engine voltage-throttle example, pp. 17–20. Seven sockets plus bonding stud. Arrays follow numbered cavities starting at 1; see processor illustration p. 19 for orientation.",
+      "socketCount": 7,
+      "dcPower": {"pinCount":4,"pins":["Battery 1 +","Battery 2 +","Battery 1 ground","Optional battery 2 ground"]},
+      "portGear": {
+        "type": "Deutsch gray",
+        "pinCount": 12,
+        "pins": [
+          "Ahead +",
+          "Astern +",
+          "Start interlock 1",
+          "Ignition/enable input",
+          "Enable switch power",
+          "Spare common",
+          "Spare normally open",
+          "Unused",
+          "Ignition output",
+          "Start interlock 2",
+          "Astern −",
+          "Ahead −"
+        ]
+      },
+      "starboardGear": {
+        "type": "Deutsch gray",
+        "pinCount": 12,
+        "pins": [
+          "Ahead +",
+          "Astern +",
+          "Start interlock 1",
+          "Ignition/enable input",
+          "Enable switch power",
+          "Unused",
+          "Unused",
+          "Unused",
+          "Ignition output",
+          "Start interlock 2",
+          "Astern −",
+          "Ahead −"
+        ]
+      },
+      "portThrottle": {
+        "type": "Deutsch black",
+        "pinCount": 8,
+        "pins": ["Unused","Reference +","Reference −","Voltage output","Unused","Unused","Unused","Chassis ground"]
+      },
+      "starboardThrottle": {
+        "type": "Deutsch black",
+        "pinCount": 8,
+        "pins": ["Unused","Reference +","Reference −","Voltage output","Unused","Unused","Unused","Chassis ground"]
+      },
+      "stationA": {"function":"CAN station cable or terminator"},
+      "stationB": {"function":"CAN station cable or terminator"},
+      "bond": {"function":"Vessel bonding stud"},
+      "cumminsExample": {
+        "scope": "QSB/QSC diagram and Cummins harness example only",
+        "powerHarness": {"value":9144,"unit":"mm","original":"30 ft (9 m)"},
+        "engineHarnessPerEngine": {"value":6096,"unit":"mm","original":"20 ft (6 m)"},
+        "engineEnds": "Packard 3-position throttle, Deutsch 2-position start interlock, Deutsch 4-position start enable and jumper receptacle, forward and reverse solenoid plugs (DIN illustrated, Metripack optional)."
+      },
+      "limits": "NA"
+    },
+    "stationNetworkV33": {
+      "sourceIds": ["manual"],
+      "protocol": "System CANbus. Two interchangeable station connections under each illustrated head. Chain heads and processor in line; terminate both ends and leave no empty sockets. Incorrect termination can cause erratic response.",
+      "stationIds": "Distinct software ID for each station; basic kit configured as 1, second station as 2. Configure further stations individually.",
+      "cableLengths": [
+        {"value":6096,"unit":"mm","original":"20 ft"},
+        {"value":9144,"unit":"mm","original":"30 ft"},
+        {"value":12192,"unit":"mm","original":"40 ft"},
+        {"value":18288,"unit":"mm","original":"60 ft"}
+      ],
+      "coupling": "Align and hand-tighten only; avoid sharp edges. Do not cut or splice. Replace damaged cables.",
+      "nutTurns": {"min":6,"max":7,"unit":"turns"},
+      "gapClaims": [{"max":2,"unit":"mm","conditions":"p. 7 text"},{"max":1.5875,"unit":"mm","original":"1/16 in","conditions":"p. 7 diagram"}]
+    },
+    "configurationV33": {
+      "sourceIds": ["manual"],
+      "throttleDelayAfterEngagement": {"min":0,"max":2.5,"step":0.5,"default":1,"unit":"s"},
+      "gearDelayBeforeNeutral": {"min":0,"max":2.5,"step":0.5,"default":0,"unit":"s"},
+      "startup": "Normal RUN or WARM with gear locked in neutral. Verify actual setting before operation.",
+      "transfer": "Underway default: receiving handles neutral or same gear at same or lower speed. Alternative neutral-only transfer.",
+      "commissioning": "Perform manufacturer installation checks, operational tests and sea trials, pp. 11–14."
+    },
+    "environment": "NA",
+    "service": "NA"
+  },
+  "gaps": [
+    {
+      "field": "identity.variant",
+      "status": "unverified",
+      "reason": "Request processor label and suffix, head underside part number, keypad and lever photos, engine/gear type, firmware and supply voltage. No unique head, kit or generation established.",
+      "sourceIds": ["product","system","manual","proGrade","genesys"]
+    },
+    {
+      "field": "specifications.dimensions.head",
+      "status": "unverified",
+      "reason": "Obtain current variant drawing for complete installed and connected envelope, under-panel clearance, panel thickness, exact cutout, seal, mounting pattern and torque. Legacy instructions and template differ; 11419 Rev B is expired.",
+      "sourceIds": ["manual","template","legacyDrawing"]
+    },
+    {
+      "field": "specifications.power.operatingLimits",
+      "status": "unverified",
+      "reason": "Do not extend the 12 V manual to 24 V without processor-specific confirmation. Verify DC connector: Cummins harness p. 18 says black, processor p. 19 says gray. Confirm station nut gap; metric and inch limits differ.",
+      "sourceIds": ["manual","system"]
+    },
+    {
+      "field": "specifications.system.backup",
+      "status": "unverified",
+      "reason": "Product page mentions optional EEC-4 gear/throttle backup, but system sheet assigns automatic backup packages to EEC3. Do not claim automatic backup for EEC4.",
+      "sourceIds": ["product","system"]
+    },
+    {
+      "field": "specifications.configurationV33.startup",
+      "status": "unverified",
+      "reason": "p. 30 table calls RUN default, but graphic places default next to WARM; inspect commissioned setting.",
+      "sourceIds": ["manual"]
+    },
+    {
+      "field": "specifications.processorPortsV33.limits",
+      "status": "notPublished",
+      "reason": "No complete current and power profile, driver ratings, trip curves, voltage drop, mating shell codes, bus speed, isolation, termination resistance or native NMEA 2000 support established in checked EEC4 documents.",
+      "sourceIds": ["manual","system"],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.environment",
+      "status": "notPublished",
+      "reason": "Mass, processor IP rating, storage range, lower operating temperature, humidity, vibration, salt testing, certification IDs and modern head immersion conditions not given in checked system references.",
+      "sourceIds": ["manual","system","genesys","proGrade"],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.service",
+      "status": "unverified",
+      "reason": "Confirm production status, firmware dependencies, required harness kit, parts, service schedule and warranty for selected unit.",
+      "sourceIds": ["product","manual","operator"]
+    },
+    {
+      "field": "identity.helmHead",
+      "status": "unverified",
+      "reason": "The front illustration identifies the processor only. A helm illustration requires the exact head code and a matching photograph of the levers and keypad.",
+      "sourceIds": ["system","genesys","proGrade"]
+    }
+  ]
+}

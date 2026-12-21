@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 120" width="1000" height="600" role="img" aria-labelledby="c1-title">
+  <title id="c1-title">CZone Control 1 with latched clear cover, sixteen circuit indicators and downward-facing connectors</title>
+  <defs>
+    <linearGradient id="c1-base" x2=".25" y2="1">
+      <stop stop-color="#48484d"/><stop offset=".25" stop-color="#18191d"/><stop offset=".85" stop-color="#101114"/><stop offset="1" stop-color="#373638"/>
+    </linearGradient>
+    <linearGradient id="c1-lid" x2=".23" y2="1">
+      <stop stop-color="#b9bdc9"/><stop offset=".03" stop-color="#76798a"/><stop offset=".24" stop-color="#434856"/>
+      <stop offset=".58" stop-color="#33384a"/><stop offset=".81" stop-color="#4e5262"/><stop offset=".98" stop-color="#383a46"/><stop offset="1" stop-color="#747681"/>
+    </linearGradient>
+    <linearGradient id="c1-shoulder">
+      <stop stop-color="#d5d6df"/><stop offset=".06" stop-color="#8f93a6"/><stop offset=".17" stop-color="#737789"/>
+      <stop offset=".22" stop-color="#c5c6d0"/><stop offset=".31" stop-color="#a7a8b2"/><stop offset=".61" stop-color="#737684"/>
+      <stop offset=".73" stop-color="#a9aab4"/><stop offset=".78" stop-color="#777b8a"/><stop offset="1" stop-color="#808899" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="c1-rim" x2="0" y2="1">
+      <stop stop-color="#eff2ff"/><stop offset=".08" stop-color="#979ab4"/><stop offset=".27" stop-color="#545e80"/>
+      <stop offset=".5" stop-color="#c4c8dd"/><stop offset=".76" stop-color="#6b7597"/><stop offset=".95" stop-color="#8c9dc5"/><stop offset="1" stop-color="#e2e4f4"/>
+    </linearGradient>
+    <linearGradient id="c1-frost" x2="1" y2=".38">
+      <stop stop-color="#838da4" stop-opacity=".45"/><stop offset=".21" stop-color="#f2f3fb" stop-opacity=".15"/>
+      <stop offset=".44" stop-color="#8b8fa8" stop-opacity=".18"/><stop offset=".64" stop-color="#b1b6ce" stop-opacity=".34"/>
+      <stop offset=".89" stop-color="#828ba7" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity=".29"/>
+    </linearGradient>
+    <linearGradient id="c1-pane" x2=".65" y2="1">
+      <stop stop-color="#272a37"/><stop offset=".42" stop-color="#171923"/><stop offset=".65" stop-color="#222532"/><stop offset="1" stop-color="#12151c"/>
+    </linearGradient>
+    <linearGradient id="c1-latch">
+      <stop stop-color="#0c0d10"/><stop offset=".1" stop-color="#4e5055"/><stop offset=".43" stop-color="#222325"/>
+      <stop offset=".52" stop-color="#55565a"/><stop offset=".64" stop-color="#292a2d"/><stop offset=".87" stop-color="#49494b"/><stop offset="1" stop-color="#17171a"/>
+    </linearGradient>
+    <linearGradient id="c1-plug">
+      <stop stop-color="#7c7772"/><stop offset=".09" stop-color="#e1dfdb"/><stop offset=".24" stop-color="#b3aca5"/><stop offset=".69" stop-color="#d7d4ce"/><stop offset=".94" stop-color="#a19c98"/><stop offset="1" stop-color="#625e5a"/>
+    </linearGradient>
+    <linearGradient id="c1-steel" x2="1" y2=".4">
+      <stop stop-color="#5a5753"/><stop offset=".22" stop-color="#e9e5db"/><stop offset=".46" stop-color="#989590"/><stop offset=".8" stop-color="#f5f2ed"/><stop offset="1" stop-color="#4c4641"/>
+    </linearGradient>
+    <radialGradient id="c1-dimple" cx=".37" cy=".3" r=".7">
+      <stop stop-color="#242734"/><stop offset=".94" stop-color="#2e3141"/><stop offset="1" stop-color="#4f5465"/>
+    </radialGradient>
+    <radialGradient id="c1-glint">
+      <stop stop-color="#ddddea" stop-opacity=".31"/><stop offset="1" stop-color="#d4d7ef" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="c1-led" cx=".3" cy=".28" r=".75">
+      <stop stop-color="#717689"/><stop offset=".42" stop-color="#343b4c"/><stop offset="1" stop-color="#202330"/>
+    </radialGradient>
+    <g id="c1-ear">
+      <path fill="url(#c1-base)" d="M0 498H70V543H56Q52 543 51 554C49 578 17 578 15 555Q15 543 6 543L2 538Z"/>
+      <circle cx="33" cy="554" r="16" fill="#101114" stroke="#666467" stroke-width="1.4"/>
+      <circle cx="33" cy="554" r="11" fill="url(#c1-steel)"/>
+      <path transform="translate(33 554) rotate(22)" fill="#363536" d="M-2-8H2V-2H8V2H2V8H-2V2H-8V-2H-2Z"/>
+    </g>
+    <g id="c1-side">
+      <path fill="url(#c1-shoulder)" d="M3 185L7 32Q8 3 36 3H131V531H20Q5 529 5 523L2 351L9 346H133V191H12Z"/>
+      <path fill="none" stroke="#e9e8ef" stroke-opacity=".65" stroke-width="3" d="M21 186L24 34Q25 13 46 13H150M21 350L23 526H78"/>
+      <path fill="none" stroke="#505668" stroke-width="2" d="M35 187L38 34Q39 23 53 20H88L96 13M36 350L39 527H93M91 20V184M91 351V524"/>
+      <path fill="none" stroke="#cacddd" stroke-width="2" d="M43 185V33Q44 23 54 23H80M43 352V523"/>
+      <path d="M4 192L121 190Q131 190 131 202V337Q130 345 122 345L5 342Z" fill="#181a22" stroke="#b2b6cb" stroke-width="4"/>
+      <path d="M5 201Q5 196 15 196H113Q124 197 124 204V334Q124 340 114 340H15Q5 340 5 334Z" fill="url(#c1-latch)" stroke="#07080b" stroke-width="2"/>
+    </g>
+    <g id="c1-grip">
+      <rect x="10" y="199" width="35" height="137" rx="10" fill="#404145" stroke="#171819" stroke-width="2"/>
+      <path d="M19 207V327M33 207V327" stroke="#67676b" stroke-width="10" stroke-linecap="round"/>
+      <path d="M18 206V326M32 206V326" stroke="#0b0c0e" stroke-width="9" stroke-linecap="round"/>
+      <path d="M20 209V324M34 209V324M47 206V329M87 201V335" stroke="#858586" stroke-width="1.8" opacity=".7"/>
+    </g>
+    <g id="c1-mark" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M139 0H44A42 42 0 0 0 44 84H139M205 0H300A42 42 0 0 1 300 84H205" stroke-width="4"/>
+      <path d="M67 22H46C20 22 20 62 46 62H67M79 22H122Q136 23 129 33L83 48Q73 51 80 62H195Q202 62 202 55V33L256 62H306M145 62V33Q145 22 155 22H194L256 55V22H306M256 42H295" stroke-width="12"/>
+    </g>
+    <g id="c1-lens">
+      <circle r="5" fill="#141720"/><circle r="4.2" fill="url(#c1-led)"/>
+      <path d="M-2-2L1-3" stroke="#bec5d2" stroke-opacity=".38"/>
+    </g>
+    <g id="c1-channel">
+      <use xlink:href="#c1-lens" y="66"/>
+      <path d="M-17 93V192" stroke="#383b45" stroke-width="1"/>
+      <path d="M-6 104H6" stroke="#b6b8c1" stroke-width="1.5"/>
+    </g>
+    <g id="c1-four">
+      <use xlink:href="#c1-channel"/><use xlink:href="#c1-channel" x="35.7"/>
+      <use xlink:href="#c1-channel" x="71.4"/><use xlink:href="#c1-channel" x="107.1"/>
+    </g>
+    <g id="c1-mold">
+      <circle r="21" fill="url(#c1-dimple)" stroke="#7a8299" stroke-width="1.5"/>
+      <path d="M-20 4A20.5 20.5 0 0 1 11-18" fill="none" stroke="#d6d8e3" stroke-width=".9"/>
+    </g>
+    <g id="c1-row">
+      <use xlink:href="#c1-mold" x="211"/><use xlink:href="#c1-mold" x="352"/><use xlink:href="#c1-mold" x="500"/>
+      <use xlink:href="#c1-mold" x="648"/><use xlink:href="#c1-mold" x="789"/>
+    </g>
+    <g id="c1-lines">
+      <path d="M0 0H130M0 17H124M0 34H130M0 51H127" stroke-width="4" opacity=".29"/>
+      <path d="M0 0H130M0 17H124M0 34H130M0 51H127" stroke-width="10" opacity=".09"/>
+    </g>
+  </defs>
+  <!-- Square to the installed cover; width:height follows Fig. 13, 339:194. -->
+  <g transform="translate(8 7.351) scale(.184)" font-family="Arial, Helvetica, sans-serif">
+    <rect x="4" y="13" width="992" height="530" rx="24" fill="url(#c1-base)"/>
+    <use xlink:href="#c1-ear"/><use xlink:href="#c1-ear" transform="translate(1000 0) scale(-1 1)"/>
+    <path fill="#16171b" d="M47 516H950V545H47Z"/>
+    <g fill="url(#c1-plug)" stroke="#625e5a" stroke-width="2">
+      <path d="M203 520H281V559H203Z"/><path d="M407 520H524V547H407Z"/><path d="M658 520H769V547H658Z"/>
+    </g>
+    <path d="M209 535V558M278 535V558M416 535V547M516 535V547M667 535V547M760 535V547" stroke="#fff" stroke-width="3" opacity=".6"/>
+    <path d="M208 536V558M232 536V558M253 536V558M412 535V547M519 535V547M674 535V547M753 535V547" stroke="#7b7773" stroke-width="2"/>
+    <path d="M2 186L6 36Q7 0 43 0H957Q993 0 994 36L998 186L870 190V345L998 349L995 524Q995 536 983 536H17Q5 536 5 524L2 349L130 345V190Z" fill="url(#c1-lid)"/>
+    <path d="M8 183L11 36Q11 6 46 6H954Q989 6 989 36L992 183M8 350L11 523Q11 531 19 531H981Q988 531 989 523L992 350" fill="none" stroke="url(#c1-rim)" stroke-width="7"/>
+    <!-- Low-contrast printing and terminal hardware seen through the frosted skirt. -->
+    <g opacity=".52">
+      <use xlink:href="#c1-mold" x="69" y="41"/><use xlink:href="#c1-mold" x="931" y="41"/>
+      <circle cx="109" cy="283" r="39" fill="url(#c1-glint)"/>
+      <circle cx="849" cy="497" r="47" fill="url(#c1-glint)"/>
+      <circle cx="849" cy="497" r="27" fill="url(#c1-steel)" opacity=".46"/>
+      <path d="M150 373H909V467H792V517H150Z" fill="#15161d"/>
+      <use xlink:href="#c1-lines" transform="translate(169 405) scale(.88 1.25)" stroke="#c9c9d2"/>
+      <use xlink:href="#c1-lines" transform="translate(311 414) scale(1.15 1.35)" stroke="#aaaab4"/>
+    </g>
+    <path d="M312 389H474" stroke="#ff9161" stroke-width="29" opacity=".24"/>
+    <rect x="311" y="379" width="160" height="19" rx="5" fill="#ec7142"/>
+    <path d="M317 385H467" stroke="#ffad71" stroke-width="6" opacity=".5"/>
+    <path d="M485 378H903V435H782V488H485Z" fill="#dadbe7" stroke="#e2e2ee" stroke-width="10" stroke-opacity=".28" stroke-linejoin="round"/>
+    <g stroke="#77778a" opacity=".64">
+      <use xlink:href="#c1-lines" transform="translate(495 397) scale(1 1.43)"/>
+      <use xlink:href="#c1-lines" transform="translate(643 397) scale(.99 1.43)"/>
+      <path d="M793 397H880M793 415H887" stroke-width="6" opacity=".44"/>
+    </g>
+    <path d="M205 509H272M420 509H505M670 509H742M825 452H874" fill="none" stroke="#c8c9d5" stroke-width="11" opacity=".26"/>
+    <g opacity=".33"><use xlink:href="#c1-row" y="361"/><use xlink:href="#c1-row" y="498"/></g>
+    <rect x="133" y="7" width="734" height="519" rx="8" fill="url(#c1-frost)"/>
+    <use xlink:href="#c1-side"/><use xlink:href="#c1-side" transform="translate(1000 0) scale(-1 1)"/>
+    <use xlink:href="#c1-grip"/><use xlink:href="#c1-grip" x="887"/>
+    <path d="M6 186L126 184Q137 184 137 196V340Q137 352 127 352L5 350M994 186L874 184Q863 184 863 196V340Q863 352 873 352L995 350" fill="none" stroke="#ebecfb" stroke-opacity=".56" stroke-width="3"/>
+    <!-- Recessed optical window, status legend and sample circuit strip. -->
+    <rect x="160" y="15" width="680" height="330" rx="24" fill="#34384a" stroke="#5f657e" stroke-width="6"/>
+    <rect x="163" y="16" width="674" height="325" rx="22" fill="url(#c1-pane)" stroke="url(#c1-rim)" stroke-width="6"/>
+    <rect x="168" y="21" width="664" height="314" rx="17" fill="none" stroke="#e6e7fb" stroke-width="1.8" opacity=".65"/>
+    <path d="M173 40H818Q826 40 826 48V200H173Z" fill="#161820"/>
+    <rect x="173" y="82" width="587" height="113" rx="6" fill="url(#c1-pane)" stroke="#454650" stroke-width="1.5"/>
+    <g fill="#dcdee5" text-anchor="middle" font-size="12.8">
+      <use xlink:href="#c1-four" x="198"/><use xlink:href="#c1-four" x="340.8"/>
+      <use xlink:href="#c1-four" x="483.6"/><use xlink:href="#c1-four" x="626.4"/>
+      <g transform="translate(198 54)">
+        <text>1</text><text x="35.7">2</text><text x="71.4">3</text><text x="107.1">4</text>
+        <text x="142.8">5</text><text x="178.5">6</text><text x="214.2">7</text><text x="249.9">8</text>
+        <text x="285.6">9</text><text x="321.3">10</text><text x="357">11</text><text x="392.7">12</text>
+        <text x="428.4">13</text><text x="464.1">14</text><text x="499.8">15</text><text x="535.5">16</text>
+      </g>
+      <g transform="translate(194 151) rotate(-90)" font-size="10.5" letter-spacing=".35">
+        <text>BILGE PUMP</text><text y="12">AFT</text><text y="35.7">BILGE PUMP</text><text y="47.7">FWD</text>
+        <text y="71.4">WATER</text><text y="83.4">PUMP</text><text y="107.1">ENGINE ROOM</text><text y="119.1">FAN</text>
+        <text y="142.8">NAVIGATION</text><text y="154.8">LIGHTS</text><text y="178.5">ANCHOR</text><text y="190.5">LIGHT</text>
+        <text y="214.2">SALOON LTS</text><text y="226.2">PORT</text><text y="249.9">SALOON LTS</text><text y="261.9">STBD</text>
+        <text y="285.6">GALLEY</text><text y="297.6">LIGHTS</text><text y="321.3">COCKPIT</text><text y="333.3">LIGHT</text>
+        <text y="357">STEP</text><text y="369">LIGHTS</text><text y="392.7">HEAD</text><text y="404.7">LIGHT</text>
+        <text y="428.4">CABIN</text><text y="440.4">LIGHTS</text><text y="464.1">NIGHT</text><text y="476.1">LIGHTS</text>
+        <text y="499.8">CABIN CTSY</text><text y="511.8">LIGHTS</text><text y="535.5">CKPT CTSY</text><text y="547.5">LIGHTS</text>
+      </g>
+      <use xlink:href="#c1-mark" color="#f7f8fc" transform="translate(771 42) scale(.154)"/>
+      <g font-size="9.3">
+        <text x="796" y="68">CONTROL 1</text><text x="800" y="87">POWER</text>
+        <text x="800" y="145">NETWORK</text><text x="800" y="157">STATUS</text>
+      </g>
+      <use xlink:href="#c1-lens" x="770" y="99"/><use xlink:href="#c1-lens" x="770" y="164"/>
+      <rect x="766" y="115" width="59" height="11" rx="5" fill="#e5e5e6"/>
+      <g font-size="6.7">
+        <text x="800" y="98">Green - Available</text><text x="800" y="107">Red - Low Volts</text>
+        <text x="796" y="123" fill="#202129" font-weight="bold">www.czone.net</text>
+        <text x="800" y="171">Green - Power</text><text x="800" y="181">Red Flash - Traffic</text>
+      </g>
+    </g>
+    <path d="M168 201H832V313Q832 336 807 336H193Q168 336 168 313Z" fill="url(#c1-lid)"/>
+    <path d="M169 201H831" stroke="#787f99" stroke-width="3"/>
+    <path d="M169 204H831" stroke="#d4d9f1" opacity=".58"/>
+    <rect x="170" y="205" width="660" height="127" rx="19" fill="url(#c1-frost)"/>
+    <ellipse cx="455" cy="265" rx="177" ry="53" fill="url(#c1-glint)"/>
+    <use xlink:href="#c1-row" y="229"/><use xlink:href="#c1-row" y="308"/>
+    <path d="M170 42Q170 22 190 22H499L364 198H170Z" fill="#d1d8f1" opacity=".04"/>
+    <use xlink:href="#c1-mark" color="#33384a" opacity=".29" transform="translate(330 399)"/>
+    <use xlink:href="#c1-mark" color="#f9f9ff" opacity=".42" transform="translate(328 397)"/>
+    <use xlink:href="#c1-mark" color="#77798b" opacity=".45" transform="translate(329 398)"/>
+    <path d="M40 532H961" stroke="#e8e9f2" stroke-width="3"/>
+  </g>
+</svg>

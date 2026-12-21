@@ -1,0 +1,20 @@
+{
+  "manufacturer": "Fusion (Garmin)",
+  "model": "MS-RA770",
+  "profile": "fusion-ms-ra770",
+  "description": "Apollo touchscreen marine stereo with four audio zones and two internally amplified zones.",
+  "functions": [
+    "Stereo",
+    "Audio streaming",
+    "Digital signal processing"
+  ],
+  "protocols": [
+    "NMEA 2000",
+    "Fusion PartyBus",
+    "Ethernet",
+    "Wi-Fi",
+    "Bluetooth",
+    "ANT"
+  ],
+  "simulatedPGNs": []
+}

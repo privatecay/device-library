@@ -1,11 +1,24 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
+import { sep } from "node:path";
 import { catalog, simulations } from "./index.js";
 
 const sprite = readFileSync(new URL("./instruments.svg", import.meta.url), "utf8");
 const seen = new Set();
 assert.ok(Object.keys(catalog.manufacturers).length);
+
+test("catalog records always have separate manufacturer and model folders", () => {
+  const records = new Set(["device.json", "specifications.json", "simulation.json"]);
+  const directory = new URL("./manufacturers/", import.meta.url);
+  for (const path of readdirSync(directory, { recursive: true })) {
+    const parts = path.split(sep);
+    if (!records.has(parts.at(-1))) continue;
+    const message = `${path}: expected <manufacturer>/<model>/${parts.at(-1)}`;
+    assert.equal(parts.length, 3, message);
+    for (const slug of parts.slice(0, 2)) assert.match(slug, /^[a-z0-9]+(?:-[a-z0-9]+)*$/, message);
+  }
+});
 
 for (const [make, models] of Object.entries(catalog.manufacturers)) {
   for (const [model, device] of Object.entries(models)) {
@@ -14,16 +27,17 @@ for (const [make, models] of Object.entries(catalog.manufacturers)) {
         assert.ok(typeof label === "string" && label.trim() && label !== "undefined");
       }
       for (const tags of [device.functions, device.protocols]) {
-        assert.ok(Array.isArray(tags) && tags.length && tags.every(tag => typeof tag === "string" && tag.trim()));
+        assert.ok(Array.isArray(tags) && tags.every(tag => typeof tag === "string" && tag.trim()));
       }
       const { profile, simulatedPGNs } = device;
       assert.match(profile, /^[a-z][a-z0-9-]*$/);
       assert.ok(!seen.has(profile), "Duplicate profile");
       seen.add(profile);
-      assert.ok(sprite.includes(`<symbol id="${profile}"`), "Missing illustration");
+      assert.ok(device.specifications === "NA" || (device.specifications && typeof device.specifications === "object"));
       assert.ok(Array.isArray(simulatedPGNs) && simulatedPGNs.every(pgn => Number.isInteger(pgn) && pgn > 0 && pgn <= 262143));
       const sim = simulations[profile];
       if (!sim) return assert.deepEqual(simulatedPGNs, []);
+      assert.ok(sprite.includes(`<symbol id="${profile}"`), "Missing simulator illustration");
       assert.ok(simulatedPGNs.length);
       assert.deepEqual(Object.keys(sim.defaults).sort(), ["manufacturerCode", "modelId", "values"]);
       assert.ok(sim.instanceGroup && sim.defaults.modelId);

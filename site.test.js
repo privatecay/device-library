@@ -1,0 +1,130 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
+import { cpSync, existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import { tmpdir } from "node:os";
+import { catalog } from "./index.js";
+import { matches, matchesPgn, selection } from "./site/shared.js";
+import { deviceMessages, pgnDirectory } from "./site/pgns.js";
+
+test("search is insensitive to punctuation and combines facets with keyword and PGN matches", () => {
+  const device = {
+    keywords: "Fusion Apollo MS-RA770 010-01905-00 NMEA 2000", manufacturer: "Fusion (Garmin)",
+    category: "Audio", voltages: ["12 V DC"], protocols: ["NMEA 2000", "Ethernet"],
+  };
+  assert.ok(matches(device, "ra770 fusion", { category: ["Audio", "Navigation"], protocols: ["Ethernet"] }));
+  assert.ok(matches(device, "0100190500", { voltages: ["12 V DC"] }));
+  assert.ok(!matches(device, "MS-RA770", { voltages: ["24 V DC"] }));
+  assert.ok(!matches(device, "Apollo", { manufacturer: ["Airmar"] }));
+  assert.ok(matches({ keywords: "PGN 127508" }, "127508", {}));
+});
+
+test("comparison URLs preserve order, discard unknown devices and allow up to four", () => {
+  const items = ["a", "b", "c", "d", "e"].map(id => ({ id }));
+  assert.deepEqual(selection(["b", "b", "invalid", "c", "a", "e", "d"], items), ["b", "c", "a", "e"]);
+});
+
+test("PGN roles are per device, including field-level support and published rates", () => {
+  const messages = deviceMessages(catalog.manufacturers.CZone["Control 1"]);
+  assert.deepEqual(messages.find(m => m.number === 127508), { number: 127508, roles: ["tx"], notes: ["Battery voltage"] });
+  assert.deepEqual(messages.find(m => m.number === 127501).roles, ["sim"]);
+  const compass = deviceMessages(catalog.manufacturers.Simrad["Precision-9 Compass"]);
+  assert.deepEqual(compass[0], { number: 127250, roles: ["tx"], notes: ["Magnetic vessel heading · 20 Hz"] });
+  const display = deviceMessages(catalog.manufacturers.Simrad["NSX 3012UW"]);
+  assert.deepEqual(display.filter(m => m.number === 127250).map(m => m.roles.sort()), [["rx", "tx"]]);
+  const entry = { keywords: "pgn127508batterystatus", devices: [
+    { name: "smartshunt", roles: ["sim"] }, { name: "czone", roles: ["tx"] },
+  ] };
+  assert.ok(matchesPgn(entry, ["smartshunt", "battery"], "sim"));
+  assert.ok(!matchesPgn(entry, ["smartshunt"], "tx"));
+  assert.ok(matchesPgn(entry, ["127508"], "linked"));
+  assert.ok(!matchesPgn({ ...entry, devices: [] }, [], "linked"));
+});
+
+test("directory groups actual variants and keeps catalog-only numbers without guessing a definition", () => {
+  const messages = deviceMessages({
+    specifications: { network: { supportedPgns: [131071, 131071, "NA", -1, 0, 262144], receivePgns: "NA" } },
+  });
+  assert.deepEqual(messages, [{ number: 131071, roles: ["native"], notes: [] }]);
+  const entries = pgnDirectory([{ messages }]);
+  const unknown = entries.find(e => e.number === 131071);
+  assert.equal(unknown.variants.length, 0);
+  assert.equal(unknown.devices.length, 1);
+  assert.equal(entries.find(e => e.number === 126208).variants.length, 7);
+  assert.equal(entries.find(e => e.number === 59392).variants.length, 1);
+  assert.ok(!entries.some(e => e.number === 61440));
+});
+
+test("static site builds from the library, resolves under a Pages subpath and excludes private files", t => {
+  // Exercise the real build without replacing a developer's running preview.
+  const dir = mkdtempSync(join(tmpdir(), "device-site-"));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  for (const name of ["site", "index.js", "package.json", "instruments.svg", "scripts/build-site.js", "manufacturers"]) {
+    cpSync(new URL(name, import.meta.url), join(dir, name), {
+      recursive: true, filter: path => !path.endsWith(".local.json"),
+    });
+  }
+  writeFileSync(join(dir, "manufacturers/epoch/dp12300h/quote.local.json"), '{"privatePrice": 123}');
+  execFileSync(process.execPath, ["scripts/build-site.js"], { cwd: dir });
+  const output = join(dir, "dist");
+  const files = readdirSync(output, { recursive: true });
+  const devices = Object.values(catalog.manufacturers).flatMap(Object.values);
+  const pgns = pgnDirectory(devices.map(device => ({ messages: deviceMessages(device) })));
+  assert.equal(files.filter(path => path.endsWith(".html")).length, devices.length + pgns.length + 3);
+  const directory = readFileSync(join(output, "pgns/index.html"), "utf8");
+  assert.match(directory, /END OF TERMS AND CONDITIONS/);
+  for (const { number, name, variants } of pgns) {
+    assert.ok(directory.includes(`href="${number}/"`));
+    const detail = readFileSync(join(output, `pgns/${number}/index.html`), "utf8");
+    assert.ok(detail.includes(`<h1>PGN ${number} · ${name.replaceAll("&", "&amp;")}`), number);
+    assert.equal(detail.match(/<table>/g)?.length ?? 0, variants.length);
+  }
+  assert.ok(!files.some(path => path.includes(".local.") || path.endsWith("specifications.json")));
+  const home = readFileSync(join(output, "index.html"), "utf8");
+  assert.ok(home.includes('href="./pgns/"'));
+  const index = JSON.parse(home.match(/<script id="index" type="application\/json">(.+?)<\/script>/)[1]);
+  assert.equal(index.length, devices.length);
+  assert.equal(index.find(item => item.id === "epoch-dp12300h").simulation, "Not simulated");
+  assert.ok(index.some(item => matches(item, "128267", { simulation: ["Supported"] })));
+  for (const device of devices) {
+    assert.ok(home.includes(`href="devices/${device.profile}/"`));
+    const html = readFileSync(join(output, "devices", device.profile, "index.html"), "utf8");
+    assert.match(html, /template=correction\.yml&amp;model=/);
+    assert.match(html, /id="specifications"/);
+    const messages = deviceMessages(device);
+    assert.equal(html.includes('id="pgns"'), Boolean(messages.length));
+    for (const { number } of messages) {
+      assert.ok(html.includes(`href="../../pgns/${number}/"`), `${device.profile} → ${number}`);
+      const detail = readFileSync(join(output, `pgns/${number}/index.html`), "utf8");
+      assert.ok(detail.includes(`href="../../devices/${device.profile}/#pgns"`), `${number} → ${device.profile}`);
+    }
+    if (device.views?.front?.status === "approved") {
+      assert.ok(home.includes(`art/${device.profile}/front.svg`));
+      assert.ok(html.includes(`art/${device.profile}/front.svg`));
+      assert.ok(!existsSync(join(output, `art/${device.profile}.svg`)));
+    }
+    assert.doesNotMatch(html, /Photo references/);
+    for (const view of Object.values(device.views ?? {})) {
+      if (typeof view.referenceUrl === "string") {
+        assert.ok(!html.includes(view.referenceUrl.replaceAll("&", "&amp;")), `${device.profile} publishes ${view.referenceUrl}`);
+      }
+    }
+  }
+  for (const path of files.filter(name => name.endsWith(".html"))) {
+    const html = readFileSync(join(output, path), "utf8");
+    assert.doesNotMatch(html, /privatePrice|\[object Object\]|<img src="https?:/);
+    for (const [, tag] of html.matchAll(/<a\b([^>]*href="https:\/\/[^"]+"[^>]*)>/g)) {
+      assert.match(tag, /target="_blank"/, `${path} keeps off-site links in this window`);
+      assert.match(tag, /rel="noopener noreferrer"/, path);
+    }
+    const page = new URL(path, "https://example.org/device-library/");
+    for (const [, ref] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
+      const url = new URL(ref, page);
+      if (url.origin !== page.origin) continue;
+      assert.ok(url.pathname.startsWith("/device-library/"), ref);
+      const local = url.pathname.slice("/device-library/".length).replace(/\/$/, "/index.html") || "index.html";
+      assert.ok(existsSync(join(output, local)), `${path} links to missing ${ref}`);
+    }
+  }
+});

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 120" width="1000" height="600" role="img" aria-labelledby="st-title">
+  <title id="st-title">SmartShunt 500A/50mV terminal side, system minus left and battery minus right</title>
+  <defs>
+    <linearGradient id="st-base" x2=".26" y2="1">
+      <stop stop-color="#5c5d5a"/><stop offset=".08" stop-color="#3a3b3b"/><stop offset=".7" stop-color="#242526"/><stop offset="1" stop-color="#303133"/>
+    </linearGradient>
+    <linearGradient id="st-housing">
+      <stop stop-color="#151716"/><stop offset=".018" stop-color="#737673"/><stop offset=".04" stop-color="#3e4040"/>
+      <stop offset=".13" stop-color="#454746"/><stop offset=".74" stop-color="#333535"/><stop offset=".93" stop-color="#414343"/>
+      <stop offset=".971" stop-color="#6e706c"/><stop offset="1" stop-color="#181818"/>
+    </linearGradient>
+    <linearGradient id="st-neck">
+      <stop stop-color="#161615"/><stop offset=".13" stop-color="#6b6c69"/><stop offset=".28" stop-color="#323332"/>
+      <stop offset=".68" stop-color="#2c2e2e"/><stop offset=".81" stop-color="#636463"/><stop offset="1" stop-color="#111"/>
+    </linearGradient>
+    <linearGradient id="st-block" x2=".94" y2=".22">
+      <stop stop-color="#957c45"/><stop offset=".12" stop-color="#e3ca8c"/><stop offset=".3" stop-color="#c7ae72"/>
+      <stop offset=".51" stop-color="#d9ba71"/><stop offset=".81" stop-color="#b79d64"/><stop offset="1" stop-color="#e0c38a"/>
+    </linearGradient>
+    <pattern id="st-grain" width="240" height="18" patternUnits="userSpaceOnUse">
+      <path d="M0 1H240M0 9H240M31 15H209" fill="none" stroke="#fff9d4" opacity=".22" stroke-width="1.5"/>
+      <path d="M0 3H157M93 13H240M0 17H240" fill="none" stroke="#624d1e" opacity=".19"/>
+    </pattern>
+    <linearGradient id="st-edge" x2=".32" y2="1">
+      <stop stop-color="#826534"/><stop offset=".3" stop-color="#fffade"/><stop offset=".6" stop-color="#ddbc71"/><stop offset=".79" stop-color="#fffce3"/><stop offset="1" stop-color="#907540"/>
+    </linearGradient>
+    <radialGradient id="st-bolt" cx=".36" cy=".27" r=".72">
+      <stop stop-color="#f1e1b3"/><stop offset=".26" stop-color="#dcc68a"/><stop offset=".64" stop-color="#c3a968"/>
+      <stop offset=".86" stop-color="#e9d7a3"/><stop offset="1" stop-color="#faf1cc"/>
+    </radialGradient>
+    <g id="st-contact">
+      <rect width="240" height="240" x="-120" y="-120" rx="4" fill="url(#st-block)"/>
+      <rect width="240" height="240" x="-120" y="-120" rx="4" fill="url(#st-grain)"/>
+      <path d="M-117 116V-117H117" stroke="#fff2be" stroke-width="3" opacity=".7" fill="none"/>
+      <circle cy="4" r="104" fill="#5e4822" opacity=".6"/>
+      <circle r="101" fill="url(#st-edge)" stroke="#b9a061" stroke-width="2"/>
+    </g>
+    <g id="st-head">
+      <path d="M-95 0L-47.5-82.3H47.5L95 0L47.5 82.3H-47.5Z" fill="url(#st-edge)" stroke="#856b3b" stroke-width="1.8"/>
+      <path d="M-95 0L-47.5-82.3L-35-69L-77 0ZM47.5 82.3L95 0H78L34 69Z" fill="#fffae2"/>
+      <path d="M-95 0L-47.5 82.3L-34 69L-77 0ZM47.5-82.3L95 0H78L34-69Z" fill="#9c8145" opacity=".55"/>
+      <circle r="79" fill="url(#st-bolt)" stroke="#f2dea3" stroke-width="2"/>
+      <g fill="none" stroke="#9a8149" opacity=".39">
+        <circle r="73"/><circle r="68"/><circle r="62"/><circle r="58"/><circle r="49"/>
+        <path d="M-64 22A68 68 0 0 1 38-56M19 62A64 64 0 0 1-62 13M34-43A55 55 0 0 1 24 50M-40 11A43 43 0 0 1 31-29" stroke-width="2.5"/>
+      </g>
+      <path d="M-63-32Q-35-84 21-68M-50 11Q-42 57 8 51M34 53Q50 45 56 26" stroke="#fff9db" stroke-width="3" opacity=".66" fill="none"/>
+    </g>
+  </defs>
+  <g transform="translate(8 19.75) scale(.15333333)">
+    <path fill-rule="evenodd" fill="url(#st-base)" d="M48 0H1152Q1200 0 1200 48V202Q1200 250 1152 250H48Q0 250 0 202V48Q0 0 48 0ZM65 125A30 30 0 1 0 125 125A30 30 0 1 0 65 125ZM1075 125A30 30 0 1 0 1135 125A30 30 0 1 0 1075 125Z"/>
+    <g fill="none">
+      <rect x="4" y="4" width="1192" height="242" rx="44" stroke="#868984" stroke-width="4" opacity=".54"/>
+      <path d="M3 189Q3 248 49 248H1149Q1197 248 1197 193" stroke="#101212" stroke-width="3"/>
+      <circle cx="95" cy="125" r="34" stroke="#181818" stroke-width="8"/><circle cx="1105" cy="125" r="34" stroke="#181818" stroke-width="8"/>
+    </g>
+    <rect x="350" y="19" width="500" height="205" rx="6" fill="#101011" stroke="#040506" stroke-width="7"/>
+    <path d="M450 30H750M450 217H750M453 33V211M747 33V211" stroke="#555656" stroke-width="4" opacity=".57"/>
+    <path d="M256 233H394L400 355H250Z" fill="url(#st-neck)"/>
+    <path d="M806 233H944L950 355H800Z" fill="url(#st-neck)"/>
+    <use xlink:href="#st-contact" x="325" y="125"/><use xlink:href="#st-contact" x="875" y="125"/>
+    <use xlink:href="#st-head" x="325" y="125"/><use xlink:href="#st-head" transform="translate(875 125) rotate(24)"/>
+    <path d="M810 456H906V518L901 525H814L810 519Z" fill="#66bd82"/>
+    <path d="M820 498H851M865 498H896" stroke="#25835a" stroke-width="14"/>
+    <path d="M819 514H851M865 514H897" stroke="#ffab12" stroke-width="16"/>
+    <rect x="220" y="343" width="760" height="131" rx="8" fill="url(#st-housing)" stroke="#151719" stroke-width="2"/>
+    <path d="M220 461H980" stroke="#121414" stroke-width="4"/><path d="M222 465H978" stroke="#616466" stroke-width="1.6"/>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="37" letter-spacing="-.9" fill="#fbfcfb">
+      <text x="253" y="391">TO SYSTEM</text><text x="253" y="439">MINUS</text>
+      <text x="731" y="391">TO BATTERY</text><text x="731" y="439">MINUS</text>
+    </g>
+  </g>
+</svg>

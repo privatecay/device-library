@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 120" width="1000" height="600" role="img" aria-labelledby="wx-title">
+  <title id="wx-title">Airmar WeatherStation 220WX, labeled face above the ultrasonic gap and pole adapter</title>
+  <defs>
+    <linearGradient id="wx-white">
+      <stop stop-color="#c7c7c4"/><stop offset=".018" stop-color="#e2e1de"/><stop offset=".09" stop-color="#f0efec"/>
+      <stop offset=".215" stop-color="#f6f5f1"/><stop offset=".3" stop-color="#f0efec"/><stop offset=".372" stop-color="#f3f2ef"/>
+      <stop offset=".54" stop-color="#e5e3e0"/><stop offset=".76" stop-color="#d2cfcc"/><stop offset=".83" stop-color="#d4d2cf"/>
+      <stop offset=".922" stop-color="#e0dedc"/><stop offset=".975" stop-color="#d7d6d3"/><stop offset="1" stop-color="#b9b9b7"/>
+    </linearGradient>
+    <linearGradient id="wx-crown" x2="0" y2=".28">
+      <stop stop-color="#c8c8c6"/><stop offset=".038" stop-color="#d9d9d6"/><stop offset=".16" stop-color="#e9e9e6"/>
+      <stop offset=".38" stop-color="#faf9f7" stop-opacity=".76"/><stop offset=".62" stop-color="#fcfbf8" stop-opacity=".6"/>
+      <stop offset=".85" stop-color="#f7f7f5" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wx-round" x2="0" y2="1">
+      <stop stop-color="#9e9b97" stop-opacity=".58"/><stop offset=".15" stop-color="#fff" stop-opacity=".5"/>
+      <stop offset=".47" stop-color="#fff" stop-opacity=".02"/><stop offset=".7" stop-color="#fff" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#777470" stop-opacity=".56"/>
+    </linearGradient>
+    <linearGradient id="wx-base">
+      <stop stop-color="#c6c6c4"/><stop offset=".025" stop-color="#e8e7e5"/><stop offset=".17" stop-color="#f6f5f2"/>
+      <stop offset=".32" stop-color="#f1f0ed"/><stop offset=".51" stop-color="#e7e5e1"/><stop offset=".77" stop-color="#d9d6d2"/>
+      <stop offset=".851" stop-color="#dcdad7"/><stop offset=".964" stop-color="#e7e6e3"/><stop offset="1" stop-color="#bdbcb9"/>
+    </linearGradient>
+    <linearGradient id="wx-rolloff" x2="0" y2="1">
+      <stop stop-color="#726f6a" stop-opacity=".2"/><stop offset=".035" stop-color="#b2ada4" stop-opacity=".05"/>
+      <stop offset=".68" stop-color="#fff" stop-opacity=".025"/><stop offset=".91" stop-color="#fff" stop-opacity=".21"/>
+      <stop offset=".953" stop-color="#fcfbf7" stop-opacity=".77"/><stop offset="1" stop-color="#aaa6a0" stop-opacity=".68"/>
+    </linearGradient>
+    <linearGradient id="wx-band">
+      <stop stop-color="#a4a5a5"/><stop offset=".035" stop-color="#c4c5c4"/><stop offset=".16" stop-color="#d3d4d3"/>
+      <stop offset=".3" stop-color="#c7c9c9"/><stop offset=".46" stop-color="#a6abae"/><stop offset=".72" stop-color="#93999c"/>
+      <stop offset=".82" stop-color="#a5a9aa"/><stop offset=".944" stop-color="#bfc2c2"/><stop offset="1" stop-color="#969a9c"/>
+    </linearGradient>
+    <linearGradient id="wx-spacer">
+      <stop stop-color="#3a4044"/><stop offset=".08" stop-color="#777e80"/><stop offset=".235" stop-color="#b8bcbc"/>
+      <stop offset=".34" stop-color="#abafb0"/><stop offset=".54" stop-color="#898e91"/><stop offset=".78" stop-color="#565e63"/>
+      <stop offset=".925" stop-color="#495156"/><stop offset="1" stop-color="#767b7c"/>
+    </linearGradient>
+    <linearGradient id="wx-contact" x2="0" y2="1">
+      <stop stop-color="#191c1e" stop-opacity=".82"/><stop offset=".08" stop-color="#303338" stop-opacity=".41"/>
+      <stop offset=".29" stop-color="#404346" stop-opacity=".12"/><stop offset=".7" stop-color="#fff" stop-opacity=".07"/>
+      <stop offset=".94" stop-color="#363637" stop-opacity=".25"/><stop offset="1" stop-color="#24272a" stop-opacity=".71"/>
+    </linearGradient>
+    <linearGradient id="wx-disc">
+      <stop stop-color="#464849"/><stop offset=".06" stop-color="#a2a5a4"/><stop offset=".102" stop-color="#d5d5d1"/>
+      <stop offset=".18" stop-color="#6c7173"/><stop offset=".27" stop-color="#323639"/><stop offset=".48" stop-color="#696d6d"/>
+      <stop offset=".63" stop-color="#4a4f51"/><stop offset=".84" stop-color="#303537"/><stop offset=".94" stop-color="#878a8a"/>
+      <stop offset="1" stop-color="#44494b"/>
+    </linearGradient>
+    <linearGradient id="wx-lip">
+      <stop stop-color="#b7b9b7"/><stop offset=".046" stop-color="#e3e2de"/><stop offset=".17" stop-color="#eae9e6"/>
+      <stop offset=".31" stop-color="#c6c7c5"/><stop offset=".46" stop-color="#888d90"/><stop offset=".68" stop-color="#66696a"/>
+      <stop offset=".736" stop-color="#9b9c9c"/><stop offset=".817" stop-color="#e6e4df"/><stop offset=".968" stop-color="#d4d4d2"/>
+      <stop offset="1" stop-color="#a9aaa8"/>
+    </linearGradient>
+    <linearGradient id="wx-reflection" x2="0" y2="1">
+      <stop stop-color="#343638" stop-opacity=".82"/><stop offset=".105" stop-color="#777a7b" stop-opacity=".92"/>
+      <stop offset=".33" stop-color="#d2d3d1" stop-opacity=".87"/><stop offset=".47" stop-color="#fff" stop-opacity=".92"/>
+      <stop offset=".6" stop-color="#faf9f5" stop-opacity=".72"/><stop offset=".9" stop-color="#faf7f1" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#666967" stop-opacity=".6"/>
+    </linearGradient>
+    <linearGradient id="wx-occlusion" x2="0" y2="1">
+      <stop stop-color="#51463f" stop-opacity=".54"/><stop offset=".15" stop-color="#a19990" stop-opacity=".26"/>
+      <stop offset=".45" stop-color="#ccc6c1" stop-opacity=".08"/><stop offset=".78" stop-color="#fff" stop-opacity=".02"/>
+      <stop offset=".94" stop-color="#fff" stop-opacity=".42"/><stop offset="1" stop-color="#aaa6a1" stop-opacity=".28"/>
+    </linearGradient>
+    <linearGradient id="wx-flute">
+      <stop stop-color="#998f86" stop-opacity=".33"/><stop offset=".115" stop-color="#a39a91" stop-opacity=".19"/>
+      <stop offset=".39" stop-color="#fff" stop-opacity=".12"/><stop offset=".79" stop-color="#fff" stop-opacity=".29"/>
+      <stop offset=".93" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#aaa49e" stop-opacity=".26"/>
+    </linearGradient>
+    <linearGradient id="wx-type">
+      <stop stop-color="#363739"/><stop offset=".23" stop-color="#1d1f21"/><stop offset=".62" stop-color="#15181a"/>
+      <stop offset=".94" stop-color="#252628"/><stop offset="1" stop-color="#3b3b3b"/>
+    </linearGradient>
+    <path id="wx-cap" d="M-349 342L-339 79Q-337 26-284 19Q-145 0 0 0Q145 0 284 19Q337 26 339 79L349 342Z"/>
+    <path id="wx-bezel" d="M-360 391V363Q-360 346-349 337H349Q360 346 360 363V391Z"/>
+    <path id="wx-chrome" d="M-360 600Q-360 548-312 548H312Q360 548 360 600Z"/>
+    <path id="wx-drum" d="M-360 599H360V852Q360 878 334 878H-334Q-360 878-360 852Z"/>
+    <path id="wx-grip" d="M-225 930H225V1052Q225 1087 191 1087H-191Q-225 1087-225 1052Z"/>
+    <path id="wx-finger" d="M-42 931H42V1052Q42 1080 14 1080H-14Q-42 1080-42 1052Z"/>
+    <g id="wx-post">
+      <rect x="-30" y="445" width="60" height="105" fill="url(#wx-spacer)"/>
+      <rect x="-30" y="445" width="60" height="105" fill="url(#wx-contact)"/>
+      <path d="M-20 467V535" stroke="#fff" opacity=".18" stroke-width="2"/>
+    </g>
+    <path id="wx-a" fill-rule="evenodd" d="M0 69L33 0H66L92 69H62L58 55H32L26 69ZM40 38H54L49 18Z"/>
+    <path id="wx-r" d="M0 69L2 0H42Q72 0 72 23Q72 37 58 43L70 69H41L31 32H39Q47 32 47 24Q47 17 39 17H28L27 69Z"/>
+    <path id="wx-reg" fill="none" stroke="#333435" stroke-width="1.8" d="M8 0a8 8 0 1 0-16 0a8 8 0 1 0 16 0M-2.5 5V-4.5H.8Q4-4.5 3.5-2Q3.5.5-2 .5M.8.5L3.5 5"/>
+  </defs>
+  <!-- Orthographic outline in tenths of a millimeter; the pole is not part of the unit. -->
+  <g transform="translate(100 4.8) scale(.08427481)">
+    <path fill="url(#wx-base)" d="M-159 1080H159V1180L154 1187L159 1193V1307Q159 1310 155 1310H-155Q-159 1310-159 1307V1193L-154 1187L-159 1180Z"/>
+    <path fill="url(#wx-occlusion)" d="M-159 1083H159V1182H-159Z"/>
+    <path d="M-57 1089H57V1310H-57Z" fill="#cbc6c0" opacity=".19"/>
+    <path d="M-58 1089V1310M58 1089V1310" stroke="#fff" stroke-width="4" opacity=".26"/>
+    <path d="M-157 1185H-58M58 1185H157" stroke="#a59e96" stroke-width="5" opacity=".24"/>
+    <path d="M-157 1192H-58M58 1192H157M-154 1308H154" stroke="#fff" stroke-width="3" opacity=".65"/>
+    <path d="M-192 872H192V941H-192Z" fill="url(#wx-white)"/>
+    <path d="M-192 873H192V937H-192Z" fill="url(#wx-occlusion)"/>
+    <path d="M-192 926L192 913V924L-192 938ZM-192 896L-15 894V903L-192 909Z" fill="#877f79" opacity=".46"/>
+    <path d="M-192 914L-15 907M-192 930L192 918" stroke="#faf8f4" stroke-width="4"/>
+    <path d="M-270 874H-199V892Q-229 906-262 891ZM200 874H270L262 891Q229 906 200 892Z" fill="url(#wx-base)"/>
+    <path d="M-270 874H-199V892Q-229 906-262 891ZM200 874H270L262 891Q229 906 200 892Z" fill="url(#wx-occlusion)"/>
+    <path d="M222 997H235L239 1001V1021L234 1025H222Z" fill="url(#wx-base)"/>
+    <path d="M222 997H235L239 1001V1021L234 1025H222Z" fill="url(#wx-round)"/>
+    <use xlink:href="#wx-grip" fill="url(#wx-white)"/>
+    <g fill="url(#wx-flute)">
+      <use xlink:href="#wx-finger" transform="translate(-203 0) scale(.41 1)"/>
+      <use xlink:href="#wx-finger" x="-80"/><use xlink:href="#wx-finger" x="80"/>
+      <use xlink:href="#wx-finger" transform="translate(203 0) scale(.41 1)"/>
+    </g>
+    <use xlink:href="#wx-grip" fill="url(#wx-occlusion)"/>
+    <path d="M-189 1082H189" stroke="#fff" stroke-width="5" opacity=".5"/>
+    <!-- The front and rear pairs of posts coincide in this elevation. -->
+    <rect x="-40" y="443" width="80" height="80" fill="url(#wx-spacer)"/>
+    <rect x="-40" y="443" width="80" height="80" fill="url(#wx-contact)" opacity=".9"/>
+    <rect x="-155" y="516" width="310" height="33" rx="6" fill="url(#wx-disc)"/>
+    <rect x="-155" y="516" width="310" height="33" rx="6" fill="url(#wx-contact)"/>
+    <path d="M-150 521H150M-150 541H150" stroke="#e3e1dd" stroke-width="3" opacity=".47"/>
+    <use xlink:href="#wx-post" x="-185"/><use xlink:href="#wx-post" x="185"/>
+    <use xlink:href="#wx-chrome" fill="url(#wx-lip)"/>
+    <use xlink:href="#wx-chrome" fill="url(#wx-reflection)"/>
+    <path d="M-313 549H313" stroke="#606362" stroke-width="3" opacity=".7"/>
+    <use xlink:href="#wx-drum" fill="url(#wx-base)"/>
+    <use xlink:href="#wx-drum" fill="url(#wx-rolloff)"/>
+    <path d="M-359 600H359" stroke="#827c77" stroke-opacity=".36" stroke-width="3"/>
+    <path d="M-26 878Q-25 862-14 862H14Q25 862 26 878" fill="url(#wx-round)"/>
+    <path d="M-360 388H360V438Q360 448 350 448H-350Q-360 448-360 438Z" fill="url(#wx-band)"/>
+    <path d="M-359 437H359M-353 446H353" stroke="#e2e1df" stroke-width="3" opacity=".58"/>
+    <path d="M-25 389H25L15 405Q12 409 7 409H-7Q-12 409-15 405Z" fill="url(#wx-disc)"/>
+    <path d="M-21 392H21L12 405H-12Z" fill="#282b2e" opacity=".47"/>
+    <use xlink:href="#wx-cap" fill="url(#wx-white)"/>
+    <use xlink:href="#wx-cap" fill="url(#wx-crown)"/>
+    <use xlink:href="#wx-bezel" fill="url(#wx-base)"/>
+    <use xlink:href="#wx-bezel" fill="url(#wx-round)" opacity=".65"/>
+    <path d="M-347 338H347M-352 388H352" stroke="#faf8f4" stroke-width="4" opacity=".62"/>
+    <path d="M-21 357L-12 343H12L21 357" fill="url(#wx-round)" opacity=".31"/>
+    <!-- Black pad printing, including the narrow, rounded WeatherStation lettering. -->
+    <g transform="translate(-234 172)" fill="url(#wx-type)">
+      <use xlink:href="#wx-a"/>
+      <path d="M94 69L98 0H126L122 69Z"/>
+      <use xlink:href="#wx-r" x="133"/>
+      <path d="M209 69L214 0H248L256 33L265 0H299L303 69H279L278 30L267 69H245L235 30L232 69Z"/>
+      <use xlink:href="#wx-a" transform="translate(305 0) skewX(4)"/>
+      <use xlink:href="#wx-r" transform="translate(396 0) skewX(5) scale(.93 1)"/>
+      <use xlink:href="#wx-reg" x="470" y="4"/>
+    </g>
+    <g transform="translate(-232 255) scale(1.04 1)" stroke="#373737" stroke-width="3.45" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M0 0L10 32L19 4L28 32L38 0M60 27C53 36 38 32 38 21C38 6 60 6 60 21H38M86 32V10M86 21a11 11 0 1 0 0 .1M96 2V32M91 10H101M107 0V32M107 20C107 7 126 6 126 20V32M153 27C146 36 131 32 131 21C131 6 153 6 153 21H131M158 32V10M158 18Q160 10 167 10"/>
+      <path d="M188 5C183-3 171 0 171 8C171 16 189 17 189 24C189 34 174 35 169 27M197 2V32M192 10H202M227 32V10M227 21a11 11 0 1 0 0 .1M237 2V32M232 10H242M248 10V32M248 1V2M276 21a11 11 0 1 0 0 .1M282 32V10M282 18C285 6 301 7 301 19V32"/>
+      <use xlink:href="#wx-reg" x="313" y="5"/>
+      <path d="M334 9C334-4 352-3 352 8Q352 13 345 20L334 32H353M357 9C357-4 375-3 375 8Q375 13 368 20L357 32H376M390 0C377 0 377 32 390 32C403 32 403 0 390 0ZM402 0L410 32L418 4L426 32L434 0M437 0L456 32M456 0L437 32"/>
+    </g>
+  </g>
+</svg>
