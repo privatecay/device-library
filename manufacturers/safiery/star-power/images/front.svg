@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120">
+  <title>Safiery STAR-Power digital switching controller</title>
+  <defs>
+    <linearGradient id="sp-body" x2="0" y2="1">
+      <stop stop-color="#3474ea"/>
+      <stop offset=".45" stop-color="#2560d8"/>
+      <stop offset="1" stop-color="#1b4fc2"/>
+    </linearGradient>
+    <linearGradient id="sp-band" x2="0" y2="1">
+      <stop stop-color="#3a7aef"/>
+      <stop offset=".12" stop-color="#2b67de"/>
+      <stop offset="1" stop-color="#2058cc"/>
+    </linearGradient>
+    <linearGradient id="sp-plug" x2="0" y2="1">
+      <stop stop-color="#2b2b2e"/>
+      <stop offset=".5" stop-color="#1a1a1c"/>
+      <stop offset="1" stop-color="#101012"/>
+    </linearGradient>
+    <linearGradient id="sp-orange" x2="0" y2="1">
+      <stop stop-color="#ffab45"/>
+      <stop offset=".35" stop-color="#f58a1f"/>
+      <stop offset="1" stop-color="#c8600c"/>
+    </linearGradient>
+    <linearGradient id="sp-brass" x2="0" y2="1">
+      <stop stop-color="#f3d58a"/>
+      <stop offset=".5" stop-color="#c9a046"/>
+      <stop offset="1" stop-color="#8f6a22"/>
+    </linearGradient>
+    <linearGradient id="sp-whip" x2="1" y2="0">
+      <stop stop-color="#0e0e0f"/>
+      <stop offset=".35" stop-color="#3a3a3d"/>
+      <stop offset=".6" stop-color="#1c1c1e"/>
+      <stop offset="1" stop-color="#0b0b0c"/>
+    </linearGradient>
+    <radialGradient id="sp-screw" cx=".38" cy=".35" r=".7">
+      <stop stop-color="#f1f1ef"/>
+      <stop offset=".55" stop-color="#a9a9a6"/>
+      <stop offset="1" stop-color="#5d5d5b"/>
+    </radialGradient>
+    <radialGradient id="sp-key" cx=".4" cy=".35" r=".7">
+      <stop stop-color="#3b3b3e"/>
+      <stop offset="1" stop-color="#09090a"/>
+    </radialGradient>
+    <g id="sp-key-small">
+      <circle r="25" fill="#173f9e"/>
+      <circle r="19" fill="url(#sp-key)"/>
+    </g>
+    <g id="sp-hole">
+      <circle r="27" fill="#163c9c"/>
+      <circle r="21" fill="#1d4fbf"/>
+      <circle r="10" fill="#eef3fb"/>
+    </g>
+    <g id="sp-tab">
+      <rect x="-12" y="0" width="24" height="16" rx="3" fill="#f39a1c"/>
+      <rect x="-12" y="0" width="24" height="5" rx="2" fill="#ffc261"/>
+    </g>
+    <g id="sp-screwhead">
+      <circle r="17" fill="#2a2a2c"/>
+      <circle r="14" fill="url(#sp-screw)"/>
+      <path d="M-9 -3 9 3M-3 9 3 -9" stroke="#3c3c3b" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <g id="sp-traces" fill="none" stroke="#d98457" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M160 405H300L340 440H500"/>
+      <path d="M160 430H280L325 470H470"/>
+      <path d="M175 385H330L360 410H520"/>
+      <path d="M160 520H300L345 485H500"/>
+      <path d="M170 545H320L360 515H520"/>
+      <path d="M190 565H260"/>
+      <circle cx="160" cy="405" r="4" fill="#d98457"/>
+      <circle cx="160" cy="430" r="4" fill="#d98457"/>
+      <circle cx="160" cy="520" r="4" fill="#d98457"/>
+      <circle cx="175" cy="385" r="4" fill="#d98457"/>
+    </g>
+  </defs>
+
+  <!-- Photo pixel space (1254 square), fitted to 184 × 110.4 at (100, 60). -->
+  <g transform="translate(30.25 4.8) scale(.11548) translate(-14 -144)">
+    <!-- Push-in plugs and screw terminal block below the case. -->
+    <rect x="276" y="860" width="216" height="182" rx="6" fill="url(#sp-plug)"/>
+    <path d="M300 905V1010M340 905V1010M380 905V1010M420 905V1010M460 905V1010" stroke="#323236" stroke-width="5"/>
+    <use href="#sp-tab" x="318" y="1030"/><use href="#sp-tab" x="384" y="1030"/><use href="#sp-tab" x="450" y="1030"/>
+    <rect x="782" y="860" width="219" height="182" rx="6" fill="url(#sp-plug)"/>
+    <path d="M806 905V1010M846 905V1010M886 905V1010M926 905V1010M966 905V1010" stroke="#323236" stroke-width="5"/>
+    <use href="#sp-tab" x="826" y="1030"/><use href="#sp-tab" x="892" y="1030"/><use href="#sp-tab" x="958" y="1030"/>
+    <rect x="510" y="860" width="254" height="100" rx="4" fill="#1c1c1e"/>
+    <rect x="555" y="880" width="14" height="70" rx="3" fill="#2e2e31"/>
+    <rect x="705" y="880" width="14" height="70" rx="3" fill="#2e2e31"/>
+    <path d="M443 955H832V1099H443Z" fill="url(#sp-plug)"/>
+    <path d="M443 955H832" stroke="#3a3a3e" stroke-width="4"/>
+    <g>
+      <use href="#sp-screwhead" x="476" y="1000"/><use href="#sp-screwhead" x="540" y="1000"/>
+      <use href="#sp-screwhead" x="605" y="1000"/><use href="#sp-screwhead" x="668" y="1000"/>
+      <use href="#sp-screwhead" x="733" y="1000"/><use href="#sp-screwhead" x="797" y="1000"/>
+    </g>
+    <g fill="#060607">
+      <rect x="466" y="1068" width="20" height="12"/><rect x="530" y="1068" width="20" height="12"/>
+      <rect x="595" y="1068" width="20" height="12"/><rect x="658" y="1068" width="20" height="12"/>
+      <rect x="723" y="1068" width="20" height="12"/><rect x="787" y="1068" width="20" height="12"/>
+    </g>
+
+    <!-- Orange positive input connector, left. -->
+    <path d="M70 438H140V566H70Z" fill="url(#sp-orange)"/>
+    <path d="M22 452Q14 452 14 462V542Q14 552 22 552H84V452Z" fill="url(#sp-orange)"/>
+    <path d="M30 455V549M44 455V549M58 455V549M72 455V549" stroke="#c65f0b" stroke-width="5"/>
+    <path d="M84 430H140V574H84Z" fill="url(#sp-orange)"/>
+    <path d="M96 440V564M118 440V564" stroke="#d4701a" stroke-width="3"/>
+
+    <!-- Antenna and brass fitting, right. -->
+    <rect x="1150" y="408" width="70" height="66" rx="6" fill="url(#sp-brass)"/>
+    <rect x="1140" y="424" width="22" height="36" rx="3" fill="#b38a34"/>
+    <rect x="1162" y="206" width="56" height="212" rx="28" fill="url(#sp-whip)"/>
+    <path d="M1177 236V400" stroke="#55555a" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+
+    <!-- Anodised case. -->
+    <path d="M282 146H1002L1153 405V640L1030 873H252L132 640V405Z" fill="url(#sp-body)"/>
+    <path d="M282 146H1002" stroke="#6b9bf6" stroke-width="5"/>
+
+    <!-- Top rail: engraved name, slot and twelve backup buttons. -->
+    <text x="642" y="194" fill="#e6906a" font-family="Arial, Helvetica, sans-serif" font-size="30"
+      letter-spacing="9" text-anchor="middle">STAR POWER</text>
+    <rect x="279" y="212" width="713" height="7" rx="3" fill="#0c2a6d"/>
+    <use href="#sp-key-small" x="378" y="273"/><use href="#sp-key-small" x="492" y="273"/><use href="#sp-key-small" x="611" y="273"/><use href="#sp-key-small" x="727" y="273"/><use href="#sp-key-small" x="844" y="273"/><use href="#sp-key-small" x="958" y="273"/>
+    <use href="#sp-key-small" x="321" y="304"/><use href="#sp-key-small" x="437" y="304"/><use href="#sp-key-small" x="555" y="304"/><use href="#sp-key-small" x="670" y="304"/><use href="#sp-key-small" x="787" y="304"/><use href="#sp-key-small" x="902" y="304"/>
+    <use href="#sp-hole" x="211" y="321"/><use href="#sp-hole" x="1063" y="321"/>
+
+    <!-- Raised centre band with copper traces and logo. -->
+    <path d="M172 365H1112L1153 405V600H132V405Z" fill="url(#sp-band)"/>
+    <path d="M172 365H1112" stroke="#0f2f7c" stroke-width="7"/>
+    <rect x="514" y="363" width="245" height="9" rx="4" fill="#0b2766"/>
+    <path d="M132 600H1153" stroke="#123a90" stroke-width="6"/>
+    <use href="#sp-traces"/>
+    <use href="#sp-traces" transform="translate(1285 0) scale(-1 1)"/>
+    <g fill="none" stroke="#d98457" stroke-width="4" stroke-linecap="round">
+      <path d="M650 400Q630 380 600 395Q625 405 640 425M650 400Q670 380 700 395Q675 405 660 425"/>
+      <path d="M650 412V560M650 520Q630 540 640 575M650 520Q670 540 660 575"/>
+    </g>
+    <text x="650" y="498" fill="#e6906a" font-family="Arial, Helvetica, sans-serif" font-size="40"
+      letter-spacing="14" text-anchor="middle">SAFIERY</text>
+
+    <!-- Lower panel: programming buttons, holes and markings. -->
+    <circle cx="355" cy="637" r="37" fill="#183f9f"/><circle cx="355" cy="637" r="27" fill="url(#sp-key)"/>
+    <circle cx="918" cy="637" r="37" fill="#183f9f"/><circle cx="918" cy="637" r="27" fill="url(#sp-key)"/>
+    <use href="#sp-hole" x="190" y="689"/><use href="#sp-hole" x="1084" y="689"/>
+    <g fill="#edf2fc" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+      <text x="643" y="610" font-size="12" font-weight="bold">DIGITAL SWITCHING CONTROLLER</text>
+      <text x="643" y="640" font-size="27" letter-spacing="6" fill="none" stroke="#edf2fc" stroke-width="1.6">STAR-POWER</text>
+      <text x="643" y="662" font-size="12">Designed and Made in Australia</text>
+      <text x="300" y="750" font-size="11">INPUT +</text>
+      <text x="300" y="765" font-size="11">12.6-24VDC 100A</text>
+      <text x="459" y="704" font-size="22" font-weight="bold">E57 10R-062217</text>
+      <text x="636" y="704" font-size="22" font-weight="bold">UK CE</text>
+      <text x="820" y="698" font-size="11">Safery Pty Ltd</text>
+      <text x="686" y="746" font-size="11">OUTPUT 12.6-24VDC TOTAL 100A +</text>
+      <text x="486" y="746" font-size="11">30A/CHANNEL</text>
+      <text x="918" y="746" font-size="11">10A/CHANNEL</text>
+      <g font-size="13">
+        <text x="491" y="792">1</text><text x="555" y="792">2</text><text x="620" y="792">3</text>
+        <text x="684" y="792">4</text><text x="748" y="792">5</text><text x="811" y="792">6</text>
+        <text x="884" y="770">7</text><text x="930" y="770">8</text><text x="972" y="770">9</text>
+        <text x="884" y="792">10</text><text x="930" y="792">11</text><text x="972" y="792">12</text>
+      </g>
+      <g font-size="10">
+        <text x="296" y="770">2</text><text x="296" y="788">1</text>
+        <text x="345" y="770">CAN L</text><text x="400" y="770">CAN H</text>
+        <text x="345" y="788">GND</text><text x="400" y="788">GND</text>
+      </g>
+    </g>
+    <path d="M250 715 280 742M476 760V780H806V760M650 760V750M876 760V752H990V760" fill="none" stroke="#edf2fc" stroke-width="2"/>
+    <rect x="325" y="776" width="40" height="16" fill="none" stroke="#edf2fc" stroke-width="1.5"/>
+    <rect x="380" y="776" width="40" height="16" fill="none" stroke="#edf2fc" stroke-width="1.5"/>
+    <path d="M250 790 266 762 282 790Z" fill="none" stroke="#edf2fc" stroke-width="2"/>
+    <g fill="#edf2fc">
+      <rect x="780" y="598" width="83" height="83"/>
+      <g fill="#1d4fbf">
+        <rect x="788" y="606" width="20" height="20"/><rect x="835" y="606" width="20" height="20"/>
+        <rect x="788" y="653" width="20" height="20"/>
+        <rect x="815" y="612" width="10" height="10"/><rect x="815" y="640" width="14" height="8"/>
+        <rect x="838" y="636" width="8" height="16"/><rect x="826" y="660" width="20" height="8"/>
+        <rect x="851" y="656" width="6" height="14"/><rect x="796" y="638" width="12" height="6"/>
+      </g>
+      <g fill="#edf2fc">
+        <rect x="793" y="611" width="10" height="10"/><rect x="840" y="611" width="10" height="10"/>
+        <rect x="793" y="658" width="10" height="10"/>
+      </g>
+    </g>
+  </g>
+</svg>

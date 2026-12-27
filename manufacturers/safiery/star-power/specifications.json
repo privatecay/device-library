@@ -1,0 +1,553 @@
+{
+  "identity": {
+    "manufacturer": "Safiery Pty Ltd",
+    "brand": "Safiery",
+    "model": "STAR-Power",
+    "productName": "STAR-Power - 12/24V 6x30A+6x10A Matter",
+    "sku": "SDS-PWRM-1224-1",
+    "gtin": "09361726000011",
+    "orderCodes": [
+      {
+        "partNumber": "STAR-power-Matter-150",
+        "description": "Store SKU alias for SDS-PWRM-1224-1"
+      }
+    ],
+    "category": "DC digital switching controller",
+    "applications": [
+      "Vehicle",
+      "Motorhome",
+      "Van",
+      "Caravan"
+    ],
+    "region": "Designed and made in Australia (unit marking)",
+    "productionStatus": "Active (store lifecycle, accessed 2026-12-27)",
+    "status": "published",
+    "sourceIds": [
+      "product",
+      "feed",
+      "manual",
+      "sheet",
+      "photo"
+    ],
+    "firmware": "NA",
+    "revision": "NA"
+  },
+  "sources": {
+    "product": {
+      "publisher": "Safiery",
+      "title": "STAR-Power - 12/24V 6x30A+6x10A Matter",
+      "url": "https://safiery.com/product.html?id=star-power",
+      "section": "Description, Specification, Works with and Questions",
+      "evidence": "Product page for SKU SDS-PWRM-1224-1 with the same photographs and documents as the store feed.",
+      "accessed": "2026-12-27"
+    },
+    "feed": {
+      "publisher": "Safiery",
+      "title": "Store catalog feed, product star-power-matter-150",
+      "url": "https://safiery.com/.netlify/functions/store-feed?feed=catalog",
+      "section": "products[id=star-power-matter-150]: sku, gtin, skuAliases, packaging, specs",
+      "evidence": "Machine-readable source of the product page. Lists SKU SDS-PWRM-1224-1, GTIN 09361726000011, alias STAR-power-Matter-150 and shipping package.",
+      "accessed": "2026-12-27"
+    },
+    "manual": {
+      "publisher": "Safiery",
+      "title": "Safiery STAR-Digital Switching Manual 2026",
+      "revision": "Version Dec 2026, 24 pages",
+      "url": "https://safiery.com/.netlify/functions/file-proxy?b=product-docs&p=5e7b388b-e6c2-4e35-8d22-f2d36957eee8%2Fproducts%2F1796708165458_b32aef_Safiery_STAR-Digital_Switching_Manual_2026.pdf&t=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTY3MDgxNjcsImV4cCI6MjExMjA2ODE2Nywic3ViIjoiNWU3YjM4OGItZTZjMi00ZTM1LThkMjItZjJkMzY5NTdlZWU4IiwiYiI6InByb2R1Y3QtZG9jcyIsInAiOiI1ZTdiMzg4Yi1lNmMyLTRlMzUtOGQyMi1mMmQzNjk1N2VlZTgvcHJvZHVjdHMvMTc5NjcwODE2NTQ1OF9iMzJhZWZfU2FmaWVyeV9TVEFSLURpZ2l0YWxfU3dpdGNoaW5nX01hbnVhbF8yMDI2LnBkZiIsInB1cnBvc2UiOiJibG9iIn0.KqFdkJLrt4xscYrUckMJ2d_cu2K0Gt8kLjotdlQJDzw",
+      "section": "pp. 2–3 introduction and controller specifications; p. 5 safety and supply wiring; p. 6 STAR-Power connections; pp. 11–15 programming, services, advanced settings and firmware; pp. 16–20 CAN wiring guide and STAR-Power CAN connection; p. 21 warranty",
+      "evidence": "Covers STAR-Power, STAR-Light and STAR-Rover. STAR-Power column and p. 6 STAR-Power section.",
+      "accessed": "2026-12-27"
+    },
+    "sheet": {
+      "publisher": "Safiery",
+      "title": "Safiery STAR-Digital Switching Spec Sheet 2026",
+      "revision": "Version Nov 2026, 1 page",
+      "url": "https://safiery.com/.netlify/functions/file-proxy?b=product-docs&p=5e7b388b-e6c2-4e35-8d22-f2d36957eee8%2Fproducts%2F2026-11-star-digital%2F33ae65106263%2Fsafiery-star-digital-switching-spec-sheet-2026.pdf&t=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTUzOTYxOTgsImV4cCI6MjExMDc1NjE5OCwic3ViIjoiNWU3YjM4OGItZTZjMi00ZTM1LThkMjItZjJkMzY5NTdlZWU4IiwiYiI6InByb2R1Y3QtZG9jcyIsInAiOiI1ZTdiMzg4Yi1lNmMyLTRlMzUtOGQyMi1mMmQzNjk1N2VlZTgvcHJvZHVjdHMvMjAyNi0xMS1zdGFyLWRpZ2l0YWwvMzNhZTY1MTA2MjYzL3NhZmllcnktc3Rhci1kaWdpdGFsLXN3aXRjaGluZy1zcGVjLXNoZWV0LTIwMjYucGRmIiwicHVycG9zZSI6ImJsb2IifQ.JRPT5IHe2zFiuBi5jyVQSOcQ8IWWkRNCiFd9lHMZ2IE",
+      "section": "Specifications table, STAR-Power column; wiring and warranty notes",
+      "evidence": "Range specification sheet listing STAR-Power separately.",
+      "accessed": "2026-12-27"
+    },
+    "legacyManual": {
+      "publisher": "Safiery University",
+      "title": "Star Range Digital Switching Operating Manual",
+      "revision": "V2.4",
+      "url": "https://university.safiery.com/view/255663865",
+      "section": "Product Range and Spec; Fusing of Power to Devices; STAR-Power Description",
+      "evidence": "Earlier online edition. Its voltage, current, connector and fuse figures conflict with the 2026 manual; kept for comparison only.",
+      "accessed": "2026-12-27"
+    },
+    "victronGx": {
+      "publisher": "Victron Energy",
+      "title": "Ekrano GX, Cerbo GX and Nucleo GX Manual",
+      "url": "https://www.victronenergy.com/upload/documents/Cerbo_GX/140558-Ekrano_GX__Cerbo_GX__Nucleo_GX_Manual-pdf-en.pdf",
+      "section": "4.6 The Switch pane (supported devices); 6.15 Connecting Safiery STAR Range",
+      "evidence": "Lists Safiery STAR-Power as a supported Switch pane device and describes the STAR range VE.Can connection, output modes and certifications.",
+      "accessed": "2026-12-27"
+    },
+    "nmeaPgns": {
+      "publisher": "NMEA",
+      "title": "NMEA 2000 PGN field descriptions",
+      "revision": "Version 3.002",
+      "url": "https://web.nmea.org/External/WCPages/WCWebContent/webcontentpage.aspx?ContentID=189",
+      "section": "127501 Switch Bank Status; 127502 Switch Bank Control (deprecated)",
+      "evidence": "Standard switch bank messages. Context only; not evidence of STAR-Power support.",
+      "accessed": "2026-12-27"
+    },
+    "photo": {
+      "publisher": "Safiery",
+      "title": "STAR-Power product photographs",
+      "url": "https://safiery.com/product.html?id=star-power",
+      "section": "Product photo 2 (Control_module_with_orange_connector-1.jpg); photo 1 is the same view with a title banner",
+      "evidence": "Head-on front photograph. Front marking reads STAR-POWER, INPUT + 12.6-24VDC 100A, OUTPUT 12.6-24VDC TOTAL 100A, 30A/CHANNEL 1–6 and 10A/CHANNEL 7–12. Reference only.",
+      "accessed": "2026-12-27"
+    }
+  },
+  "views": {
+    "front": {
+      "primary": true,
+      "status": "approved",
+      "asset": "images/front.svg",
+      "sourceIds": [
+        "photo",
+        "manual"
+      ],
+      "referenceUrl": "https://safiery.com/.netlify/functions/file-proxy?b=product-photos&p=5e7b388b-e6c2-4e35-8d22-f2d36957eee8%2Fproducts%2F1794891428879_cdeffd_Control_module_with_orange_connector-1.jpg&t=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTQ4OTE0MzAsImV4cCI6MjExMDI1MTQzMCwic3ViIjoiNWU3YjM4OGItZTZjMi00ZTM1LThkMjItZjJkMzY5NTdlZWU4IiwiYiI6InByb2R1Y3QtcGhvdG9zIiwicCI6IjVlN2IzODhiLWU2YzItNGUzNS04ZDIyLWYyZDM2OTU3ZWVlOC9wcm9kdWN0cy8xNzk0ODkxNDI4ODc5X2NkZWZmZF9Db250cm9sX21vZHVsZV93aXRoX29yYW5nZV9jb25uZWN0b3ItMS5qcGciLCJwdXJwb3NlIjoiYmxvYiJ9.w9QKAh3s04usqPXzq30O667xuzlTcP5rk4sOKReIECw",
+      "orientation": "Square to the marked face, STAR POWER rail and backup buttons at the top, output plugs below, input connector left and antenna right.",
+      "alt": "Blue anodised Safiery STAR-Power with twelve backup buttons along the top rail, an orange power input on the left, a stub antenna on the right, a six-way screw terminal block between two push-in plugs below, and engraved channel and rating markings.",
+      "creator": "Device Library (AI-assisted SVG illustration)",
+      "permission": "Original catalog illustration; reference photo not redistributed.",
+      "notes": "Proportions, button positions, holes, connector layout and marking text follow the manufacturer's front photograph. Copper circuit traces and the phoenix logo are simplified. QR code and certification marks are representative, not scannable or legible at catalog size."
+    },
+    "left": {
+      "status": "unverified",
+      "reason": "No side photograph or drawing found.",
+      "sourceIds": [
+        "product"
+      ],
+      "asset": "NA"
+    },
+    "right": {
+      "status": "unverified",
+      "reason": "No side photograph or drawing found.",
+      "sourceIds": [
+        "product"
+      ],
+      "asset": "NA"
+    },
+    "top": {
+      "status": "unverified",
+      "reason": "No top photograph or drawing found.",
+      "sourceIds": [
+        "product"
+      ],
+      "asset": "NA"
+    },
+    "bottom": {
+      "status": "unverified",
+      "reason": "No connector-edge photograph found; the front photo shows the plugs only face-on.",
+      "sourceIds": [
+        "product"
+      ],
+      "asset": "NA"
+    },
+    "back": {
+      "status": "unverified",
+      "reason": "No rear photograph found.",
+      "sourceIds": [
+        "product"
+      ],
+      "asset": "NA"
+    },
+    "axonometric": {
+      "status": "unverified",
+      "reason": "The store lists an angled photograph, but it did not download from the public link and its projection is unknown.",
+      "sourceIds": [
+        "feed"
+      ],
+      "asset": "NA"
+    }
+  },
+  "specifications": {
+    "dimensions": {
+      "sourceIds": [
+        "manual",
+        "sheet",
+        "product"
+      ],
+      "published": {
+        "original": "160 × 120 × 28mm",
+        "values": [
+          {
+            "value": 160,
+            "unit": "mm"
+          },
+          {
+            "value": 120,
+            "unit": "mm"
+          },
+          {
+            "value": 28,
+            "unit": "mm"
+          }
+        ],
+        "conditions": "Axis order and datum not stated. Not stated whether the antenna, orange input connector or plugs are included."
+      },
+      "overallWidth": "NA",
+      "overallHeight": "NA",
+      "overallDepth": "NA",
+      "mass": "NA"
+    },
+    "package": {
+      "sourceIds": [
+        "feed"
+      ],
+      "length": {
+        "value": 140,
+        "unit": "mm"
+      },
+      "width": {
+        "value": 205,
+        "unit": "mm"
+      },
+      "height": {
+        "value": 45,
+        "unit": "mm"
+      },
+      "mass": {
+        "value": 0.5,
+        "unit": "kg",
+        "conditions": "Shipping weight"
+      }
+    },
+    "mounting": {
+      "sourceIds": [
+        "product",
+        "legacyManual",
+        "photo"
+      ],
+      "location": "Main distribution panel in the rear of a vehicle, motorhome, van or caravan; not the engine bay or the cabin (product page).",
+      "height": {
+        "max": 2,
+        "unit": "m",
+        "conditions": "Install less than 2 m from the ground so it can be reached without a ladder (product page; legacy manual)."
+      },
+      "fasteners": "Four corner holes are visible on the front face in the manufacturer's photograph. Fastener size and spacing are not published.",
+      "holePattern": "NA"
+    },
+    "environment": {
+      "sourceIds": [
+        "product",
+        "feed",
+        "manual",
+        "photo",
+        "victronGx"
+      ],
+      "ingress": "IP54 (product page and store feed)",
+      "construction": "Anodised aluminium case, grounded (manual p. 2)",
+      "approvals": [
+        "CE and UKCA (unit marking; Victron GX manual 6.15)",
+        "E57 10R-062217 vehicle EMC approval mark (unit marking); Victron lists eMARK",
+        "RoHS and WEEE marks (unit marking)"
+      ],
+      "warning": "Unit marked SHARP EDGES.",
+      "operatingTemperature": "NA",
+      "storageTemperature": "NA",
+      "limits": "NA"
+    },
+    "power": {
+      "sourceIds": [
+        "manual",
+        "sheet",
+        "photo"
+      ],
+      "mainDc": {
+        "min": 12.6,
+        "max": 24,
+        "unit": "V",
+        "original": "12.6–24VDC",
+        "conditions": "Nameplate voltage, input and output (unit marking, 2026 manual and spec sheet)"
+      },
+      "nominalDc": [
+        {
+          "value": 12,
+          "unit": "V"
+        },
+        {
+          "value": 24,
+          "unit": "V"
+        }
+      ],
+      "maximumOutputTotal": {
+        "value": 100,
+        "unit": "A",
+        "conditions": "Combined output of all channels (unit marking OUTPUT TOTAL 100A; manual p. 10; spec sheet)"
+      },
+      "inputMarking": "INPUT + 12.6-24VDC 100A",
+      "supplyProtection": "Fuse the positive supply to protect the cable and controller (manual p. 5). Manufacturer fuse value: see gaps.",
+      "consumption": "NA"
+    },
+    "switching": {
+      "sourceIds": [
+        "manual",
+        "sheet",
+        "product",
+        "photo",
+        "victronGx"
+      ],
+      "outputCount": 12,
+      "polarity": "Positive switching only. Load returns go directly to ground or battery negative, never back to the controller.",
+      "highCurrent": {
+        "channels": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "maximumPerChannel": {
+          "value": 30,
+          "unit": "A"
+        },
+        "dimming": false,
+        "functions": "On/off only (product page; legacy manual)",
+        "terminal": "Screw terminal block",
+        "conductor": {
+          "value": 6,
+          "unit": "mm²",
+          "conditions": "Output leads on the 30 A channels (manual p. 5)"
+        }
+      },
+      "lowCurrent": {
+        "channels": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "maximumPerChannel": {
+          "value": 10,
+          "unit": "A"
+        },
+        "dimming": true,
+        "pwmFrequency": {
+          "value": 120,
+          "unit": "Hz",
+          "conditions": "Victron GX manual 6.15, STAR range"
+        },
+        "terminal": "Push connectors"
+      },
+      "modes": "Victron GX: latched, momentary and dimming. Safiery app: each channel + dimmable, + non-dimmable, − dimmable or − non-dimmable, limited on STAR-Power to positive types; 30 A channels are on/off only.",
+      "control": "Up to 6 switch buttons per channel; dual-channel control by double press; master and sub-master buttons.",
+      "backupButtons": "12 manual buttons on the face drive the outputs directly, overriding software commands, and work with CAN, Bluetooth and Wi-Fi down.",
+      "shortCircuit": "Fuseless hardware cut-off. Safiery: opens the output in 80 µs. Victron GX manual: within 80 ms. See gaps.",
+      "powerUpState": "Optional Remember channel states after power recycle setting (manual p. 15). Default not stated.",
+      "suggestedLoads": "30 A channels for light bars, work lights, single-stage compressors of 30 A or less and ovens of about 15 A. Do not switch a fridge with a STAR controller (manual p. 10).",
+      "limits": "NA"
+    },
+    "ports": {
+      "sourceIds": [
+        "manual",
+        "photo",
+        "legacyManual"
+      ],
+      "input": {
+        "label": "INPUT +",
+        "function": "Positive supply on the orange connector, left side",
+        "connector": "NA"
+      },
+      "outH": {
+        "label": "30A/CHANNEL 1–6",
+        "function": "Outputs 1–6 on a six-way screw terminal block, centre bottom",
+        "connector": "NA"
+      },
+      "outL": {
+        "label": "10A/CHANNEL 7–12",
+        "function": "Outputs 7–12 on a push-in plug, right bottom, marked 7/10, 8/11 and 9/12",
+        "connector": "NA"
+      },
+      "control": {
+        "label": "1, 2, CAN L, CAN H, GND, GND",
+        "function": "Left bottom plug: CAN L, CAN H, two wired inputs and two grounds for redundancy",
+        "connector": "NA"
+      },
+      "nmea": "Conflicting; see gaps.",
+      "antenna": "External stub antenna, right side, Bluetooth and Wi-Fi",
+      "buttons": "Left: programming mode (hold 10 s). Right: exit programming (hold 10 s). Twelve small backup buttons along the top rail.",
+      "indicators": "LED bars: channel status (red when on) and Wi-Fi status (cyan when connected); deep blue in programming mode."
+    },
+    "nmea2000": {
+      "sourceIds": [
+        "manual",
+        "sheet",
+        "victronGx",
+        "nmeaPgns"
+      ],
+      "scope": "Safiery lists CAN (NMEA 2000). Enable the NMEA 2000 service for Victron integration and MFDs, and the CAN service for CAN keypads and J1939 devices (manual p. 13). Victron GX devices support STAR-Power in the Switch pane over VE.Can (GX manual 4.6, 6.15). Safiery publishes no PGN list.",
+      "services": [
+        "CAN",
+        "MQTT",
+        "NMEA 2000",
+        "Bluetooth",
+        "Matter"
+      ],
+      "transmitPgns": "NA",
+      "receivePgns": "NA",
+      "pgnUpdateRates": "NA",
+      "loadEquivalencyNumber": "NA",
+      "relatedPgnFields": {
+        "127501": "Switch bank status: status of up to 28 binary devices in a bank",
+        "127502": "Switch bank control (deprecated): commands to up to 28 binary devices"
+      },
+      "cabling": "STAR-Power needs an NMEA cable with open wires: white (CAN H) and blue (CAN L) to the marked pins of the left plug; red and black can power CAN keypads (manual p. 19). Two 120 Ω terminators; drops of 6 m or less; STAR backbone up to 40 m.",
+      "victron": "Isolated CAN interface to VE.Can; up to 128 devices with auto-discovery; connect to the GX VE.Can port, not VE.Bus (Victron GX manual 6.15)."
+    },
+    "wireless": {
+      "sourceIds": [
+        "manual",
+        "product"
+      ],
+      "bluetooth": "Bluetooth Long Range; up to 80 wireless switches per system",
+      "wifi": "Wi-Fi access point for programming (network STAR-XXX, browser at 172.24.24.1) and Matter",
+      "range": "100 m line of sight; about 40 m in a typical cabin or RV install",
+      "restriction": "Matter and Bluetooth switches cannot be used at the same time.",
+      "firmwareUpdate": "Safiery Connect app (iOS and Android), free of charge"
+    },
+    "warranty": {
+      "sourceIds": [
+        "manual",
+        "sheet"
+      ],
+      "standard": {
+        "value": 5,
+        "unit": "years",
+        "conditions": "From date of purchase by the original end user; excludes connecting a load return to the controller or exceeding channel or controller ratings."
+      }
+    }
+  },
+  "gaps": [
+    {
+      "field": "specifications.power.mainDc",
+      "status": "unverified",
+      "reason": "The unit marking, 2026 manual and spec sheet give 12.6–24 V DC. The product page lists a 10–32 V DC voltage range, as does the V2.4 legacy manual. The nameplate value is recorded.",
+      "sourceIds": [
+        "photo",
+        "manual",
+        "sheet",
+        "product",
+        "legacyManual"
+      ]
+    },
+    {
+      "field": "specifications.power.maximumOutputTotal",
+      "status": "unverified",
+      "reason": "The unit marking, 2026 manual and spec sheet give 100 A combined output. The V2.4 legacy manual says 80 A nominal, 100 A surge on its STAR-Power diagram and 150 A overall in its text.",
+      "sourceIds": [
+        "photo",
+        "manual",
+        "sheet",
+        "legacyManual"
+      ]
+    },
+    {
+      "field": "specifications.power.supplyProtection",
+      "status": "unverified",
+      "reason": "The 2026 manual and store feed give no fuse value, only to fuse the cable and controller per local requirements. The product page and the V2.4 legacy manual give a 16 mm² minimum supply wire and a 150 A maximum fuse.",
+      "sourceIds": [
+        "manual",
+        "feed",
+        "product",
+        "legacyManual"
+      ],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.ports.nmea",
+      "status": "unverified",
+      "reason": "The 2026 manual connects CAN through open wires on the left plug. The V2.4 manual shows a 5-pin NMEA connector reserved for a second CAN port, not used in version 1. The product page lists 2 CAN ports with NMEA-style connectors, and the Victron GX manual says the STAR range has an NMEA waterproof connector for cable ASS030520200. The front photo shows no M12 socket; the sides were not photographed.",
+      "sourceIds": [
+        "manual",
+        "legacyManual",
+        "product",
+        "victronGx",
+        "photo"
+      ],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.switching.shortCircuit",
+      "status": "unverified",
+      "reason": "Safiery states 80 microseconds; the Victron GX manual states within 80 ms.",
+      "sourceIds": [
+        "manual",
+        "victronGx"
+      ]
+    },
+    {
+      "field": "specifications.nmea2000.transmitPgns",
+      "status": "notPublished",
+      "reason": "Neither Safiery manual nor the spec sheet lists PGNs. The Victron GX manual confirms Switch pane support but not the messages used. Victron's VE.Can digital switching protocol (VREG 0xDF on PGN 61184, labels on 130060) is a candidate, but no source states that STAR-Power implements it.",
+      "sourceIds": [
+        "manual",
+        "sheet",
+        "legacyManual",
+        "victronGx"
+      ],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.nmea2000.receivePgns",
+      "status": "notPublished",
+      "reason": "No receive list published. MFD and GX control is documented without message details.",
+      "sourceIds": [
+        "manual",
+        "sheet",
+        "victronGx"
+      ],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.dimensions.overallDepth",
+      "status": "unverified",
+      "reason": "160 × 120 × 28 mm is published without axis order or whether the antenna, input connector and plugs are included. No dimensioned drawing found.",
+      "sourceIds": [
+        "manual",
+        "sheet"
+      ]
+    },
+    {
+      "field": "specifications.mounting.holePattern",
+      "status": "notPublished",
+      "reason": "No drawing with hole positions, fastener size or clearances found.",
+      "sourceIds": [
+        "manual",
+        "sheet",
+        "product"
+      ],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.environment.limits",
+      "status": "notPublished",
+      "reason": "Operating and storage temperature, humidity, vibration and certificate scope not found.",
+      "sourceIds": [
+        "manual",
+        "sheet",
+        "product"
+      ],
+      "value": "NA"
+    },
+    {
+      "field": "specifications.switching.limits",
+      "status": "notPublished",
+      "reason": "No derating, inrush, idle consumption or default output states published.",
+      "sourceIds": [
+        "manual",
+        "sheet"
+      ],
+      "value": "NA"
+    }
+  ]
+}

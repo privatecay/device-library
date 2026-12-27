@@ -22,6 +22,11 @@ manufacturer document before choosing protection, connecting power or cutting a 
   rated 10 A (OUT-L, outputs 5–16, dimmable). The total is limited to 150 A at
   40 °C. The simulated bank has one channel per output, in the same order.
   Resolve 65 vs 68 mm depth before fitting.
+- [Safiery STAR-Power](safiery/star-power/specifications.json) —
+  `SDS-PWRM-1224-1`. Six 30 A on/off and six 10 A dimmable outputs, positive
+  switching only, 100 A combined at the 12.6–24 V DC nameplate rating. Safiery's
+  older manual and product page disagree on voltage, total current, supply fuse
+  and the NMEA connector; check `gaps`. No PGN list is published.
 - [Simrad NAC-2](simrad/nac-2/specifications.json) — `000-13249-001`, the
   computer only. 8 A continuous drive output. The installation guide says
   12 A peak while other Simrad documents say 16 A. Confirm the revision and
