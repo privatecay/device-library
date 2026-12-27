@@ -84,6 +84,31 @@
       "evidence": "Lists Safiery STAR-Power as a supported Switch pane device and describes the STAR range VE.Can connection, output modes and certifications.",
       "accessed": "2026-12-27"
     },
+    "venus370": {
+      "publisher": "Victron Energy",
+      "title": "Introducing Venus OS 3.70",
+      "url": "https://www.victronenergy.com/blog/2026/02/25/introducing-venus-os-3-70",
+      "section": "Switch pane; Safiery STAR digital switching",
+      "evidence": "Venus OS 3.70 adds native support for STAR-Power, STAR-Light and STAR-Rover connected via VE.Can, controlled from the GX switch pane.",
+      "accessed": "2026-12-27"
+    },
+    "vregs": {
+      "publisher": "Victron Energy",
+      "title": "VE.Can registers - public",
+      "revision": "v24, 27-10-2026",
+      "url": "https://www.victronenergy.com/upload/documents/VE.Can-registers-public.pdf",
+      "section": "1.1 Introduction (proprietary messages, VREG format); 1.6 Page 0xDF Digital Switching",
+      "evidence": "Defines VE.Can switching devices: any device supporting VREG 0xDF01 is presented as a switching device on Venus OS. Registers travel in PGN 61184 (0xEF00) with header 0x66 0x99; labels in PGN 130060; measurements in PGN 127751. Does not name STAR-Power.",
+      "accessed": "2026-12-27"
+    },
+    "safieryGuide": {
+      "publisher": "Safiery University",
+      "title": "Definitive Guide to Safiery Digital Switching Controllers",
+      "url": "https://university.safiery.com/view/836384990",
+      "section": "pp. 9 NMEA 2000 compatibility; 11–13 Victron integration, Cerbo GX configuration and Digital Switching page",
+      "evidence": "STAR controllers appear in the GX device list over VE.Can at 250 kbit/s; channel names are set from the GX; the Victron page shows custom name, on/off, dimming 0–100% and current draw where supported. Up to 24 controllers per VE.Can bus tested.",
+      "accessed": "2026-12-27"
+    },
     "nmeaPgns": {
       "publisher": "NMEA",
       "title": "NMEA 2000 PGN field descriptions",
@@ -383,9 +408,12 @@
         "manual",
         "sheet",
         "victronGx",
+        "venus370",
+        "vregs",
+        "safieryGuide",
         "nmeaPgns"
       ],
-      "scope": "Safiery lists CAN (NMEA 2000). Enable the NMEA 2000 service for Victron integration and MFDs, and the CAN service for CAN keypads and J1939 devices (manual p. 13). Victron GX devices support STAR-Power in the Switch pane over VE.Can (GX manual 4.6, 6.15). Safiery publishes no PGN list.",
+      "scope": "Safiery lists CAN (NMEA 2000). Enable the NMEA 2000 service for Victron integration and MFDs, and the CAN service for CAN keypads and J1939 devices (manual p. 13). Venus OS 3.70 supports STAR-Power natively in the GX Switch pane over VE.Can at 250 kbit/s, where channel names are set and each channel shows name, on/off, dimming and current where supported. Victron defines such switching devices by its proprietary digital switching registers (VREG page 0xDF, PGN 61184). Safiery publishes no PGN list, so the message set is inferred, not confirmed.",
       "services": [
         "CAN",
         "MQTT",
@@ -398,8 +426,10 @@
       "pgnUpdateRates": "NA",
       "loadEquivalencyNumber": "NA",
       "relatedPgnFields": {
+        "61184": "Victron VREG digital switching registers 0xDF00–0xDF13: channel capabilities, module state, channel count, types, status and control",
         "127501": "Switch bank status: status of up to 28 binary devices in a bank",
-        "127502": "Switch bank control (deprecated): commands to up to 28 binary devices"
+        "127502": "Switch bank control (deprecated): commands to up to 28 binary devices",
+        "130060": "Label: channel names, units and option texts for Victron digital switching"
       },
       "cabling": "STAR-Power needs an NMEA cable with open wires: white (CAN H) and blue (CAN L) to the marked pins of the left plug; red and black can power CAN keypads (manual p. 19). Two 120 Ω terminators; drops of 6 m or less; STAR backbone up to 40 m.",
       "victron": "Isolated CAN interface to VE.Can; up to 128 devices with auto-discovery; connect to the GX VE.Can port, not VE.Bus (Victron GX manual 6.15)."
@@ -488,12 +518,15 @@
     {
       "field": "specifications.nmea2000.transmitPgns",
       "status": "notPublished",
-      "reason": "Neither Safiery manual nor the spec sheet lists PGNs. The Victron GX manual confirms Switch pane support but not the messages used. Victron's VE.Can digital switching protocol (VREG 0xDF on PGN 61184, labels on 130060) is a candidate, but no source states that STAR-Power implements it.",
+      "reason": "Neither Safiery manual nor the spec sheet lists PGNs. Venus OS 3.70 supports STAR-Power natively, and Victron's VE.Can register document says Venus OS presents devices supporting VREG 0xDF01 as switching devices, so VREG page 0xDF on PGN 61184 is the likely transport. No source names STAR-Power's messages, rates, channel indexing or 130060 label fields, and no source mentions 127501 or 127502.",
       "sourceIds": [
         "manual",
         "sheet",
         "legacyManual",
-        "victronGx"
+        "victronGx",
+        "venus370",
+        "vregs",
+        "safieryGuide"
       ],
       "value": "NA"
     },

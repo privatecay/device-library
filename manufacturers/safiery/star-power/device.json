@@ -16,5 +16,7 @@
     "Matter",
     "Wi-Fi"
   ],
-  "simulatedPGNs": []
+  "simulatedPGNs": [
+    61184
+  ]
 }

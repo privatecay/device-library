@@ -26,7 +26,9 @@ manufacturer document before choosing protection, connecting power or cutting a 
   `SDS-PWRM-1224-1`. Six 30 A on/off and six 10 A dimmable outputs, positive
   switching only, 100 A combined at the 12.6–24 V DC nameplate rating. Safiery's
   older manual and product page disagree on voltage, total current, supply fuse
-  and the NMEA connector; check `gaps`. No PGN list is published.
+  and the NMEA connector; check `gaps`. No PGN list is published. The simulation
+  follows Victron's VE.Can digital switching registers (PGN 61184), which Venus OS
+  uses for STAR controllers; its channel indexing and rates are assumptions.
 - [Simrad NAC-2](simrad/nac-2/specifications.json) — `000-13249-001`, the
   computer only. 8 A continuous drive output. The installation guide says
   12 A peak while other Simrad documents say 16 A. Confirm the revision and

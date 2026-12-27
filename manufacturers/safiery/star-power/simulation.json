@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "ch1": {
+      "label": "Channel 1 (30 A)",
+      "min": 0,
+      "max": 1,
+      "step": 1
+    },
+    "ch2": {
+      "label": "Channel 2 (30 A)",
+      "min": 0,
+      "max": 1,
+      "step": 1
+    },
+    "ch3": {
+      "label": "Channel 3 (30 A)",
+      "min": 0,
+      "max": 1,
+      "step": 1
+    },
+    "ch4": {
+      "label": "Channel 4 (30 A)",
+      "min": 0,
+      "max": 1,
+      "step": 1
+    },
+    "ch5": {
+      "label": "Channel 5 (30 A)",
+      "min": 0,
+      "max": 1,
+      "step": 1
+    },
+    "ch6": {
+      "label": "Channel 6 (30 A)",
+      "min": 0,
+      "max": 1,
+      "step": 1
+    },
+    "ch7": {
+      "label": "Channel 7 (10 A)",
+      "min": 0,
+      "max": 1,
+      "step": 1
+    },
+    "ch8": {
+      "label": "Channel 8 (10 A)",
+      "min": 0,
+      "max": 1,
+      "step": 1
+    },
+    "ch9": {
+      "label": "Channel 9 (10 A)",
+      "min": 0,
+      "max": 1,
+      "step": 1
+    },
+    "ch10": {
+      "label": "Channel 10 (10 A)",
+      "min": 0,
+      "max": 1,
+      "step": 1
+    },
+    "ch11": {
+      "label": "Channel 11 (10 A)",
+      "min": 0,
+      "max": 1,
+      "step": 1
+    },
+    "ch12": {
+      "label": "Channel 12 (10 A)",
+      "min": 0,
+      "max": 1,
+      "step": 1
+    },
+    "dim7": {
+      "label": "Channel 7 dimming (%)",
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    "dim8": {
+      "label": "Channel 8 dimming (%)",
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    "dim9": {
+      "label": "Channel 9 dimming (%)",
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    "dim10": {
+      "label": "Channel 10 dimming (%)",
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    "dim11": {
+      "label": "Channel 11 dimming (%)",
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    "dim12": {
+      "label": "Channel 12 dimming (%)",
+      "min": 0,
+      "max": 100,
+      "step": 1
+    }
+  },
+  "deviceClass": 30,
+  "deviceFunction": 140,
+  "productCode": 1224,
+  "instanceGroup": "digital-switching",
+  "defaults": {
+    "modelId": "STAR-Power",
+    "manufacturerCode": 2046,
+    "values": {
+      "ch1": 0,
+      "ch2": 0,
+      "ch3": 0,
+      "ch4": 0,
+      "ch5": 0,
+      "ch6": 0,
+      "ch7": 0,
+      "ch8": 0,
+      "ch9": 0,
+      "ch10": 0,
+      "ch11": 0,
+      "ch12": 0,
+      "dim7": 100,
+      "dim8": 100,
+      "dim9": 100,
+      "dim10": 100,
+      "dim11": 100,
+      "dim12": 100
+    }
+  }
+}
