@@ -90,7 +90,7 @@ if (Buffer.byteLength(feed) > 8 * 1024 * 1024) throw new Error("Lab feed exceeds
 write("lab-catalog.json", feed);
 
 // Start with a spread of illustrated equipment, then group by make and model.
-const featured = ["navigation", "battery", "multisensor", "wind", "s270", "switch"];
+const featured = ["navigation", "battery", "multisensor", "wind", "yacht-devices-ydeg-04", "switch"];
 const rank = id => featured.includes(id) ? featured.indexOf(id) : featured.length;
 items.sort((a, b) => rank(a.id) - rank(b.id) || a.manufacturer.localeCompare(b.manufacturer, "en") ||
   a.model.localeCompare(b.model, "en", { numeric: true }));

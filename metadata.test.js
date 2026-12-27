@@ -72,7 +72,8 @@ test("YDEG-04 connector variants share one record with distinct network and tran
   const roles = n => messages.find(m => m.number === n)?.roles.toSorted();
   assert.equal(messages.length, 31);
   assert.deepEqual(roles(126208), ["rx", "tx"]);
-  assert.deepEqual(roles(127488), ["gateway"]);
+  assert.deepEqual(roles(127488), ["gateway", "sim"]);
+  assert.deepEqual(roles(127493), ["gateway"]);
   assert.deepEqual(roles(130316), ["gateway", "rx"]);
   assert.equal(roles(61444), undefined); // Engine-side J1939, not NMEA 2000.
 });

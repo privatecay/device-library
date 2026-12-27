@@ -40,7 +40,7 @@
     "ENGINE_CAN_SPEED": 500
   },
   "defaults": {
-    "modelId": "Hyundai SeasAll S270",
+    "modelId": "YDEG-04",
     "manufacturerCode": 717,
     "values": {
       "rpm": 2450,

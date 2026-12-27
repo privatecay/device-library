@@ -2,7 +2,7 @@
   "manufacturer": "Yacht Devices",
   "model": "YDEG-04",
   "profile": "yacht-devices-ydeg-04",
-  "description": "Engine gateway that converts compatible engine and generator CAN data to NMEA 2000 for display on a chartplotter.",
+  "description": "Engine gateway that converts compatible engine and generator CAN data to NMEA 2000 for display on a chartplotter. The simulation is a gateway set up for a Hyundai SeasAll S270 (PROTOCOLS=HYUNDAI).",
   "functions": [
     "Engine monitoring",
     "Transmission status",
@@ -19,5 +19,8 @@
     "SmartCraft 2.0",
     "BRP CAN"
   ],
-  "simulatedPGNs": []
+  "simulatedPGNs": [
+    127488,
+    127489
+  ]
 }

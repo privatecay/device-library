@@ -248,60 +248,6 @@
     <path d="M168 94A4 4 0 1 0 174 94M171 92V97" stroke="#39da88" stroke-width="1.4" fill="none"/>
   </symbol>
 
-  <symbol id="s270" viewBox="0 0 200 120">
-    <!-- Bell housing, block, sump and engine mounts. -->
-    <path d="M100 34 156 32 176 46 181 61 176 82 149 94H108Z" fill="url(#alloy)" stroke="#172731" stroke-width="2"/>
-    <path d="M150 37 165 47 170 63 162 83 143 88M156 42 162 57 156 80" fill="none" stroke="#4e697c" stroke-width="4"/>
-    <path d="M136 78 161 75 155 97 136 104H61L44 92 39 47 112 37Z" fill="url(#carbon)" stroke="#07131b" stroke-width="2"/>
-    <path d="M63 94 118 95 146 85 139 104 116 111H73Z" fill="url(#rim)" stroke="#162933"/>
-    <path d="M72 99H119L140 91M74 104H119L137 97" fill="none" stroke="#203b4f" stroke-width="2"/>
-    <path d="M34 90H52V104H62V110H22V104H34ZM145 85H160V98H175V104H135V98H145Z" fill="url(#alloy)" stroke="#152836" stroke-width="1.6"/>
-    <path d="M28 104H56M140 98H169" stroke="#f4fcff" stroke-width="1.5"/>
-    <path d="M108 48 153 37 160 74 119 91 92 74Z" fill="#346183" stroke="#0c2637" stroke-width="2"/>
-    <path d="M115 55 154 44M117 65 157 53M119 75 157 63M121 84 157 73" stroke="#0e2c42" stroke-width="4"/>
-    <path d="M115 53 154 42M117 63 157 51M119 73 157 61M121 82 157 71" stroke="#7299b5" stroke-width="1.7"/>
-    <!-- Turbocharger and charge-air hose. -->
-    <path d="M127 29Q139 11 158 20T171 44" fill="none" stroke="#0a141b" stroke-width="15"/>
-    <path d="M128 27Q139 10 158 19T171 43" fill="none" stroke="#3e5466" stroke-width="10"/>
-    <path d="M128 25Q144 6 163 21" fill="none" stroke="#91a4b2" stroke-width="2"/>
-    <path d="M151 12 147 25M161 16 154 27" stroke="#bed0db" stroke-width="3.5"/>
-    <circle cx="169" cy="44" r="15" fill="url(#alloy)" stroke="#132532" stroke-width="2"/>
-    <circle cx="172" cy="44" r="10" fill="#0a1823" stroke="#e1ecf3" stroke-width="2.5"/>
-    <path d="M172 37V51M165 44H179M167 39 177 49M167 49 177 39" stroke="#485f71" stroke-width="2"/>
-    <circle cx="172" cy="44" r="3" fill="url(#rim)"/>
-    <!-- Cast head and intake plenum. -->
-    <path d="M30 29 55 18 116 19 140 28 143 44 115 56 35 51Z" fill="url(#alloy)" stroke="#132333" stroke-width="2"/>
-    <path d="M38 29 56 14 98 9 133 15 143 26 122 41 56 40Z" fill="url(#carbon)" stroke="#637a8a" stroke-width="1.5"/>
-    <path d="M43 28 61 16 97 12 130 17 137 25 117 33H61Z" fill="#455f74"/>
-    <path d="M59 24 74 15 101 12 121 16 105 26 70 30Z" fill="#142433"/>
-    <path d="M74 27 88 15M81 26 95 14M88 25 102 14M95 24 108 15" stroke="#586f80" stroke-width="2"/>
-    <path d="M46 29 62 34H118L141 24 139 30 117 40H61L46 35Z" fill="url(#blue)"/>
-    <path d="M61 34H118L140 24" fill="none" stroke="#86d9fc" stroke-width="1.6"/>
-    <path d="M71 38H108" stroke="#d1f0ff" stroke-width="1.6"/>
-    <ellipse cx="54" cy="20" rx="8" ry="4" fill="#111f2a" stroke="#728795"/>
-    <path d="M49 19H59" stroke="#e9b135" stroke-width="2"/>
-    <!-- Coolant reservoir, accessory case and belt drive. -->
-    <path d="M32 39Q13 39 20 65L33 80" stroke="#07131d" stroke-width="12" fill="none"/>
-    <path d="M32 37Q13 37 20 63L33 78" stroke="#506371" stroke-width="7" fill="none"/>
-    <path d="M25 32H48V59L42 69H31L25 59Z" fill="url(#turned)" stroke="#172835" stroke-width="1.5"/>
-    <path d="M25 47H48V58H25Z" fill="#164a6b"/><path d="M25 48H48" stroke="#65c8ed"/>
-    <rect x="27" y="27" width="18" height="7" rx="2" fill="#982f22" stroke="#2d2120"/>
-    <ellipse cx="36" cy="27" rx="9" ry="3" fill="#ef6043"/>
-    <path d="M48 44 107 46 121 64 110 90 84 99 48 93 39 66Z" fill="url(#alloy)" stroke="#0d1b27" stroke-width="2"/>
-    <path d="M52 53 100 55 107 79 85 91 54 83Z" fill="url(#carbon)" stroke="#4d687b" stroke-width="3"/>
-    <path d="M43 62Q46 51 57 51L100 52Q113 52 111 67L98 91Q93 101 78 99L50 83Z" fill="none" stroke="#071018" stroke-width="6"/>
-    <use xlink:href="#pulley" transform="translate(55 65) scale(.83)"/>
-    <use xlink:href="#pulley" transform="translate(100 64) scale(.72)"/>
-    <use xlink:href="#pulley" x="82" y="84"/>
-    <use xlink:href="#pulley" transform="translate(76 57) scale(.49)"/>
-    <use xlink:href="#bolt" x="53" y="85"/><use xlink:href="#bolt" x="112" y="78"/>
-    <path d="M110 46Q131 42 131 61V78Q131 87 142 87H153" fill="none" stroke="#0b1822" stroke-width="12"/>
-    <path d="M110 44Q131 40 131 59V76Q131 85 142 85H153" fill="none" stroke="#435968" stroke-width="7"/>
-    <path d="M114 38V50M125 60H137M144 80V91" stroke="#c0d1de" stroke-width="4"/>
-    <path d="M151 53Q161 56 161 68T170 86" fill="none" stroke="#0b1b24" stroke-width="7"/>
-    <path d="M151 52Q161 55 161 67T170 85" fill="none" stroke="#7d929f" stroke-width="3"/>
-    <circle cx="118" cy="58" r="4" fill="#142734" stroke="#eeba49" stroke-width="2.5"/>
-  </symbol>
 
   <symbol id="switch" viewBox="0 0 200 120">
     <g stroke="#627889" stroke-linejoin="round">
@@ -446,5 +392,19 @@
     <rect x="28" y="85" width="144" height="30" rx="3" fill="url(#carbon)"/>
     <path d="M39 100h13m7 0h13m7 0h13m7 0h13" stroke="#b5bbc1" stroke-width="11"/>
     <path d="M129 100h12m6 0h15" stroke="#56a579" stroke-width="10"/>
+  </symbol>
+  <symbol id="yacht-devices-ydeg-04" viewBox="0 0 200 120">
+    <path d="M14 60Q14 20 60 22H96" fill="none" stroke="#101013" stroke-width="9"/>
+    <path d="M14 60Q14 20 60 22H96" fill="none" stroke="#3a393c" stroke-width="4"/>
+    <rect x="96" y="12" width="40" height="22" rx="2" fill="url(#alloy)"/>
+    <path d="M102 19H130V27H102Z" fill="#55514d"/>
+    <path d="M14 60Q14 98 58 96H70" fill="none" stroke="#101013" stroke-width="9"/>
+    <path d="M14 60Q14 98 58 96H70" fill="none" stroke="#3a393c" stroke-width="4"/>
+    <rect x="70" y="76" width="96" height="40" rx="3" fill="url(#carbon)"/>
+    <g fill="#f1f0ea" font-family="sans-serif" text-anchor="middle">
+      <text x="118" y="92" font-size="9" font-style="italic" font-weight="bold">Yacht Devices</text>
+      <text x="118" y="106" font-size="7">YDEG-04</text>
+    </g>
+    <rect x="166" y="86" width="20" height="20" rx="1" fill="url(#turned)"/>
   </symbol>
 </svg>
