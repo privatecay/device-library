@@ -18,9 +18,10 @@ manufacturer document before choosing protection, connecting power or cutting a 
   The [head-on illustration](victron-energy/orion-xs-12-12-50/images/front.svg)
   uses the manufacturer's square-on view, not its angled “front” photo.
 - [CZone Control 1](czone/control-1/specifications.json) — `80-911-0122-00`.
-  Eight inputs and 16 outputs: four rated 25 A and twelve rated 10 A.
-  The total is limited to 150 A at 40 °C. The simulated bank has 14 channels;
-  it is not a hardware pinout. Resolve 65 vs 68 mm depth before fitting.
+  Eight inputs and 16 outputs: four rated 25 A (OUT-H, outputs 1–4) and twelve
+  rated 10 A (OUT-L, outputs 5–16, dimmable). The total is limited to 150 A at
+  40 °C. The simulated bank has one channel per output, in the same order.
+  Resolve 65 vs 68 mm depth before fitting.
 - [Simrad NAC-2](simrad/nac-2/specifications.json) — `000-13249-001`, the
   computer only. 8 A continuous drive output. The installation guide says
   12 A peak while other Simrad documents say 16 A. Confirm the revision and

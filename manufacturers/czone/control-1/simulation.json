@@ -83,6 +83,18 @@
       "min": 0,
       "max": 3,
       "step": 1
+    },
+    "ch15": {
+      "label": "Channel 15",
+      "min": 0,
+      "max": 3,
+      "step": 1
+    },
+    "ch16": {
+      "label": "Channel 16",
+      "min": 0,
+      "max": 3,
+      "step": 1
     }
   },
   "deviceClass": 30,
@@ -106,7 +118,9 @@
       "ch11": 1,
       "ch12": 0,
       "ch13": 0,
-      "ch14": 0
+      "ch14": 0,
+      "ch15": 0,
+      "ch16": 0
     }
   }
 }
