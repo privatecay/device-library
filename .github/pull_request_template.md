@@ -1,6 +1,6 @@
 ## Equipment changes
 
-Use the [equipment checklist](https://github.com/privatecay/device-library/blob/main/EQUIPMENT_SPEC.md)
+Use the [equipment checklist](https://github.com/privatecay/marine-equipment-library/blob/main/EQUIPMENT_SPEC.md)
 to enrich entries in place. Missing information does not block listing.
 Remove this section for unrelated changes.
 

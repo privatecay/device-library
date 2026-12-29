@@ -22,7 +22,7 @@ const messages = db.PGNs.filter(p => !p.Fallback).map(p => ({
     resolution: ["NUMBER", "DURATION", "TIME", "DATE"].includes(f.FieldType) ? f.Resolution : undefined,
   })),
 }));
-const note = "Modified for the Device Library: selected message and field metadata, omitted fallback ranges, renamed keys.";
+const note = "Modified for the Marine Equipment Library: selected message and field metadata, omitted fallback ranges, renamed keys.";
 const header = JSON.stringify({ version, copyright: db.Copyright, note }).slice(0, -1);
 writeFileSync(new URL("../site/canboat.json", import.meta.url),
   `${header},\n"messages":[\n${messages.map(p => JSON.stringify(p)).join(",\n")}\n]}\n`);

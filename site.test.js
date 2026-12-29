@@ -176,12 +176,12 @@ test("static site builds from the library, resolves under a Pages subpath and ex
       assert.match(tag, /target="_blank"/, `${path} keeps off-site links in this window`);
       assert.match(tag, /rel="noopener noreferrer"/, path);
     }
-    const page = new URL(path, "https://example.org/device-library/");
+    const page = new URL(path, "https://example.org/marine-equipment-library/");
     for (const [, ref] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
       const url = new URL(ref, page);
       if (url.origin !== page.origin) continue;
-      assert.ok(url.pathname.startsWith("/device-library/"), ref);
-      const local = url.pathname.slice("/device-library/".length).replace(/\/$/, "/index.html") || "index.html";
+      assert.ok(url.pathname.startsWith("/marine-equipment-library/"), ref);
+      const local = url.pathname.slice("/marine-equipment-library/".length).replace(/\/$/, "/index.html") || "index.html";
       assert.ok(existsSync(join(output, local)), `${path} links to missing ${ref}`);
     }
   }

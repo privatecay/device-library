@@ -1,8 +1,8 @@
 {
-  "name": "@privatecay/device-library",
+  "name": "@privatecay/marine-equipment-library",
   "version": "0.1.0",
   "private": true,
-  "description": "Marine instrument catalog, illustrations and simulation profiles",
+  "description": "Marine equipment catalog, illustrations and simulation profiles",
   "type": "module",
   "exports": {
     ".": { "types": "./index.d.ts", "default": "./index.js" },

@@ -5,10 +5,10 @@ body:
   - type: markdown
     attributes:
       value: |
-        Check the [catalog](https://github.com/privatecay/device-library/tree/main/manufacturers) and [existing issues](https://github.com/privatecay/device-library/issues) for the model, aliases and part numbers.
+        Check the [catalog](https://github.com/privatecay/marine-equipment-library/tree/main/manufacturers) and [existing issues](https://github.com/privatecay/marine-equipment-library/issues) for the model, aliases and part numbers.
         Confirm the exact variant before suggesting changes. If you found duplicate entries, link both.
 
-        Follow [EQUIPMENT_SPEC.md](https://github.com/privatecay/device-library/blob/main/EQUIPMENT_SPEC.md). Use `NA` for missing facts or sources. Keep conflicting claims separate and mark unresolved ones as unverified.
+        Follow [EQUIPMENT_SPEC.md](https://github.com/privatecay/marine-equipment-library/blob/main/EQUIPMENT_SPEC.md). Use `NA` for missing facts or sources. Keep conflicting claims separate and mark unresolved ones as unverified.
   - type: input
     id: model
     attributes:

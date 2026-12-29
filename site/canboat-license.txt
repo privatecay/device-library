@@ -18,7 +18,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 
-Modified for the Device Library: selected message and field metadata, omitted fallback ranges, renamed keys.
+Modified for the Marine Equipment Library: selected message and field metadata, omitted fallback ranges, renamed keys.
 
 
                                  Apache License

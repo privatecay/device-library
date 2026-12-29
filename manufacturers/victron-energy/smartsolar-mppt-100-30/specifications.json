@@ -86,7 +86,7 @@
       "sourceIds": ["smartGallery","drawing"],
       "referenceUrl": "https://www.victronenergy.com/upload/documents/SmartSolar%20MPPT%20100-30%20%28top%29.png",
       "orientation": "Upright label and charge indicators, terminals down. Victron calls this view top.",
-      "creator": "Device library, original vector redraw",
+      "creator": "Marine Equipment Library, original vector redraw",
       "permission": "Original catalog illustration; reference photo not redistributed.",
       "notes": "100/30 face and indicator order taken from the labeled SmartSolar photograph. Proportions and mounting flanges follow the SCC110030210 drawing. QR code omitted; small compliance marks simplified."
     },
@@ -120,7 +120,7 @@
       "sourceIds": ["smartGallery","drawing","smartManual"],
       "referenceUrl": "https://www.victronenergy.com/upload/documents/SmartSolar%20MPPT%20100-30%20%28conn%29.png",
       "orientation": "Looking up at the connection edge with the labeled cover above the heat sink.",
-      "creator": "Device library, original vector redraw",
+      "creator": "Marine Equipment Library, original vector redraw",
       "permission": "Original catalog illustration; reference photo not redistributed.",
       "notes": "Connector detail from the 100/30 photo, projected square-on using the drawing's terminal elevation. Selector position is illustrative, not a charging recommendation."
     },

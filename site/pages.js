@@ -2,7 +2,7 @@ import { esc, icon, illustration, offsite } from "./shared.js";
 import { formatUnits, renderNotices, renderSpecs } from "./specs.js";
 import { directoryContent, pgnContent, productPgns } from "./pgn-pages.js";
 
-const repo = "https://github.com/privatecay/device-library";
+const repo = "https://github.com/privatecay/marine-equipment-library";
 const submit = `${repo}/issues/new?template=new-device-request.md`;
 const option = text => `<option>${esc(text)}</option>`;
 const unique = (items, key) => [...new Set(items.flatMap(item => item[key]))]
@@ -36,7 +36,7 @@ function page(view, title, description, items, content) {
   <header><div class="wrap bar">
     <a class="brand" href="${base}"><img src="${base}brand.svg" alt="">PrivateCay</a>
     <nav aria-label="Library">
-      <a href="${base}" ${section === "catalog" ? 'aria-current="page"' : ""}>Device library</a>
+      <a href="${base}" ${section === "catalog" ? 'aria-current="page"' : ""}>Library</a>
       <a href="${base}pgns/" ${section === "pgns" ? 'aria-current="page"' : ""}>PGNs</a>
       <a data-compare href="${base}compare/" ${view === "compare" ? 'aria-current="page"' : ""}>Compare <span id="total">0</span></a>
     </nav>
@@ -47,7 +47,7 @@ function page(view, title, description, items, content) {
     </div>
   </div></header>
   <main id="main">${content}</main>
-  <footer><div class="wrap"><span>PrivateCay &nbsp; / &nbsp; Device Library</span>
+  <footer><div class="wrap"><span>PrivateCay &nbsp; / &nbsp; Marine Equipment Library</span>
     ${offsite(submit, `Submit equipment ${icon("external")}`)}
     ${offsite(repo, `GitHub ${icon("external")}`)}
   </div></footer>
@@ -112,7 +112,7 @@ function filters(items) {
 
 export function catalogPage(items) {
   const count = items.length;
-  const title = "Marine Device Library";
+  const title = "Marine Equipment Library";
   return page("catalog", title, "Find marine equipment specifications, manuals, protocols and simulation profiles.", items, `
     <section class="hero"><div class="wrap">
       <h1>${title}</h1>
@@ -168,7 +168,7 @@ export function detailPage(item, device, items) {
   return page("device", title, device.description, items, `
     <div class="wrap detail">
       <div class="row crumbs">
-        <a data-return href="../../">${icon("back")}Device library</a>
+        <a data-return href="../../">${icon("back")}Marine Equipment Library</a>
         <button class="link" id="share">${icon("share")} Copy link</button>
       </div>
       <section class="product">
@@ -205,7 +205,7 @@ export function pgnDetailPage(entry, items) {
 export function comparePage(items) {
   return page("compare", "Compare devices", "Compare up to four marine devices side by side.", items, `
     <div class="wrap comparison">
-      <div class="row crumbs"><a data-return href="../">${icon("back")}Device library</a>
+      <div class="row crumbs"><a data-return href="../">${icon("back")}Marine Equipment Library</a>
         <button class="link" id="share">${icon("share")} Copy link</button></div>
       <div class="row"><h1>Compare devices</h1><a href="../" class="btn" data-return id="add-device">${icon("plus")} Add device</a></div>
       <p class="note">Select two to four devices. NA means unavailable, not zero. Check each model’s sources and qualifications before installation.</p>

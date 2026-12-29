@@ -1,12 +1,12 @@
-# PrivateCay Device Library
+# Marine Equipment Library
 
-**[Browse the live device catalog](https://privatecay.github.io/device-library/)** ·
-[Search NMEA 2000 PGNs](https://privatecay.github.io/device-library/pgns/)
+**[Browse the live device catalog](https://privatecay.github.io/marine-equipment-library/)** ·
+[Search NMEA 2000 PGNs](https://privatecay.github.io/marine-equipment-library/pgns/)
 
 This is the growing source catalog for
-[Marine Instrument Lab](https://github.com/privatecay/marine-instrument-lab).
+[Marine Equipment Simulator](https://github.com/privatecay/marine-equipment-simulator).
 It supplies device records, illustrations and NMEA 2000 simulation profiles
-for building virtual boats. Marine Instrument Lab uses a pinned version of
+for building virtual boats. Marine Equipment Simulator uses a pinned version of
 the library, so a newly listed device may not yet be available to simulate.
 
 You can search and compare equipment on the website without installing the
@@ -39,10 +39,10 @@ and refresh. The generated `dist/` directory can be served under any base path.
 
 ### NMEA 2000 PGNs
 
-Open the [PGN directory](https://privatecay.github.io/device-library/pgns/) to search by decimal or hexadecimal
+Open the [PGN directory](https://privatecay.github.io/marine-equipment-library/pgns/) to search by decimal or hexadecimal
 number, name, field or device. Filter by native transmit/receive support,
 gateway translation or simulator output. Each `pgns/<number>/` page links
-back to the relevant devices. For example, [127508](https://privatecay.github.io/device-library/pgns/127508/)
+back to the relevant devices. For example, [127508](https://privatecay.github.io/marine-equipment-library/pgns/127508/)
 shows the Control 1's native battery voltage field and the SmartShunt's
 gateway and simulated messages separately. **Reference only** links connect a
 documented function to a related standard field when the model's PGNs are
@@ -63,7 +63,7 @@ Normal builds and previews require no downloads.
 
 The [Pages workflow](.github/workflows/pages.yml) tests and builds pull requests.
 After a successful build on `main`, GitHub Actions publishes only `dist/`
-to the [live catalog](https://privatecay.github.io/device-library/).
+to the [live catalog](https://privatecay.github.io/marine-equipment-library/).
 The workflow can also be run manually from `main`. The submission and correction
 links use the repository's public [GitHub issue forms](.github/ISSUE_TEMPLATE).
 Never commit private data or third-party assets without redistribution rights,
@@ -71,8 +71,8 @@ even if the site generator excludes them.
 
 ## Use the data
 
-Pages publishes [lab-catalog.json](https://privatecay.github.io/device-library/lab-catalog.json)
-for Marine Instrument Lab. This single offline snapshot contains `version: 1`,
+Pages publishes [lab-catalog.json](https://privatecay.github.io/marine-equipment-library/lab-catalog.json)
+for Marine Equipment Simulator. This single offline snapshot contains `version: 1`,
 the deployed Git `revision` (`local` in previews), and a `devices` array.
 Each record includes the stable profile ID, public summary, specifications,
 simulation definition or `null`, and approved artwork keyed by view with
@@ -144,7 +144,7 @@ manufacturer has only one model. There is no draft queue. See the
    For a simulator profile include editable fields, valid defaults and
    simulated sender information, plus a matching `instruments.svg` symbol.
    New message behavior belongs in
-   [Marine Instrument Lab](https://github.com/privatecay/marine-instrument-lab).
+   [Marine Equipment Simulator](https://github.com/privatecay/marine-equipment-simulator).
 5. Run `node --test` (includes the catalog-wide duplicate check) and review
    the facts and artwork provided.
 

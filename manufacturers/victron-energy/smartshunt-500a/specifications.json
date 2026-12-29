@@ -50,7 +50,7 @@
       "sourceIds": ["gallery","drawing"],
       "referenceUrl": "https://www.victronenergy.com/upload/documents/SmartShunt%20500A-50mV%20%28front%29.png",
       "orientation": "Square to the labeled electronics face, bolts above and mounting feet below.",
-      "creator": "Device library, original vector redraw",
+      "creator": "Marine Equipment Library, original vector redraw",
       "permission": "Original catalog illustration; reference photo not redistributed.",
       "notes": "The 500A/50mV marking, VE.Direct socket and two-position spring connector match the SHU050150050 drawing. QR code omitted. No IP65 cable tails."
     },
@@ -73,7 +73,7 @@
       "sourceIds": ["gallery","drawing"],
       "referenceUrl": "https://www.victronenergy.com/upload/documents/SmartShunt%20500A-50mV%20%28top%29.png",
       "orientation": "Looking down the two bolt axes with the labeled electronics module nearest the viewer.",
-      "creator": "Device library, original vector redraw",
+      "creator": "Marine Equipment Library, original vector redraw",
       "permission": "Original catalog illustration; reference photo not redistributed.",
       "notes": "Terminal legends from the standard 500 A photo. The plan drawing establishes bolt and mounting-hole centers."
     },
@@ -89,7 +89,7 @@
       "sourceIds": ["gallery","drawing"],
       "referenceUrl": "https://www.victronenergy.com/upload/documents/SmartShunt%20500A-50mV%20%28back%29.png",
       "orientation": "Square to the exposed shunt blocks opposite the blue label, mounting feet down.",
-      "creator": "Device library, original vector redraw",
+      "creator": "Marine Equipment Library, original vector redraw",
       "permission": "Original catalog illustration; reference photo not redistributed.",
       "notes": "Block markings and exposed elements drawn from Victron's standard 500 A rear photograph."
     },

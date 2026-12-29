@@ -71,7 +71,7 @@
       "sourceIds": ["product","drawingUniversal"],
       "referenceUrl": "https://www.victronenergy.com/upload/documents/Smart%20IP43%20Charger%2012V%2030A%203%20outputs%20%28top%29.png",
       "orientation": "Square to the upright labeled control face, terminals down. Victron calls this view top.",
-      "creator": "Device library, original vector redraw",
+      "creator": "Marine Equipment Library, original vector redraw",
       "permission": "Original catalog illustration; reference photo not redistributed.",
       "notes": "The photo itself reads 120-240V, 50-60Hz 470W, 12V 30A and 3 outputs. Mounting slots and proportions follow the PSC123053095 drawing. The removable AC cable and QR code are omitted."
     },
