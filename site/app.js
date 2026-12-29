@@ -19,17 +19,6 @@ function message(text) {
   timer = setTimeout(() => { $("message").textContent = ""; }, 3000);
 }
 
-function setTheme() {
-  $("theme").setAttribute("aria-pressed", String(document.documentElement.dataset.theme === "dark"));
-}
-setTheme();
-$("theme").onclick = () => {
-  const html = document.documentElement;
-  html.dataset.theme = html.dataset.theme === "dark" ? "light" : "dark";
-  storage("theme", html.dataset.theme);
-  setTheme();
-};
-
 const units = $("units");
 function updateUnits() {
   for (const el of document.querySelectorAll("[data-imperial]")) {
@@ -301,8 +290,6 @@ window.addEventListener("pageshow", event => {
   if (!event.persisted) return;
   picked = saved();
   units.value = storage("units") === "Imperial" ? "Imperial" : "Metric";
-  document.documentElement.dataset.theme = storage("theme") === "dark" ? "dark" : "light";
-  setTheme();
   updateUnits();
   sync();
 });

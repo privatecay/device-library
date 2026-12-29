@@ -74,7 +74,7 @@ function directoryRow({ number, name, variants, devices }) {
 
 export function directoryContent(entries, license) {
   const linked = entries.filter(entry => entry.devices.length).length;
-  return `<section class="hero"><div class="wrap">
+  return `<section class="page-head"><div class="wrap">
     <h1>NMEA 2000 PGNs</h1>
     <p>${entries.length} parameter group numbers <i></i> ${linked} linked to devices</p>
     <label class="search">${icon("search")}

@@ -24,6 +24,7 @@ function page(view, title, description, items, content) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="${esc(description)}">
+  <meta name="theme-color" content="#f6f6f7">
   <title>${esc(title)} · PrivateCay</title>
   <link rel="icon" href="${base}brand.svg">
   <script src="${base}theme.js"></script>
@@ -33,24 +34,35 @@ function page(view, title, description, items, content) {
 </head>
 <body data-page="${view}" data-root="${base}">
   <a class="skip" href="#main">Skip to content</a>
-  <header><div class="wrap bar">
-    <a class="brand" href="${base}"><img src="${base}brand.svg" alt="">PrivateCay</a>
-    <nav aria-label="Library">
-      <a href="${base}" ${section === "catalog" ? 'aria-current="page"' : ""}>Library</a>
-      <a href="${base}pgns/" ${section === "pgns" ? 'aria-current="page"' : ""}>PGNs</a>
-      <a data-compare href="${base}compare/" ${view === "compare" ? 'aria-current="page"' : ""}>Compare <span id="total">0</span></a>
-    </nav>
-    <div class="tools">
-      <label class="select units"><select aria-label="Units" id="units">${option("Metric")}${option("Imperial")}</select>${icon("down")}</label>
-      <button class="theme" id="theme" aria-label="Toggle dark mode" title="Toggle dark mode">${icon("moon")}${icon("sun")}</button>
-      ${offsite(submit, `${icon("plus")}<span>Submit equipment</span>`, 'class="btn contribute" aria-label="Submit equipment on GitHub"')}
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="${base}"><img src="${base}brand.svg" alt="">PrivateCay</a>
+      <nav aria-label="Library">
+        <a href="${base}" ${section === "catalog" ? 'aria-current="page"' : ""}>${icon("grid")}Marine Equipment Library</a>
+        <a href="${base}pgns/" ${section === "pgns" ? 'aria-current="page"' : ""}>${icon("pulse")}PGNs</a>
+        <a data-compare href="${base}compare/" ${view === "compare" ? 'aria-current="page"' : ""}>${icon("compare")}Compare <span id="total">0</span></a>
+      </nav>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <span class="context">Marine Equipment Library</span>
+        <div class="tools">
+          <label class="select units"><select aria-label="Units" id="units">${option("Metric")}${option("Imperial")}</select>${icon("down")}</label>
+          <div class="theme-picker" role="group" aria-label="Theme">
+            <button type="button" data-theme-choice="system" aria-label="System theme" title="System theme">${icon("system")}</button>
+            <button type="button" data-theme-choice="light" aria-label="Light theme" title="Light theme">${icon("sun")}</button>
+            <button type="button" data-theme-choice="dark" aria-label="Dark theme" title="Dark theme">${icon("moon")}</button>
+          </div>
+          ${offsite(submit, `${icon("plus")}<span>Submit equipment</span>`, 'class="btn contribute" aria-label="Submit equipment on GitHub"')}
+        </div>
+      </header>
+      <main id="main">${content}</main>
+      <footer><div class="wrap"><span>PrivateCay &nbsp; / &nbsp; Marine Equipment Library</span>
+        ${offsite(submit, `Submit equipment ${icon("external")}`)}
+        ${offsite(repo, `GitHub ${icon("external")}`)}
+      </div></footer>
     </div>
-  </div></header>
-  <main id="main">${content}</main>
-  <footer><div class="wrap"><span>PrivateCay &nbsp; / &nbsp; Marine Equipment Library</span>
-    ${offsite(submit, `Submit equipment ${icon("external")}`)}
-    ${offsite(repo, `GitHub ${icon("external")}`)}
-  </div></footer>
+  </div>
   ${view === "compare" ? "" : '<aside id="tray" aria-label="Selected for comparison" hidden></aside>'}
   <div id="message" role="status"></div>
   <script id="index" type="application/json">${JSON.stringify(index).replaceAll("<", "\\u003c")}</script>
@@ -114,7 +126,7 @@ export function catalogPage(items) {
   const count = items.length;
   const title = "Marine Equipment Library";
   return page("catalog", title, "Find marine equipment specifications, manuals, protocols and simulation profiles.", items, `
-    <section class="hero"><div class="wrap">
+    <section class="page-head"><div class="wrap">
       <h1>${title}</h1>
       <p>${count} devices <i></i> ${unique(items, "manufacturer").length} manufacturers <i></i> ${unique(items, "category").length} categories</p>
       <label class="search">${icon("search")}

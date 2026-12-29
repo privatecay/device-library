@@ -46,7 +46,7 @@ function gallery(manufacturer, device, folder) {
 
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out);
-for (const file of ["theme.js", "style.css", "specs.css", "app.js", "shared.js", "chart.svg", "brand.svg"]) {
+for (const file of ["theme.js", "style.css", "specs.css", "app.js", "shared.js", "brand.svg"]) {
   copyFileSync(new URL(`site/${file}`, root), new URL(file, out));
 }
 

@@ -28,8 +28,11 @@ and refresh. The generated `dist/` directory can be served under any base path.
   documented supply ratings, not simulated readings.
 - Select **Compare** on two to four devices. The comparison URL includes the
   selected profiles. Device permalinks use `devices/<profile>/`, so keep IDs stable.
-- Metric/imperial display and dark mode are local preferences. Converted
-  quantities are rounded; original source text is preserved.
+- Metric/imperial display is a local preference. Converted quantities are
+  rounded; original source text is preserved.
+- The theme follows the system light or dark setting until you choose Light
+  or Dark in the header; choose System to follow it again. The site shares its
+  look and `site/theme.js` with Marine Equipment Simulator, so keep the two in step.
 - Branded products use [reviewed model-specific artwork](EQUIPMENT_SPEC.md#2-produce-the-image-set)
   marked `status: "approved"` in `views`. Only `front` is a primary image.
   Without one, the site shows a category icon, never a simulator substitute.

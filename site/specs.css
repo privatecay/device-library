@@ -57,8 +57,8 @@
 .spec-notice {
   margin-block: 1rem;
   padding: 1rem;
-  background: color-mix(in srgb, #e88a17 10%, var(--panel));
-  border-left: .3rem solid #e88a17;
+  background: var(--warn-tint);
+  border-left: .3rem solid var(--warn);
   border-radius: .4rem;
 }
 .spec-notice dl { margin-bottom: .65rem; }
