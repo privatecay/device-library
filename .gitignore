@@ -3,6 +3,8 @@
 node_modules/
 *.boat.json
 *.ydraw
+*.bin
+/captures/
 devices.json
 *.local.json
 /dist/

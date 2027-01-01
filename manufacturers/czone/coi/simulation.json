@@ -1,0 +1,188 @@
+{
+  "fields": {
+    "ch1": {"label": "Channel 1", "min": 0, "max": 1, "step": 1},
+    "ch2": {"label": "Channel 2", "min": 0, "max": 1, "step": 1},
+    "ch3": {"label": "Channel 3", "min": 0, "max": 1, "step": 1},
+    "ch4": {"label": "Channel 4", "min": 0, "max": 1, "step": 1},
+    "ch5": {"label": "Channel 5", "min": 0, "max": 1, "step": 1},
+    "ch6": {"label": "Channel 6", "min": 0, "max": 1, "step": 1},
+    "ch7": {"label": "Channel 7", "min": 0, "max": 1, "step": 1},
+    "ch8": {"label": "Channel 8", "min": 0, "max": 1, "step": 1},
+    "ch9": {"label": "Channel 9", "min": 0, "max": 1, "step": 1},
+    "ch10": {"label": "Channel 10", "min": 0, "max": 1, "step": 1},
+    "ch11": {"label": "Channel 11", "min": 0, "max": 1, "step": 1},
+    "ch12": {"label": "Channel 12", "min": 0, "max": 1, "step": 1},
+    "ch13": {"label": "Channel 13", "min": 0, "max": 3, "step": 1},
+    "ch14": {"label": "Channel 14", "min": 0, "max": 3, "step": 1},
+    "ch15": {"label": "Channel 15", "min": 0, "max": 3, "step": 1},
+    "ch16": {"label": "Channel 16", "min": 0, "max": 3, "step": 1},
+    "ch17": {"label": "Channel 17", "min": 0, "max": 1, "step": 1},
+    "ch18": {"label": "Channel 18", "min": 0, "max": 1, "step": 1},
+    "voltage": {"label": "Battery voltage (V)", "min": 0, "max": 32, "step": 0.01}
+  },
+  "deviceClass": 30,
+  "deviceFunction": 150,
+  "productCode": 21933,
+  "instanceGroup": "switch",
+  "switchBank": true,
+  "defaults": {
+    "modelId": "C1 (80-911-0120-00)",
+    "manufacturerCode": 295,
+    "values": {
+      "ch1": 0,
+      "ch2": 1,
+      "ch3": 0,
+      "ch4": 1,
+      "ch5": 0,
+      "ch6": 0,
+      "ch7": 0,
+      "ch8": 0,
+      "ch9": 0,
+      "ch10": 0,
+      "ch11": 0,
+      "ch12": 0,
+      "ch13": 3,
+      "ch14": 3,
+      "ch15": 3,
+      "ch16": 3,
+      "ch17": 0,
+      "ch18": 0,
+      "voltage": 13.2
+    }
+  },
+  "nodes": [
+    {
+      "modelId": "C1 (80-911-0120-00)",
+      "deviceClass": 30,
+      "deviceFunction": 150,
+      "softwareVersion": "6.29.15.0",
+      "modelVersion": "3",
+      "messages": [
+        {
+          "pgn": 127501,
+          "periodMs": 2000,
+          "priority": 3,
+          "fields": {
+            "instance": "$instance",
+            "indicator1": 0,
+            "indicator2": 1,
+            "indicator3": 0,
+            "indicator4": 1,
+            "indicator5": 0,
+            "indicator6": 0,
+            "indicator7": 0,
+            "indicator8": 0,
+            "indicator9": 0,
+            "indicator10": 0,
+            "indicator11": 0,
+            "indicator12": 0,
+            "indicator13": 3,
+            "indicator14": 3,
+            "indicator15": 3,
+            "indicator16": 3,
+            "indicator17": 0,
+            "indicator18": 0
+          },
+          "bind": {
+            "indicator1": "ch1",
+            "indicator2": "ch2",
+            "indicator3": "ch3",
+            "indicator4": "ch4",
+            "indicator5": "ch5",
+            "indicator6": "ch6",
+            "indicator7": "ch7",
+            "indicator8": "ch8",
+            "indicator9": "ch9",
+            "indicator10": "ch10",
+            "indicator11": "ch11",
+            "indicator12": "ch12",
+            "indicator13": "ch13",
+            "indicator14": "ch14",
+            "indicator15": "ch15",
+            "indicator16": "ch16",
+            "indicator17": "ch17",
+            "indicator18": "ch18"
+          }
+        },
+        {
+          "pgn": 127508,
+          "periodMs": 1500,
+          "priority": 6,
+          "fields": {"instance": "$instance", "voltage": 13.2, "sid": 0},
+          "bind": {"voltage": "voltage"}
+        },
+        {
+          "pgn": 65284,
+          "periodMs": 2000,
+          "priority": 7,
+          "fields": {
+            "manufacturerCode": "BEP Marine 2",
+            "industryCode": "Marine Industry",
+            "dipswitch": 1,
+            "type": 28,
+            "bitmap": 18433
+          }
+        },
+        {
+          "pgn": 65294,
+          "periodMs": 2000,
+          "priority": 7,
+          "fields": {
+            "manufacturerCode": "BEP Marine 2",
+            "industryCode": "Marine Industry",
+            "data": 8606711908
+          }
+        },
+        {
+          "pgn": 65295,
+          "periodMs": 5000,
+          "priority": 7,
+          "fields": {
+            "manufacturerCode": "BEP Marine 2",
+            "industryCode": "Marine Industry",
+            "data": 280457071888897
+          }
+        },
+        {
+          "pgn": 65301,
+          "periodMs": 2000,
+          "priority": 7,
+          "fields": {"manufacturerCode": "BEP Marine 2", "industryCode": "Marine Industry", "data": 64513}
+        },
+        {
+          "pgn": 65301,
+          "periodMs": 2000,
+          "priority": 7,
+          "fields": {"manufacturerCode": "BEP Marine 2", "industryCode": "Marine Industry", "data": 56321}
+        },
+        {
+          "pgn": 65301,
+          "periodMs": 2000,
+          "priority": 7,
+          "fields": {"manufacturerCode": "BEP Marine 2", "industryCode": "Marine Industry", "data": 48129}
+        },
+        {
+          "pgn": 65301,
+          "periodMs": 2000,
+          "priority": 7,
+          "fields": {"manufacturerCode": "BEP Marine 2", "industryCode": "Marine Industry", "data": 39937}
+        },
+        {"pgn": 65302, "periodMs": 2500, "priority": 7, "data": "2799010100000000"},
+        {"pgn": 65302, "periodMs": 2500, "priority": 7, "data": "2799010004000010"},
+        {"pgn": 65302, "periodMs": 2500, "priority": 7, "data": "2799011000000020"},
+        {
+          "pgn": 130822,
+          "periodMs": 2500,
+          "priority": 7,
+          "data": "2799010000e80700000400000400000400000400e807000004000004"
+        },
+        {
+          "pgn": 130822,
+          "periodMs": 2500,
+          "priority": 7,
+          "data": "2799010100000400000400000400e80700e80700000400e807000004"
+        }
+      ]
+    }
+  ]
+}

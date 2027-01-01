@@ -1,0 +1,205 @@
+{
+  "fields": {
+    "rudderAngle": {
+      "label": "Rudder angle (°, + starboard)",
+      "min": -45,
+      "max": 45,
+      "step": 0.1
+    },
+    "commandedRudder": {
+      "label": "Commanded rudder angle (°, + starboard)",
+      "min": -45,
+      "max": 45,
+      "step": 0.1
+    },
+    "rudderLimit": {
+      "label": "Rudder limit (°)",
+      "min": 5,
+      "max": 45,
+      "step": 1
+    }
+  },
+  "deviceClass": 40,
+  "deviceFunction": 150,
+  "productCode": 12271,
+  "instanceGroup": "autopilot",
+  "defaults": {
+    "modelId": "NAC-2",
+    "manufacturerCode": 275,
+    "values": {
+      "rudderAngle": 0,
+      "commandedRudder": 0,
+      "rudderLimit": 30
+    }
+  },
+  "nodes": [
+    {
+      "modelId": "NAC-2   _Autopilot",
+      "deviceClass": 40,
+      "deviceFunction": 150,
+      "softwareVersion": "1.1.07.01",
+      "messages": [
+        {
+          "pgn": 127237,
+          "periodMs": 200,
+          "priority": 2,
+          "fields": {
+            "rudderLimitExceeded": "No",
+            "offHeadingLimitExceeded": "No",
+            "override": "No",
+            "steeringMode": "Main Steering",
+            "headingReference": "True",
+            "rudderLimit": 0.5236,
+            "offHeadingLimit": 0.1745
+          },
+          "bind": {
+            "rudderLimit": {
+              "value": "rudderLimit",
+              "scale": 0.017453292519943295
+            }
+          }
+        },
+        {
+          "pgn": 127245,
+          "periodMs": 250,
+          "priority": 2,
+          "fields": {
+            "directionOrder": "No Order",
+            "reserved": 0,
+            "angleOrder": 0
+          },
+          "bind": {
+            "angleOrder": {
+              "value": "commandedRudder",
+              "scale": 0.017453292519943295
+            }
+          }
+        },
+        {
+          "pgn": 127501,
+          "periodMs": 200,
+          "priority": 3,
+          "fields": {
+            "instance": "$instance",
+            "indicator1": "On",
+            "indicator2": "Off",
+            "indicator3": "Off",
+            "indicator4": "Off",
+            "indicator5": "Off",
+            "indicator6": "Off",
+            "indicator7": "Off",
+            "indicator8": "Off",
+            "indicator9": "Off",
+            "indicator10": "Off",
+            "indicator11": "Off",
+            "indicator12": "Off",
+            "indicator13": "Off",
+            "indicator14": "Off",
+            "indicator15": "Off",
+            "indicator16": "Off",
+            "indicator17": "Off",
+            "indicator18": "Off",
+            "indicator19": "Off",
+            "indicator20": "Off",
+            "indicator21": "Off",
+            "indicator22": "Off",
+            "indicator23": "Off",
+            "indicator24": "Off",
+            "indicator25": "Off",
+            "indicator26": "Off",
+            "indicator27": "Off",
+            "indicator28": "Off"
+          }
+        },
+        {
+          "pgn": 65305,
+          "periodMs": 1000,
+          "priority": 1,
+          "fields": {
+            "manufacturerCode": "Simrad",
+            "industryCode": "Marine Industry",
+            "model": "NAC",
+            "report": "Mode",
+            "mode": [
+              "Standby"
+            ],
+            "spare7": 0
+          }
+        },
+        {
+          "pgn": 65305,
+          "periodMs": 1000,
+          "priority": 1,
+          "data": "419f640202000000"
+        },
+        {
+          "pgn": 65341,
+          "periodMs": 200,
+          "priority": 6,
+          "fields": {
+            "manufacturerCode": "Simrad",
+            "industryCode": "Marine Industry",
+            "mode": "Heading"
+          }
+        },
+        {
+          "pgn": 130860,
+          "periodMs": 1000,
+          "priority": 7,
+          "fields": {
+            "manufacturerCode": "Simrad",
+            "industryCode": "Marine Industry",
+            "a": 0,
+            "b": 0
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "NAC-2   _Rudder feedback",
+      "deviceClass": 40,
+      "deviceFunction": 155,
+      "softwareVersion": "1.1.07.01",
+      "messages": [
+        {
+          "pgn": 127245,
+          "periodMs": 100,
+          "priority": 2,
+          "fields": {
+            "reserved": 0,
+            "position": 0
+          },
+          "bind": {
+            "position": {
+              "value": "rudderAngle",
+              "scale": 0.017453292519943295
+            }
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "NAC-2   _Virtual rudder feedbac",
+      "deviceClass": 40,
+      "deviceFunction": 155,
+      "softwareVersion": "1.1.07.01",
+      "messages": [
+        {
+          "pgn": 127245,
+          "periodMs": 100,
+          "priority": 2,
+          "fields": {
+            "reserved": 0,
+            "position": 0
+          },
+          "bind": {
+            "position": {
+              "value": "rudderAngle",
+              "scale": 0.017453292519943295
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

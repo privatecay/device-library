@@ -121,6 +121,11 @@
       "sourceIds": ["engineImage", "brochure"]
     }
   },
+  "capabilities": {
+    "Alternator charging": ["series"],
+    "Propulsion": ["series", "brochure"],
+    "Engine data": ["ydegHyundai", "series"]
+  },
   "specifications": {
     "engine": {
       "sourceIds": ["series", "ratings", "brochure"],
@@ -137,23 +142,29 @@
     },
     "performance": {
       "sourceIds": ["ratings", "brochure"],
-      "ratedPower": {"value": 199000, "unit": "W", "original": "270 PS (199 kW)", "conditions": "At rated speed; published kW figure, not a conversion from PS."},
+      "ratedPower": {
+        "value": 199000,
+        "unit": "W",
+        "original": "270 PS (199 kW)",
+        "conditions": "At rated speed; published kW figure, not a conversion from PS."
+      },
       "ratedSpeed": {"value": 3800, "unit": "rpm"},
       "dutyRatings": ["Special Light Commercial (S4)", "Pleasure Duty (S5)"],
       "maximumTorque": "NA"
     },
     "dimensions": {
       "sourceIds": ["ratings", "brochure"],
-      "dryMass": {"value": 334, "unit": "kg", "original": "Approx. 334", "conditions": "Approximate published engine dry weight; not installed mass or a drive-package weight."},
+      "dryMass": {
+        "value": 334,
+        "unit": "kg",
+        "original": "Approx. 334",
+        "conditions": "Approximate published engine dry weight; not installed mass or a drive-package weight."
+      },
       "overallWidth": "NA",
       "overallHeight": "NA",
       "overallDepth": "NA"
     },
-    "mounting": {
-      "sourceIds": ["series"],
-      "type": "Adjustable engine mounts",
-      "mountCenters": "NA"
-    },
+    "mounting": {"sourceIds": ["series"], "type": "Adjustable engine mounts", "mountCenters": "NA"},
     "electrical": {
       "sourceIds": ["series", "ratings"],
       "nominalVoltage": {"value": 12, "unit": "V"},
@@ -161,14 +172,35 @@
       "nmea2000": "Optional converter listed; native NMEA 2000 support is not established."
     },
     "nmea2000": {
-      "sourceIds": ["series","brochure","ydegManual","ydegHyundai","pgnReference"],
+      "sourceIds": ["series", "brochure", "ydegManual", "ydegHyundai", "pgnReference"],
       "scope": "Yacht Devices added S270 support to its YDEG-04 gateway in firmware 1.50. This does not identify Hyundai’s optional converter or establish native NMEA 2000 support.",
       "gatewayPgnFields": {
         "127488": "Engine speed (RPM).",
-        "127489": "Coolant temperature, generator voltage, fuel rate and torque. Simulated oil temperature and load are not confirmed S270 outputs."
+        "127489": "Coolant temperature, generator voltage, fuel rate and torque. Oil temperature and load are not confirmed S270 outputs."
       },
       "transmissionIntervals": "NA"
-    }
+    },
+    "ports": [
+      {
+        "id": "eoiCan",
+        "name": "Engine CAN at the EOI service tool connector",
+        "connector": "NA",
+        "quantity": 1,
+        "protocols": ["CAN"],
+        "carries": "Engine speed, torque, instant fuel consumption, generator voltage and coolant temperature, read by a Yacht Devices YDEG-04 at 500 kbit/s.",
+        "sourceIds": ["ydegManual", "ydegHyundai"],
+        "viaGateway": ["NMEA 2000"]
+      },
+      {
+        "id": "electrical",
+        "name": "12 V electrical system",
+        "connector": "NA",
+        "quantity": "NA",
+        "protocols": [],
+        "carries": "Supply from the 150 A alternator and starting circuit.",
+        "sourceIds": ["series"]
+      }
+    ]
   },
   "gaps": [
     {
@@ -205,8 +237,29 @@
       "field": "specifications.nmea2000.transmissionIntervals",
       "status": "notPublished",
       "reason": "No S270-specific YDEG-04 rates were found. Engine hours, warnings and faults were not included in the 1.50 announcement; verify later firmware separately.",
-      "sourceIds": ["ydegManual","ydegHyundai"],
+      "sourceIds": ["ydegManual", "ydegHyundai"],
       "value": "NA"
+    },
+    {
+      "field": "specifications.ports.eoiCan.connector",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "Hyundai SeasAll publishes no connector drawing for the engine harness.",
+      "sourceIds": ["series", "ydegManual"]
+    },
+    {
+      "field": "specifications.ports.electrical.connector",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "Hyundai SeasAll publishes no connector drawing for the engine harness.",
+      "sourceIds": ["series", "ydegManual"]
+    },
+    {
+      "field": "specifications.ports.electrical.quantity",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "Hyundai SeasAll publishes no connector drawing for the engine harness.",
+      "sourceIds": ["series", "ydegManual"]
     }
   ]
 }

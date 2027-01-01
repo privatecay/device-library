@@ -3,16 +3,8 @@
   "model": "Engine ECU",
   "profile": "engine",
   "description": "Basic engine control unit for testing engine speed and oil temperature.",
-  "functions": [
-    "Engine",
-    "RPM",
-    "Oil temperature"
-  ],
-  "protocols": [
-    "NMEA 2000"
-  ],
-  "simulatedPGNs": [
-    127488,
-    127489
-  ]
+  "category": "Propulsion",
+  "functions": ["Engine data"],
+  "protocols": ["NMEA 2000"],
+  "simulatedPGNs": [127488, 127489]
 }

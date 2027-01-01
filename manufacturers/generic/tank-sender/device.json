@@ -3,16 +3,8 @@
   "model": "Tank sender",
   "profile": "tank",
   "description": "Level and capacity sender for fuel, fresh water or waste tanks.",
-  "functions": [
-    "Tank level",
-    "Capacity",
-    "Fuel",
-    "Water"
-  ],
-  "protocols": [
-    "NMEA 2000"
-  ],
-  "simulatedPGNs": [
-    127505
-  ]
+  "category": "Sensors",
+  "functions": ["Tank level"],
+  "protocols": ["NMEA 2000"],
+  "simulatedPGNs": [127505]
 }

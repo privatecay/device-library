@@ -5,7 +5,9 @@
     "productName": "DST810 Smart™ Multisensor",
     "category": "Retractable through-hull multisensor",
     "status": "published",
-    "sourceIds": ["product", "installation"]
+    "sourceIds": ["product", "installation"],
+    "aliases": ["DST XXX"],
+    "scope": "A captured DST810 reports the NMEA 2000 Model ID \"DST XXX\"; the owner confirmed the identity. Documented outputs, rates and Bluetooth come from the original 2020 model."
   },
   "sources": {
     "product": {
@@ -114,6 +116,13 @@
       "reason": "The perspective photo obscures part of the inboard assembly and does not establish an orthogonal three-quarter view."
     }
   },
+  "capabilities": {
+    "Attitude": ["product", "originalBrochure"],
+    "Depth": ["product", "capture"],
+    "Speed through water": ["product", "capture"],
+    "Water temperature": ["product", "capture"],
+    "Distance log": ["originalBrochure", "capture"]
+  },
   "specifications": {
     "nmea2000": {
       "sourceIds": ["originalBrochure", "launch", "pgnReport", "gen2Introduction"],
@@ -134,26 +143,50 @@
         {"pgn": 130311, "data": "Water temperature", "rate": "NA"},
         {"pgn": 130312, "data": "Water temperature", "rate": "NA"}
       ],
-      "configuration": "Rates are Airmar’s published data update rates. CAST can enable or disable PGNs and adjust offsets and output rates; the sensor stores the settings."
+      "configuration": "Rates are Airmar’s published data update rates. CAST can enable or disable PGNs and adjust offsets and output rates; the sensor stores the settings.",
+      "verified": {
+        "firmware": ["3.004,3.050"],
+        "manufacturerCode": 135,
+        "productCode": 14367,
+        "modelId": "DST XXX",
+        "modelVersion": "OEM-ModelVersion",
+        "transmitPgns": [60928, 126996, 128259, 128267, 128275, 130311, 130316],
+        "nodes": [
+          {
+            "modelId": "DST XXX",
+            "deviceClass": 60,
+            "deviceFunction": 136,
+            "transmitPgns": [60928, 126996, 128259, 128267, 128275, 130311, 130316]
+          }
+        ]
+      }
     },
     "dimensions": {
       "flangeDiameter": {
-        "value": 75, "unit": "mm", "original": "Ø 75 mm (2.94\")",
+        "value": 75,
+        "unit": "mm",
+        "original": "Ø 75 mm (2.94\")",
         "conditions": "Outside diameter of the P617V plastic housing's underwater flange.",
         "sourceIds": ["installation", "housing"]
       },
       "flangeThickness": {
-        "value": 5, "unit": "mm", "original": "5 mm (0.20\")",
+        "value": 5,
+        "unit": "mm",
+        "original": "5 mm (0.20\")",
         "conditions": "P617V flange from hull seating plane to wet face, excluding paddlewheel projection and sealant.",
         "sourceIds": ["installation", "housing"]
       },
       "hullNutDiameter": {
-        "value": 75, "unit": "mm", "original": "Ø 75 mm (2.94\")",
+        "value": 75,
+        "unit": "mm",
+        "original": "Ø 75 mm (2.94\")",
         "conditions": "P617V plastic hull nut, not the knurled cap nut.",
         "sourceIds": ["installation", "housing"]
       },
       "usableShaftLength": {
-        "value": 57, "unit": "mm", "original": "57 mm (2.25\")",
+        "value": 57,
+        "unit": "mm",
+        "original": "57 mm (2.25\")",
         "conditions": "Plastic housing; not the through-hull bore or a maximum hull thickness rating.",
         "sourceIds": ["product"]
       },
@@ -173,22 +206,30 @@
         "sourceIds": ["installation", "housing"]
       },
       "boreDiameter": {
-        "value": 51, "unit": "mm", "original": "Ø 51 mm or 2\"",
+        "value": 51,
+        "unit": "mm",
+        "original": "Ø 51 mm or 2\"",
         "conditions": "Plastic housing; for cored fiberglass this is the outer skin hole.",
         "sourceIds": ["product", "installation"]
       },
       "coredHullInnerHoleDiameter": {
-        "value": 60, "unit": "mm", "original": "Ø 60 mm or 2-3/8\"",
+        "value": 60,
+        "unit": "mm",
+        "original": "Ø 60 mm or 2-3/8\"",
         "conditions": "Cored fiberglass only: inner skin and core, not the final bore through the outer skin.",
         "sourceIds": ["installation"]
       },
       "inboardClearance": {
-        "min": 280, "unit": "mm", "original": "minimum of 280 mm (11\")",
+        "min": 280,
+        "unit": "mm",
+        "original": "minimum of 280 mm (11\")",
         "conditions": "Inside the vessel for housing height, tightening nuts and installing the insert.",
         "sourceIds": ["installation"]
       },
       "hullDeadrise": {
-        "max": 22, "unit": "°", "original": "up to a 22° deadrise angle",
+        "max": 22,
+        "unit": "°",
+        "original": "up to a 22° deadrise angle",
         "conditions": "Maximum accommodated; best performance through 7°.",
         "sourceIds": ["installation", "product"]
       },
@@ -200,7 +241,27 @@
         "value": "The valve is not a watertight seal. Fully seat and secure the insert or blanking plug, attach the safety wire and check for leaks as directed in the installation guide.",
         "sourceIds": ["installation"]
       }
-    }
+    },
+    "ports": [
+      {
+        "id": "nmea2000",
+        "name": "NMEA 2000",
+        "connector": "NA",
+        "quantity": 1,
+        "protocols": ["NMEA 2000"],
+        "carries": "Depth, speed, water temperature, attitude and distance log, and network power over the fixed cable.",
+        "sourceIds": ["product", "installation"]
+      },
+      {
+        "id": "bluetooth",
+        "name": "Bluetooth LE",
+        "connector": "Wireless",
+        "quantity": 1,
+        "protocols": ["Bluetooth"],
+        "carries": "Airmar CAST app: live readings and depth, speed, temperature and attitude calibration.",
+        "sourceIds": ["product", "installation"]
+      }
+    ]
   },
   "gaps": [
     {
@@ -223,6 +284,13 @@
       "value": "NA",
       "reason": "The 2021 guide does not dimension the complete original assembly through the protruding blade. The later brochure's 125 mm dimension stops at the hull seating plane and is not the overall length.",
       "sourceIds": ["installation", "housing"]
+    },
+    {
+      "field": "specifications.ports.nmea2000.connector",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "The checked product page and installation guide name an NMEA 2000 cable without its connector series.",
+      "sourceIds": ["product", "installation"]
     }
   ]
 }

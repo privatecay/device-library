@@ -96,14 +96,46 @@
       "reason": "The slightly elevated product photo does not establish a complete three-quarter projection."
     }
   },
+  "capabilities": {
+    "GNSS position": ["product"],
+    "Heading": ["product"],
+    "Rate of turn": ["product"],
+    "Attitude": ["product"],
+    "Wind": ["product"],
+    "Air temperature": ["product"],
+    "Barometric pressure": ["product"]
+  },
   "specifications": {
     "nmea2000": {
       "sourceIds": ["product", "marine", "installation", "earlierGuide"],
       "scope": "The non-heated 220WX (44-854-1-01) supports these CAN outputs and accepts external water speed for wind calculations.",
       "transmitPgns": [
-        59392, 60928, 126208, 126464, 126992, 126996, 126998, 127250, 127251,
-        127257, 127258, 129025, 129026, 129029, 129033, 129044, 129538, 129539,
-        129540, 130306, 130310, 130311, 130312, 130313, 130314, 130323
+        59392,
+        60928,
+        126208,
+        126464,
+        126992,
+        126996,
+        126998,
+        127250,
+        127251,
+        127257,
+        127258,
+        129025,
+        129026,
+        129029,
+        129033,
+        129044,
+        129538,
+        129539,
+        129540,
+        130306,
+        130310,
+        130311,
+        130312,
+        130313,
+        130314,
+        130323
       ],
       "receivePgns": [128259],
       "transmittedPgnFields": {
@@ -120,55 +152,73 @@
     },
     "dimensions": {
       "overallDiameter": {
-        "value": 72, "unit": "mm", "original": "Ø 72 [2.83]",
+        "value": 72,
+        "unit": "mm",
+        "original": "Ø 72 [2.83]",
         "conditions": "Maximum body diameter across the cylindrical head, perpendicular to the pole axis.",
         "sourceIds": ["outline", "marine"]
       },
       "overallHeight": {
-        "value": 131, "unit": "mm", "original": "131 [5.16]",
+        "value": 131,
+        "unit": "mm",
+        "original": "131 [5.16]",
         "conditions": "Crown to bottom of fitted adapter, excluding the mounting pole.",
         "sourceIds": ["outline", "marine"]
       },
       "housingHeight": {
-        "value": 88, "unit": "mm", "original": "88 [3.46]",
+        "value": 88,
+        "unit": "mm",
+        "original": "88 [3.46]",
         "conditions": "Crown to underside of the main housing, excluding projecting hardware.",
         "sourceIds": ["outline"]
       },
       "heightToFasteners": {
-        "value": 90, "unit": "mm", "original": "90 [3.54]",
+        "value": 90,
+        "unit": "mm",
+        "original": "90 [3.54]",
         "conditions": "Crown to lower fastener heads under the housing, excluding the central mounting boss.",
         "sourceIds": ["outline", "marine"]
       },
       "heightWithoutNutAndAdapter": {
-        "value": 102, "unit": "mm", "original": "102 [4.01]",
+        "value": 102,
+        "unit": "mm",
+        "original": "102 [4.01]",
         "conditions": "Crown to end of exposed threaded boss.",
         "sourceIds": ["outline"]
       },
       "mountingNutDiameter": {
-        "value": 45, "unit": "mm", "original": "Ø 45 [1.77]",
+        "value": 45,
+        "unit": "mm",
+        "original": "Ø 45 [1.77]",
         "conditions": "Outside diameter of the fluted nut, not the pole thread diameter.",
         "sourceIds": ["outline", "marine"]
       }
     },
     "physical": {
       "mass": {
-        "value": 0.3, "unit": "kg", "original": "300 grams (0.7 lbs) — 220WX",
+        "value": 0.3,
+        "unit": "kg",
+        "original": "300 grams (0.7 lbs) — 220WX",
         "conditions": "Manufacturer's 220WX weight; not a connected or installed assembly.",
         "sourceIds": ["marine"]
       },
-      "housingMaterial": {
-        "value": "Chemical resistant, weatherable plastic",
-        "sourceIds": ["outline"]
-      },
+      "housingMaterial": {"value": "Chemical resistant, weatherable plastic", "sourceIds": ["outline"]},
       "reflectorMaterial": "NA"
     },
     "mounting": {
-      "poleThread": {
-        "standard": "1\"-14 UNS",
-        "optional": "3/4\" NPT",
-        "sourceIds": ["product", "marine"]
+      "poleThread": {"standard": "1\"-14 UNS", "optional": "3/4\" NPT", "sourceIds": ["product", "marine"]}
+    },
+    "ports": [
+      {
+        "id": "station",
+        "name": "WeatherStation cable connector",
+        "connector": "NA",
+        "quantity": 1,
+        "protocols": ["NMEA 2000", "NMEA 0183"],
+        "carries": "Power and all readings over one cable: NMEA 2000 over CAN, or NMEA 0183 and comma-delimited ASCII over RS-232 or RS-422, depending on the cable. A PC reaches the compass calibration through a converter or gateway.",
+        "sourceIds": ["product", "installation"]
       }
-    }
+    ]
   },
   "gaps": [
     {
@@ -191,6 +241,13 @@
       "value": "NA",
       "reason": "The series drawing allows plastic or aluminum. The silver finish alone does not distinguish them for this part number.",
       "sourceIds": ["outline", "product"]
+    },
+    {
+      "field": "specifications.ports.station.connector",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "The installation guide shows a keyed connector in the base without naming its type.",
+      "sourceIds": ["installation"]
     }
   ]
 }

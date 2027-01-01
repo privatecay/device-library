@@ -3,11 +3,11 @@
     "manufacturer": "Simrad",
     "model": "Precision-9 Compass",
     "status": "published",
-    "aliases": ["Precision 9","Precision™ 9"],
+    "aliases": ["Precision 9", "Precision™ 9"],
     "sku": "000-12607-001",
     "category": "Network magnetic heading and motion sensor",
     "scope": "Navico multi-brand compass with mounting and network accessories, not an autopilot pack.",
-    "sourceIds": ["product","guide","listing","regional"],
+    "sourceIds": ["product", "guide", "listing", "regional"],
     "revision": "NA"
   },
   "sources": {
@@ -60,44 +60,88 @@
       "creator": "Marine Equipment Library, original vector illustration",
       "permission": "Original catalog illustration; reference photo not redistributed.",
       "notes": "Orthographic reconstruction of the 000-12607-001 sensor from the listing photo and direct-mount drawing. Optional bracket and drop cable not shown.",
-      "sourceIds": ["guide","listing","drawing"],
+      "sourceIds": ["guide", "listing", "drawing"],
       "asset": "images/front.svg"
     },
-    "left": {"status":"unverified","reason":"Side elevation not verified as left.","sourceIds":["guide"],"asset":"NA"},
-    "right": {"status":"unverified","reason":"Side elevation not verified as right.","sourceIds":["guide"],"asset":"NA"},
-    "top": {"status":"unverified","reason":"No verified forward-edge photograph.","sourceIds":["listing"],"asset":"NA"},
-    "bottom": {"status":"unverified","reason":"No verified aft-edge photograph.","sourceIds":["listing"],"asset":"NA"},
-    "back": {"status":"unverified","reason":"No verified underside photograph.","sourceIds":["listing"],"asset":"NA"},
-    "axonometric": {"status":"unverified","reason":"No verified orthogonal projection.","sourceIds":["listing"],"asset":"NA"}
+    "left": {
+      "status": "unverified",
+      "reason": "Side elevation not verified as left.",
+      "sourceIds": ["guide"],
+      "asset": "NA"
+    },
+    "right": {
+      "status": "unverified",
+      "reason": "Side elevation not verified as right.",
+      "sourceIds": ["guide"],
+      "asset": "NA"
+    },
+    "top": {
+      "status": "unverified",
+      "reason": "No verified forward-edge photograph.",
+      "sourceIds": ["listing"],
+      "asset": "NA"
+    },
+    "bottom": {
+      "status": "unverified",
+      "reason": "No verified aft-edge photograph.",
+      "sourceIds": ["listing"],
+      "asset": "NA"
+    },
+    "back": {
+      "status": "unverified",
+      "reason": "No verified underside photograph.",
+      "sourceIds": ["listing"],
+      "asset": "NA"
+    },
+    "axonometric": {
+      "status": "unverified",
+      "reason": "No verified orthogonal projection.",
+      "sourceIds": ["listing"],
+      "asset": "NA"
+    }
   },
+  "capabilities": {"Heading": ["guide"], "Rate of turn": ["guide"], "Attitude": ["guide"], "Heave": ["guide"]},
   "specifications": {
     "dimensions": {
-      "sourceIds": ["guide","drawing"],
+      "sourceIds": ["guide", "drawing"],
       "datum": "Module in level installed orientation. Nominal case size from Finnish p. 6; mounting projections shown separately on English p. 3.",
-      "caseWidth": {"value":119,"unit":"mm"},
-      "caseDepth": {"value":119,"unit":"mm"},
-      "caseHeight": {"value":36,"unit":"mm"},
-      "directMountPlan": {"width":{"value":119,"unit":"mm"},"extentIncludingTabs":{"value":126,"unit":"mm"}},
-      "bracketDrawing": {
-        "width": {"value":133,"unit":"mm"},
-        "planDepth": {"value":126,"unit":"mm"},
-        "additionalCallouts": {"values":[72,90],"unit":"mm","conditions":"Verify fastener datums with template."}
+      "caseWidth": {"value": 119, "unit": "mm"},
+      "caseDepth": {"value": 119, "unit": "mm"},
+      "caseHeight": {"value": 36, "unit": "mm"},
+      "directMountPlan": {
+        "width": {"value": 119, "unit": "mm"},
+        "extentIncludingTabs": {"value": 126, "unit": "mm"}
       },
-      "moduleMass": {"value":0.165,"unit":"kg","original":"165 g"},
-      "bracketMass": {"value":0.13,"unit":"kg","original":"130 g"},
+      "bracketDrawing": {
+        "width": {"value": 133, "unit": "mm"},
+        "planDepth": {"value": 126, "unit": "mm"},
+        "additionalCallouts": {
+          "values": [72, 90],
+          "unit": "mm",
+          "conditions": "Verify fastener datums with template."
+        }
+      },
+      "moduleMass": {"value": 0.165, "unit": "kg", "original": "165 g"},
+      "bracketMass": {"value": 0.13, "unit": "kg", "original": "130 g"},
       "material": "Plastic"
     },
     "mounting": {
       "sourceIds": ["guide"],
       "orientation": "Level, never inverted, parallel to vessel centerline. Choose rigid low-vibration support near pitch/roll center and waterline, away from ignition wiring, metal and drive unit.",
-      "engineSeparation": {"min":2000,"unit":"mm","original":"minimum 2 m"},
-      "compassSafeDistance": {"value":500,"unit":"mm","original":"0.5 m"},
-      "steelHullFallback": {"min":750,"max":1000,"unit":"mm","original":"0.75–1 m","conditions":"Above wheelhouse on nonmagnetic stand only if no alternative."},
+      "engineSeparation": {"min": 2000, "unit": "mm", "original": "minimum 2 m"},
+      "compassSafeDistance": {"value": 500, "unit": "mm", "original": "0.5 m"},
+      "steelHullFallback": {
+        "min": 750,
+        "max": 1000,
+        "unit": "mm",
+        "original": "0.75–1 m",
+        "conditions": "Above wheelhouse on nonmagnetic stand only if no alternative."
+      },
       "direct": {
         "surface": "Horizontal; direct template for two screw holes and network cable opening.",
         "screwCount": 2,
         "screws": "Owner-supplied nonmagnetic pan or round head machine screws; length matches surface thickness.",
-        "recommendedDiameter": {"value":4.8,"unit":"mm","original":"10G – 4.8 mm – 3/16 in"}
+        "recommendedDiameter": {"value": 4.8, "unit": "mm", "original": "10G – 4.8 mm – 3/16 in"}
       },
       "bracket": {
         "surface": "Vertical bulkhead; supplied template, two holes, supplied self-tappers and machine screws. Swivel to align before final tightening."
@@ -106,8 +150,8 @@
     "environment": {
       "sourceIds": ["guide"],
       "ingress": "IPX7",
-      "operatingTemperature": {"min":-25,"max":65,"unit":"°C"},
-      "storageTemperature": {"min":-30,"max":70,"unit":"°C"},
+      "operatingTemperature": {"min": -25, "max": 65, "unit": "°C"},
+      "storageTemperature": {"min": -30, "max": 70, "unit": "°C"},
       "compliance": [
         "CE EMC 2014/30/EU",
         "UKCA Electromagnetic Compatibility Regulations 2016",
@@ -115,73 +159,104 @@
       ]
     },
     "electrical": {
-      "sourceIds": ["product","guide","drawing"],
-      "supply": {"nominal":12,"min":8,"max":16,"unit":"V","conditions":"DC over NMEA 2000"},
-      "consumption": {"max":0.4,"unit":"W"},
-      "networkLoad": {"value":1,"unit":"LEN"},
+      "sourceIds": ["product", "guide", "drawing"],
+      "supply": {"nominal": 12, "min": 8, "max": 16, "unit": "V", "conditions": "DC over NMEA 2000"},
+      "consumption": {"max": 0.4, "unit": "W"},
+      "networkLoad": {"value": 1, "unit": "LEN"},
       "alternateListing": {
         "min": 10,
         "max": 16,
         "unit": "V",
         "conditions": "Retail text differs; both manufacturer manuals specify 8–16 V.",
-        "sourceIds": ["regional","guide","drawing"]
+        "sourceIds": ["regional", "guide", "drawing"]
       },
       "inrushCurrent": "NA",
       "dropoutVoltage": "NA"
     },
-    "ports": {
-      "sourceIds": ["guide","listing","product"],
-      "count": 1,
-      "network": {
+    "ports": [
+      {
+        "id": "network",
+        "name": "NMEA 2000",
         "connector": "Micro-C",
-        "direction": "bidirectional",
-        "protocol": "NMEA 2000",
-        "function": "Power, measurements, status, warnings and setup from compatible display",
-        "suppliedTee": "000-0119-79",
-        "suppliedDrop": "000-0119-86",
-        "length": {"value":4500,"unit":"mm","original":"4.5 m (15 ft) including connector"},
-        "pgns": {
-          "sourceIds": ["guide","drawing"],
-          "scope": "The four measurement outputs and rates are listed in Precision 9 guide 988-10984-004 p. 4 and archived guide 988-11441-001 p. 6. Neither specifies a firmware version for these outputs or identifies input PGNs.",
-          "transmit": [
-            {"pgn":127250,"data":"Magnetic vessel heading","rate":{"value":20,"unit":"Hz"}},
-            {"pgn":127251,"data":"Rate of turn","rate":{"value":20,"unit":"Hz"}},
-            {"pgn":127257,"data":"Attitude: pitch and roll","rate":{"value":10,"unit":"Hz"}},
-            {"pgn":127252,"data":"Heave","rate":{"value":10,"unit":"Hz"}}
-          ],
-          "receivePgns": "NA"
-        },
-        "pinout": "NA",
-        "connectorClearance": "NA"
+        "quantity": 1,
+        "protocols": ["NMEA 2000"],
+        "carries": "Magnetic heading, rate of turn, pitch, roll and heave, status and setup, and network power.",
+        "sourceIds": ["guide", "listing", "product"],
+        "details": {
+          "connector": "Micro-C",
+          "direction": "bidirectional",
+          "protocol": "NMEA 2000",
+          "function": "Power, measurements, status, warnings and setup from compatible display",
+          "suppliedTee": "000-0119-79",
+          "suppliedDrop": "000-0119-86",
+          "length": {"value": 4500, "unit": "mm", "original": "4.5 m (15 ft) including connector"},
+          "pinout": "NA",
+          "connectorClearance": "NA"
+        }
       }
-    },
+    ],
     "measurement": {
-      "sourceIds": ["guide","listing"],
+      "sourceIds": ["guide", "listing"],
       "technology": "Nine-axis solid-state MEMS array",
-      "headingAccuracy": {"value":2,"unit":"°","original":"±2° after calibration"},
-      "repeatability": {"value":1,"unit":"°","original":"±1.0° or better"},
-      "pitchAndRollRange": {"min":-45,"max":45,"unit":"°"},
+      "headingAccuracy": {"value": 2, "unit": "°", "original": "±2° after calibration"},
+      "repeatability": {"value": 1, "unit": "°", "original": "±1.0° or better"},
+      "pitchAndRollRange": {"min": -45, "max": 45, "unit": "°"},
       "randomExcitation": {
-        "amplitude": {"value":10,"unit":"°","original":"±10°"},
-        "frequency": {"max":1,"unit":"Hz"},
-        "headingError": {"value":2,"unit":"°","operator":"<"}
+        "amplitude": {"value": 10, "unit": "°", "original": "±10°"},
+        "frequency": {"max": 1, "unit": "Hz"},
+        "headingError": {"value": 2, "unit": "°", "operator": "<"}
       },
       "stepResponse": {
-        "step": {"value":90,"unit":"°"},
-        "turnRate": {"value":10,"unit":"°/s"},
-        "afterTurn": {"value":10,"unit":"s"},
-        "headingError": {"value":2,"unit":"°","operator":"<"}
+        "step": {"value": 90, "unit": "°"},
+        "turnRate": {"value": 10, "unit": "°/s"},
+        "afterTurn": {"value": 10, "unit": "s"},
+        "headingError": {"value": 2, "unit": "°", "operator": "<"}
       },
       "resolution": "NA",
       "drift": "NA"
     },
     "calibration": {
       "sourceIds": ["guide"],
-      "modes": ["Auto (default)","Locked","On","Off (manual)"],
-      "automaticPhaseIn": {"value":1200,"unit":"s","original":"about 20 minutes","conditions":"Auto or On when new parameters accepted"},
-      "manualTurn": {"value":390,"unit":"°","conditions":"Approximate; calm open water, automatic calibration off, follow display until complete."},
-      "manualRate": {"min":2,"max":3,"unit":"°/s"},
+      "modes": ["Auto (default)", "Locked", "On", "Off (manual)"],
+      "automaticPhaseIn": {
+        "value": 1200,
+        "unit": "s",
+        "original": "about 20 minutes",
+        "conditions": "Auto or On when new parameters accepted"
+      },
+      "manualTurn": {
+        "value": 390,
+        "unit": "°",
+        "conditions": "Approximate; calm open water, automatic calibration off, follow display until complete."
+      },
+      "manualRate": {"min": 2, "max": 3, "unit": "°/s"},
       "offsets": "Zero pitch and roll at rest in normal trim. Align heading to known bearing using matching magnetic/true reference. Recalibrate after substantial geographic relocation."
+    },
+    "nmea2000": {
+      "sourceIds": ["guide", "drawing"],
+      "scope": "The four measurement outputs and rates are listed in Precision 9 guide 988-10984-004 p. 4 and archived guide 988-11441-001 p. 6. Neither specifies a firmware version for these outputs or identifies input PGNs.",
+      "transmit": [
+        {"pgn": 127250, "data": "Magnetic vessel heading", "rate": {"value": 20, "unit": "Hz"}},
+        {"pgn": 127251, "data": "Rate of turn", "rate": {"value": 20, "unit": "Hz"}},
+        {"pgn": 127257, "data": "Attitude: pitch and roll", "rate": {"value": 10, "unit": "Hz"}},
+        {"pgn": 127252, "data": "Heave", "rate": {"value": 10, "unit": "Hz"}}
+      ],
+      "receivePgns": "NA",
+      "verified": {
+        "firmware": ["2.0.5-1"],
+        "manufacturerCode": 275,
+        "productCode": 13233,
+        "modelId": "Precision-9 Compass",
+        "transmitPgns": [59904, 60928, 65350, 126993, 126996, 127250, 127251, 127252, 127257],
+        "nodes": [
+          {
+            "modelId": "Precision-9 Compass",
+            "deviceClass": 60,
+            "deviceFunction": 140,
+            "transmitPgns": [59904, 60928, 65350, 126993, 126996, 127250, 127251, 127252, 127257]
+          }
+        ]
+      }
     }
   },
   "gaps": [
@@ -189,13 +264,13 @@
       "field": "specifications.mounting.direct",
       "status": "unverified",
       "reason": "Guide also notes max 7.5 mm without clear datum in text; verify screw clearance, hole centers, cable opening and full connected envelope against templates.",
-      "sourceIds": ["guide","drawing"]
+      "sourceIds": ["guide", "drawing"]
     },
     {
-      "field": "specifications.ports.network",
+      "field": "specifications.nmea2000.receivePgns",
       "status": "notPublished",
       "reason": "Both guides describe the input/output port but give no receive PGN list or separate PGN numbers for status or warnings. Pinout and connector clearance are not specified.",
-      "sourceIds": ["guide","drawing"],
+      "sourceIds": ["guide", "drawing"],
       "value": "NA"
     },
     {
@@ -216,8 +291,13 @@
       "field": "identity.revision",
       "status": "unverified",
       "reason": "Hardware, firmware, lifecycle, warranty region and direct manufacturer download URL unconfirmed.",
-      "sourceIds": ["guide","regional"]
+      "sourceIds": ["guide", "regional"]
     },
-    {"field":"views.back","status":"unverified","reason":"Underside photo and connector clearance not established.","sourceIds":["listing","guide"]}
+    {
+      "field": "views.back",
+      "status": "unverified",
+      "reason": "Underside photo and connector clearance not established.",
+      "sourceIds": ["listing", "guide"]
+    }
   ]
 }

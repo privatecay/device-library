@@ -1,0 +1,19 @@
+{
+  "manufacturer": "CZone",
+  "model": "COI",
+  "profile": "switch",
+  "description": "CZone Combination Output Interface with four 25 A and twelve dimmable 10 A outputs, eight analog inputs and six digital switch inputs. Module-only variant without connectors.",
+  "category": "Digital switching",
+  "functions": [
+    "Tank level",
+    "Temperature",
+    "Pressure",
+    "Digital switching",
+    "Dimming",
+    "Circuit monitoring",
+    "Bilge pump control",
+    "Battery monitoring"
+  ],
+  "protocols": ["NMEA 2000", "USB"],
+  "simulatedPGNs": [65284, 65294, 65295, 65301, 65302, 127501, 127508, 130822]
+}

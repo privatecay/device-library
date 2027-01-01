@@ -1,4 +1,4 @@
-/* Console tokens shared with Marine Equipment Simulator (apps/simulator/public/style.css). */
+/* Console tokens shared with the sibling lab app. Keep the two in step. */
 :root {
   color-scheme: light;
   --bg: #f6f6f7;
@@ -80,8 +80,8 @@ a { text-decoration: none; color: inherit; }
 .btn:hover { background: var(--sunken); }
 .primary { background: var(--primary); color: var(--on-primary); border-color: transparent; }
 .primary:is(a, button):not(:disabled):hover { background: var(--primary-hover); color: var(--on-primary); }
-.link, [data-more], .actions a, .crumbs a, .crumbs .link { color: var(--accent); }
-.link:hover, [data-more]:hover, .actions a:hover, .crumbs a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.link, .actions a, .crumbs a, .crumbs .link { color: var(--accent); }
+.link:hover, .actions a:hover, .crumbs a:hover { text-decoration: underline; text-underline-offset: .2em; }
 
 /* Shell */
 .shell { display: grid; grid-template-columns: var(--sidebar) minmax(0, 1fr); min-height: 100vh; }
@@ -165,7 +165,7 @@ h2 { font-size: 1.1rem; letter-spacing: -.015em; line-height: 1.3; font-weight: 
 .filter-title { height: 34px; margin-bottom: .5rem; }
 .filter-title h2 { font-size: .95rem; }
 .filter-title h2 .icon { width: 17px; height: 17px; color: var(--muted); }
-.link, [data-more] { font-size: .82rem; font-weight: 550; }
+.link { font-size: .82rem; font-weight: 550; }
 .filter-title .link { margin-left: auto; }
 #facets details { padding-block: .75rem .9rem; border-top: 1px solid var(--line); }
 #facets summary {
@@ -180,7 +180,6 @@ h2 { font-size: 1.1rem; letter-spacing: -.015em; line-height: 1.3; font-weight: 
 #facets label small { margin-left: auto; font-size: .75rem; color: var(--faint); font-variant-numeric: tabular-nums; }
 #facets label:has(:checked) { font-weight: 600; }
 #facets .select select { width: 100%; font-weight: 400; }
-[data-more] { margin-top: .4rem; }
 input[type="checkbox"] {
   appearance: none; margin: 0; width: 16px; height: 16px; flex: none; border: 1px solid var(--line-strong);
   border-radius: 4px; background: var(--panel); display: grid; place-content: center;
@@ -235,8 +234,7 @@ h3 { font-size: 1.08rem; line-height: 1.25; letter-spacing: -.015em; font-weight
 .kind { font-size: .85rem; color: var(--muted); }
 .tags { gap: .35rem; flex-wrap: wrap; margin-top: .85rem; }
 .tags span { background: var(--sunken); border: 1px solid var(--line); color: var(--muted); font-size: .74rem; font-weight: 500; padding: .1rem .45rem; border-radius: 5px; }
-.tags .available { background: var(--ok-tint); border-color: transparent; color: var(--ok); display: inline-flex; align-items: center; gap: .3rem; }
-.tags .icon { width: 14px; }
+.tags .category { color: var(--ink); border-color: var(--line-strong); font-weight: 650; }
 .card-foot { padding: 0 1.1rem; border-top: 1px solid var(--line); min-height: 44px; font-size: .8rem; background: var(--sunken); }
 .check { color: var(--muted); font-weight: 550; position: relative; gap: .45rem; min-height: 40px; }
 .check:has(:checked) { color: var(--ink); }
@@ -247,7 +245,6 @@ h3 { font-size: 1.08rem; line-height: 1.25; letter-spacing: -.015em; font-weight
 #results.list { grid-template-columns: minmax(0,1fr); gap: .6rem; }
 .list .card { flex-direction: row; align-items: center; }
 .list .visual { flex: 0 0 150px; height: 112px; border: 0; border-right: 1px solid var(--line); }
-.list .tags { margin-top: .4rem; }
 .list .card-foot { border: 0; gap: 1.5rem; background: none; }
 .empty { text-align: center; padding: 3.5rem 1rem; }
 .empty > .icon { width: 32px; height: 32px; margin-bottom: .8rem; color: var(--muted); }
@@ -293,7 +290,7 @@ h3 { font-size: 1.08rem; line-height: 1.25; letter-spacing: -.015em; font-weight
   align-items: center; gap: 1rem; padding: .75rem 1.1rem; font-size: .9rem;
   overflow-wrap: anywhere; border-radius: inherit;
 }
-.directory .pgn-row { grid-template-columns: 5.5rem minmax(0,1fr) 8rem 5rem auto; }
+.directory .pgn-row { grid-template-columns: 5.5rem minmax(0,1fr) 8rem auto; }
 .pgn-row + .pgn-row, .pgn-list details, .pgn-list summary + .pgn-row { border-top: 1px solid var(--line); }
 .pgn-list > .pgn-row:not(:first-child) { border-top-left-radius: 0; border-top-right-radius: 0; }
 .pgn-list > .pgn-row:not(:last-child) { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
@@ -301,17 +298,25 @@ h3 { font-size: 1.08rem; line-height: 1.25; letter-spacing: -.015em; font-weight
 .pgn-id { color: var(--accent); font: 600 .9rem ui-monospace, monospace; }
 .pgn-row strong, .pgn-row small { display: block; }
 .pgn-row strong { font-weight: 550; }
-.pgn-row small, .pgn-format, .pgn-count { color: var(--muted); font-size: .82rem; }
-.pgn-count { text-align: right; font-variant-numeric: tabular-nums; }
+.pgn-row small, .pgn-format { color: var(--muted); font-size: .82rem; }
 .pgn-row .icon { color: var(--faint); }
 .pgn-list summary { color: var(--accent); }
-.pgn-row .visual { height: 52px; border-radius: 6px; }
-.pgn-row .visual img { width: 100%; height: 100%; filter: none; }
 .roles { display: flex; gap: .35rem; flex-wrap: wrap; }
 .roles span { font-size: .74rem; font-weight: 550; padding: .12rem .5rem; border-radius: 5px; color: var(--accent); background: var(--accent-tint); }
 .roles .role-rx, .roles .role-related { color: var(--ink); background: var(--sunken); border: 1px solid var(--line); }
 .roles .role-gateway { background: none; border: 1px solid var(--accent); }
-.roles .role-sim { color: var(--muted); background: none; border: 1px dashed var(--line-strong); }
+.roles span { display: inline-flex; align-items: center; gap: .3rem; }
+
+/* The one mark for claims seen in a captured log. */
+.verified-mark { width: 1.05em; height: 1.05em; flex: none; display: inline-block; vertical-align: -.16em; }
+.verified-mark .badge { fill: var(--ok); }
+.verified-mark .tick { fill: none; stroke: var(--panel); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.legend { display: flex; align-items: center; gap: .4rem; margin: .35rem 0; font-size: .8rem; color: var(--muted); }
+.card-verified { display: inline-flex; font-size: 1rem; }
+.verified-pgn { white-space: nowrap; }
+.pgn-chips { display: flex; flex-wrap: wrap; gap: .25rem .75rem; min-width: 12rem; }
+.pgn-chips > span { display: inline-flex; align-items: center; gap: .2rem; }
+.pgn-chips .link { display: inline; }
 .pgn-detail h1 { margin: .4rem 0; overflow-wrap: anywhere; }
 .pgn-detail section { margin-top: 1.75rem; }
 .pgn-detail .facts { grid-template-columns: repeat(auto-fit,minmax(140px,1fr)); margin-block: 1rem; }

@@ -7,7 +7,7 @@
     "sku": "000-13249-001",
     "category": "Low-current autopilot computer",
     "scope": "Computer and installation accessories, not a core pack, drive, controller or sensor.",
-    "sourceIds": ["install","commission","listing"],
+    "sourceIds": ["install", "commission", "listing"],
     "revision": "NA"
   },
   "sources": {
@@ -72,7 +72,7 @@
       "creator": "Marine Equipment Library, original vector illustration",
       "permission": "Original catalog illustration; reference photo not redistributed.",
       "notes": "Orthographic reconstruction of the 000-13249-001 cover, normalized to the 204 × 190 mm outline. Four port labels follow the installation guide; no cables or mounting screws shown.",
-      "sourceIds": ["listing","install"],
+      "sourceIds": ["listing", "install"],
       "asset": "images/front.svg"
     },
     "bottom": {
@@ -81,45 +81,83 @@
       "sourceIds": ["install"],
       "asset": "NA"
     },
-    "left": {"status":"unverified","reason":"No verified left photo.","sourceIds":["install","listing"],"asset":"NA"},
-    "right": {"status":"unverified","reason":"No verified right photo.","sourceIds":["install","listing"],"asset":"NA"},
-    "top": {"status":"unverified","reason":"No verified top photo.","sourceIds":["listing"],"asset":"NA"},
-    "back": {"status":"unverified","reason":"No verified rear photo.","sourceIds":["listing"],"asset":"NA"},
-    "axonometric": {"status":"unverified","reason":"No verified orthogonal projection.","sourceIds":["listing"],"asset":"NA"}
+    "left": {
+      "status": "unverified",
+      "reason": "No verified left photo.",
+      "sourceIds": ["install", "listing"],
+      "asset": "NA"
+    },
+    "right": {
+      "status": "unverified",
+      "reason": "No verified right photo.",
+      "sourceIds": ["install", "listing"],
+      "asset": "NA"
+    },
+    "top": {
+      "status": "unverified",
+      "reason": "No verified top photo.",
+      "sourceIds": ["listing"],
+      "asset": "NA"
+    },
+    "back": {
+      "status": "unverified",
+      "reason": "No verified rear photo.",
+      "sourceIds": ["listing"],
+      "asset": "NA"
+    },
+    "axonometric": {
+      "status": "unverified",
+      "reason": "No verified orthogonal projection.",
+      "sourceIds": ["listing"],
+      "asset": "NA"
+    }
   },
+  "capabilities": {"Autopilot": ["product", "install"], "Rudder angle": ["install", "commission"]},
   "specifications": {
     "dimensions": {
-      "sourceIds": ["install","commission"],
+      "sourceIds": ["install", "commission"],
       "datum": "Uncabled outline, labeled cover facing viewer; use metric drawing values, not approximate inch equivalents.",
-      "overallWidth": {"value":204,"unit":"mm","original":"204.0 mm (8.1 in)"},
-      "overallHeight": {"value":190,"unit":"mm"},
-      "overallDepth": {"value":57,"unit":"mm"},
-      "additionalDrawingCallouts": {"values":[183,180,169,91],"unit":"mm","conditions":"Confirm datums on p. 1 before use; not drill instructions."},
-      "mass": {"value":0.6,"unit":"kg"}
+      "overallWidth": {"value": 204, "unit": "mm", "original": "204.0 mm (8.1 in)"},
+      "overallHeight": {"value": 190, "unit": "mm"},
+      "overallDepth": {"value": 57, "unit": "mm"},
+      "additionalDrawingCallouts": {
+        "values": [183, 180, 169, 91],
+        "unit": "mm",
+        "conditions": "Confirm datums on p. 1 before use; not drill instructions."
+      },
+      "mass": {"value": 0.6, "unit": "kg"}
     },
     "mounting": {
-      "sourceIds": ["install","commission"],
+      "sourceIds": ["install", "commission"],
       "method": "Surface fixing per mounting diagram, p. 1",
       "suppliedFixingScrews": 4,
-      "compassSafeDistance": {"value":500,"unit":"mm"},
-      "recommendedVesselLength": {"max":10000,"unit":"mm","original":"up to 10 m (33 ft)"},
+      "compassSafeDistance": {"value": 500, "unit": "mm"},
+      "recommendedVesselLength": {"max": 10000, "unit": "mm", "original": "up to 10 m (33 ft)"},
       "fastenerSize": "NA",
       "serviceClearance": "NA"
     },
     "environment": {
-      "sourceIds": ["commission","install"],
+      "sourceIds": ["commission", "install"],
       "ingress": "IPX5",
-      "operatingTemperature": {"min":-25,"max":55,"unit":"°C"},
-      "storageTemperature": {"min":-30,"max":70,"unit":"°C"},
-      "humidity": {"value":100,"unit":"%"},
+      "operatingTemperature": {"min": -25, "max": 55, "unit": "°C"},
+      "storageTemperature": {"min": -30, "max": 70, "unit": "°C"},
+      "humidity": {"value": 100, "unit": "%"},
       "shockAndVibration": "EN 60945",
-      "compliance": ["CE EMC 2014/30/EU","UKCA Electromagnetic Compatibility Regulations 2016"]
+      "compliance": ["CE EMC 2014/30/EU", "UKCA Electromagnetic Compatibility Regulations 2016"]
     },
     "electrical": {
-      "sourceIds": ["install","commission"],
-      "supply": {"nominal":[12,24],"min":9,"max":31.2,"unit":"V","currentType":"DC"},
-      "recommendedFuse": {"value":20,"unit":"A","conditions":"Main power feed; p. 2 shows switched and fused 12 V example."},
-      "maximumConsumption": {"value":500,"unit":"W","conditions":"Published input limit, not drive rating. Typical load depends on actuator."},
+      "sourceIds": ["install", "commission"],
+      "supply": {"nominal": [12, 24], "min": 9, "max": 31.2, "unit": "V", "currentType": "DC"},
+      "recommendedFuse": {
+        "value": 20,
+        "unit": "A",
+        "conditions": "Main power feed; p. 2 shows switched and fused 12 V example."
+      },
+      "maximumConsumption": {
+        "value": 500,
+        "unit": "W",
+        "conditions": "Published input limit, not drive rating. Typical load depends on actuator."
+      },
       "electronicsCurrentClaim": {
         "value": 0.14,
         "unit": "A",
@@ -127,16 +165,27 @@
         "conditions": "Retail listing only; voltage unspecified.",
         "sourceIds": ["retailer"]
       },
-      "driveContinuous": {"max":8,"unit":"A","sourceIds":["install","commission","product"]},
-      "clutchOutput": {"max":3,"unit":"A","sourceIds":["product"]},
+      "driveContinuous": {"max": 8, "unit": "A", "sourceIds": ["install", "commission", "product"]},
+      "clutchOutput": {"max": 3, "unit": "A", "sourceIds": ["product"]},
       "peakClaims": [
-        {"value":12,"unit":"A","conditions":"Installation p. 2, power and drive connectors; no duration stated.","sourceIds":["install"]},
-        {"value":12,"unit":"A","duration":{"value":1,"unit":"s"},"conditions":"Retail technical table only.","sourceIds":["retailer"]},
+        {
+          "value": 12,
+          "unit": "A",
+          "conditions": "Installation p. 2, power and drive connectors; no duration stated.",
+          "sourceIds": ["install"]
+        },
+        {
+          "value": 12,
+          "unit": "A",
+          "duration": {"value": 1, "unit": "s"},
+          "conditions": "Retail technical table only.",
+          "sourceIds": ["retailer"]
+        },
         {
           "value": 16,
           "unit": "A",
           "conditions": "Commissioning introduction p. 9 and Simrad product page; conflicts with connector limits.",
-          "sourceIds": ["commission","product","listing"]
+          "sourceIds": ["commission", "product", "listing"]
         }
       ],
       "driveTableClaim": {
@@ -145,69 +194,255 @@
         "unit": "A",
         "original": "Drive 12/24 V DC, min 10 mA, max 3 A",
         "conditions": "p. 39 labels this Drive; listing calls 3 A the clutch maximum. Do not infer motor capacity from this row.",
-        "sourceIds": ["commission","listing"]
+        "sourceIds": ["commission", "listing"]
       },
       "protection": "NA"
     },
-    "ports": {
-      "sourceIds": ["install","commission"],
-      "count": 4,
-      "pinReference": "Keys in installation guide p. 2 socket/plug drawings, not a left-to-right sequence.",
-      "power": {
-        "id": 1,
-        "direction": "input",
-        "pins": {"1":"Black DC negative","2":"Red positive","3":"Yellow optional AUTO/STBY or SteadySteer pair","4":"Blue optional pair return lead"},
-        "cableLength": {"value":2000,"unit":"mm","original":"2 m"}
-      },
-      "drive": {
-        "id": 2,
-        "direction": "output",
-        "loads": ["Reversible pump","Hydraulic linear drive","Rotary drive","Solenoid valve","Helm-1"],
-        "pins": {"1":"Yellow clutch ground / solenoid common","2":"Blue clutch","3":"Red Motor_A","4":"Black Motor_B"},
-        "cableLength": {"value":2000,"unit":"mm","original":"2 m"}
-      },
-      "feedback": {
-        "id": 3,
-        "direction": "sensor input with excitation",
-        "type": "Resistive rudder reference only; network feedback connects to backbone instead.",
-        "signal": {"min":0,"max":5,"unit":"V"},
-        "pins": {"1":"Red +5 V DC","2":"Yellow signal","3":"Black DC negative"},
-        "cableLength": {"value":2000,"unit":"mm","original":"2 m"}
-      },
-      "network": {
-        "id": 4,
-        "direction": "bidirectional",
-        "protocol": "NMEA 2000",
+    "ports": [
+      {
+        "id": "network",
+        "name": "NMEA 2000",
         "connector": "Micro-C",
-        "load": {"value":1,"unit":"LEN"},
-        "suppliedDrop": {"value":600,"unit":"mm","original":"0.6 m"},
-        "suppliedTee": 1,
-        "topology": "Separately powered backbone, terminated at both ends.",
-        "terminationPerEnd": {"value":120,"unit":"Ω"},
-        "pgns": {
-          "sourceIds": ["pgnTable"],
-          "scope": "Documented for NAC-2 software 1.0. Later firmware and specific proprietary message variants are unverified.",
-          "mainDevice": {
-            "transmitPgns": [59392,59904,60160,60416,60928,65305,65323,65341,65342,126208,126996,127237,127245,130821,130840,130845,130846,130850,130851,130856,130860],
-            "receivePgns": [59392,59904,60160,60416,60928,65240,65305,65323,65342,126208,126996,127237,127245,127250,127251,127257,127258,128259,128267,129025,129026,129029,129283,129284,130306,130577,130840,130845,130846,130850,130851,130856]
+        "quantity": 1,
+        "protocols": ["NMEA 2000"],
+        "carries": "Autopilot status, heading and track control, rudder angle, and network power for the computer’s interface.",
+        "sourceIds": ["install", "commission"],
+        "details": {
+          "pinReference": "Keys in installation guide p. 2 socket/plug drawings, not a left-to-right sequence.",
+          "id": 4,
+          "direction": "bidirectional",
+          "protocol": "NMEA 2000",
+          "connector": "Micro-C",
+          "load": {"value": 1, "unit": "LEN"},
+          "suppliedDrop": {"value": 600, "unit": "mm", "original": "0.6 m"},
+          "suppliedTee": 1,
+          "topology": "Separately powered backbone, terminated at both ends.",
+          "terminationPerEnd": {"value": 120, "unit": "Ω"}
+        }
+      },
+      {
+        "id": "power",
+        "name": "Power and remote engage",
+        "connector": "NA",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "DC supply and an optional AUTO/STBY or SteadySteer switch pair.",
+        "sourceIds": ["install"],
+        "details": {
+          "id": 1,
+          "direction": "input",
+          "pins": {
+            "1": "Black DC negative",
+            "2": "Red positive",
+            "3": "Yellow optional AUTO/STBY or SteadySteer pair",
+            "4": "Blue optional pair return lead"
           },
-          "rudderFeedback": {
-            "transmitPgns": [59392,59904,60160,60416,60928,126208,126996,127245,130845,130846,130850,130851],
-            "receivePgns": [59392,59904,60160,60416,60928,65240,126208]
+          "cableLength": {"value": 2000, "unit": "mm", "original": "2 m"}
+        }
+      },
+      {
+        "id": "drive",
+        "name": "Drive",
+        "connector": "NA",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "Motor or solenoid drive and clutch for the steering system.",
+        "sourceIds": ["install"],
+        "details": {
+          "id": 2,
+          "direction": "output",
+          "loads": ["Reversible pump", "Hydraulic linear drive", "Rotary drive", "Solenoid valve", "Helm-1"],
+          "pins": {
+            "1": "Yellow clutch ground / solenoid common",
+            "2": "Blue clutch",
+            "3": "Red Motor_A",
+            "4": "Black Motor_B"
           },
-          "virtualRudderFeedback": {
-            "transmitPgns": [59392,59904,60160,60416,60928,126208,126996,127245,130845,130846,130850,130851],
-            "receivePgns": [59392,59904,60160,60416,60928,65240,126208]
-          },
-          "transmissionIntervals": "NA"
+          "cableLength": {"value": 2000, "unit": "mm", "original": "2 m"}
+        }
+      },
+      {
+        "id": "feedback",
+        "name": "Rudder feedback",
+        "connector": "NA",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "Resistive rudder reference, 0–5 V with excitation.",
+        "sourceIds": ["install"],
+        "details": {
+          "id": 3,
+          "direction": "sensor input with excitation",
+          "type": "Resistive rudder reference only; network feedback connects to backbone instead.",
+          "signal": {"min": 0, "max": 5, "unit": "V"},
+          "pins": {"1": "Red +5 V DC", "2": "Yellow signal", "3": "Black DC negative"},
+          "cableLength": {"value": 2000, "unit": "mm", "original": "2 m"}
         }
       }
-    },
+    ],
     "operation": {
-      "sourceIds": ["commission","listing"],
+      "sourceIds": ["commission", "listing"],
       "control": "Compatible MFD or autopilot controller such as AP44/AP48; commission for the chosen drive and feedback. Virtual feedback advertised for outboards and sterndrives.",
       "maintenance": "No field-serviceable components. Inspect plug seating and locks; verify and update software via network display.",
-      "warranty": {"value":2,"unit":"years"}
+      "warranty": {"value": 2, "unit": "years"}
+    },
+    "nmea2000": {
+      "sourceIds": ["pgnTable"],
+      "scope": "Documented for NAC-2 software 1.0. Later firmware and specific proprietary message variants are unverified.",
+      "mainDevice": {
+        "transmitPgns": [
+          59392,
+          59904,
+          60160,
+          60416,
+          60928,
+          65305,
+          65323,
+          65341,
+          65342,
+          126208,
+          126996,
+          127237,
+          127245,
+          130821,
+          130840,
+          130845,
+          130846,
+          130850,
+          130851,
+          130856,
+          130860
+        ],
+        "receivePgns": [
+          59392,
+          59904,
+          60160,
+          60416,
+          60928,
+          65240,
+          65305,
+          65323,
+          65342,
+          126208,
+          126996,
+          127237,
+          127245,
+          127250,
+          127251,
+          127257,
+          127258,
+          128259,
+          128267,
+          129025,
+          129026,
+          129029,
+          129283,
+          129284,
+          130306,
+          130577,
+          130840,
+          130845,
+          130846,
+          130850,
+          130851,
+          130856
+        ]
+      },
+      "rudderFeedback": {
+        "transmitPgns": [
+          59392,
+          59904,
+          60160,
+          60416,
+          60928,
+          126208,
+          126996,
+          127245,
+          130845,
+          130846,
+          130850,
+          130851
+        ],
+        "receivePgns": [59392, 59904, 60160, 60416, 60928, 65240, 126208]
+      },
+      "virtualRudderFeedback": {
+        "transmitPgns": [
+          59392,
+          59904,
+          60160,
+          60416,
+          60928,
+          126208,
+          126996,
+          127245,
+          130845,
+          130846,
+          130850,
+          130851
+        ],
+        "receivePgns": [59392, 59904, 60160, 60416, 60928, 65240, 126208]
+      },
+      "transmissionIntervals": "NA",
+      "verified": {
+        "firmware": ["1.1.07.01"],
+        "manufacturerCode": 275,
+        "productCode": 12271,
+        "modelId": "NAC-2",
+        "transmitPgns": [
+          59392,
+          59904,
+          60928,
+          65305,
+          65341,
+          126996,
+          127237,
+          127245,
+          127501,
+          130821,
+          130840,
+          130845,
+          130846,
+          130847,
+          130851,
+          130860
+        ],
+        "nodes": [
+          {
+            "modelId": "NAC-2   _Autopilot",
+            "deviceClass": 40,
+            "deviceFunction": 150,
+            "transmitPgns": [
+              59392,
+              59904,
+              60928,
+              65305,
+              65341,
+              126996,
+              127237,
+              127245,
+              127501,
+              130821,
+              130840,
+              130845,
+              130846,
+              130847,
+              130851,
+              130860
+            ]
+          },
+          {
+            "modelId": "NAC-2   _Rudder feedback",
+            "deviceClass": 40,
+            "deviceFunction": 155,
+            "transmitPgns": [59392, 60928, 126996, 127245, 130847]
+          },
+          {
+            "modelId": "NAC-2   _Virtual rudder feedbac",
+            "deviceClass": 40,
+            "deviceFunction": 155,
+            "transmitPgns": [59392, 60928, 126996, 127245, 130847]
+          }
+        ]
+      }
     }
   },
   "gaps": [
@@ -215,19 +450,19 @@
       "field": "specifications.electrical.peakClaims",
       "status": "unverified",
       "reason": "Conflicting manufacturer peak values and ambiguous 3 A row. Obtain revision-specific confirmation before drive selection, including duration, solenoid and clutch limits.",
-      "sourceIds": ["install","commission","retailer"]
+      "sourceIds": ["install", "commission", "retailer"]
     },
     {
-      "field": "specifications.ports.network.pgns",
+      "field": "specifications.nmea2000.scope",
       "status": "unverified",
       "reason": "The 2016 table covers software 1.0. The 2022 commissioning manual omits the table. Verify later firmware, fields and proprietary variants separately; support for a number does not establish every command.",
-      "sourceIds": ["pgnTable","commission"]
+      "sourceIds": ["pgnTable", "commission"]
     },
     {
-      "field": "specifications.ports.network.pgns.transmissionIntervals",
+      "field": "specifications.nmea2000.transmissionIntervals",
       "status": "notPublished",
       "reason": "The NAC-2 table gives direction, not transmission intervals.",
-      "sourceIds": ["pgnTable","commission"],
+      "sourceIds": ["pgnTable", "commission"],
       "value": "NA"
     },
     {
@@ -240,14 +475,40 @@
       "field": "specifications.electrical.protection",
       "status": "unverified",
       "reason": "Conductor sizing, fuse class, voltage drop, inrush, thermal limits, mating parts and fault response not verified.",
-      "sourceIds": ["install","commission"]
+      "sourceIds": ["install", "commission"]
     },
     {
       "field": "identity.revision",
       "status": "unverified",
       "reason": "Hardware, firmware, current production status and direct manufacturer download links not established.",
-      "sourceIds": ["commission","listing"]
+      "sourceIds": ["commission", "listing"]
     },
-    {"field":"views.bottom","status":"unverified","reason":"No square-on port face photo verified for a separate connector view.","sourceIds":["listing","install"]}
+    {
+      "field": "views.bottom",
+      "status": "unverified",
+      "reason": "No square-on port face photo verified for a separate connector view.",
+      "sourceIds": ["listing", "install"]
+    },
+    {
+      "field": "specifications.ports.power.connector",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "The guides draw the plugs and pin keys without naming the connector series.",
+      "sourceIds": ["install"]
+    },
+    {
+      "field": "specifications.ports.drive.connector",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "The guides draw the plugs and pin keys without naming the connector series.",
+      "sourceIds": ["install"]
+    },
+    {
+      "field": "specifications.ports.feedback.connector",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "The guides draw the plugs and pin keys without naming the connector series.",
+      "sourceIds": ["install"]
+    }
   ]
 }

@@ -1,4 +1,5 @@
-import { isRemotePhoto, offsite } from "./shared.js";
+import { isRemotePhoto, offsite, verifiedMark } from "./shared.js";
+import { isSizeField, publicSpecifications } from "./publish.js";
 import { pgnFields, pgnList, pgnName, validPgn } from "./pgns.js";
 
 const escape = value => String(value).replace(/[&<>"']/g, c => ({
@@ -35,8 +36,7 @@ const names = {
   relatedPgnFields: "Related PGN fields (reference only, support unverified)",
   pgnFields: "PGN fields", pgnUpdateRates: "PGN update rates", nativePgns: "Native PGNs",
   supportedPgns: "Native PGNs (direction unspecified)",
-  transmitPgns: "Native transmit PGNs", receivePgns: "Native receive PGNs",
-  simulatedPGNs: "Simulated PGNs", status: "Catalog status",
+  transmitPgns: "Native transmit PGNs", receivePgns: "Native receive PGNs", status: "Catalog status",
   notPublished: "Not published", notApplicable: "Not applicable", modelConfirmed: "Model confirmed"
 };
 
@@ -99,38 +99,47 @@ function measurement(key, record, sources) {
     + fields(extra, sources);
 }
 
-function pgnLink(number) {
+// Numbers this device was captured sending, for the record being rendered.
+let captured = new Set();
+// Only claims about what a device sends can carry the mark; receive lists never do.
+const sends = /^(transmit|transmittedPgnFields|transmitPgns|supportedPgns|gatewayPgns|gatewayPgnFields)$/i;
+
+function pgnLink(number, sent = false) {
   if (!validPgn(number)) return scalar(number);
-  return `<a href="../../pgns/${number}/" title="${escape(pgnName(number))}">${number}</a>`;
+  const link = `<a href="../../pgns/${number}/" title="${escape(pgnName(number))}">${number}</a>`;
+  return sent && captured.has(number) ? `<span class="verified-pgn">${link}${verifiedMark()}</span>` : link;
 }
 
-function row(title, content, wide = false, isPgn = false) {
-  return `<div${wide ? ' class="spec-group"' : ""}><dt>${isPgn ? pgnLink(Number(title)) : escape(title)}</dt><dd>${content}</dd></div>`;
+function row(title, content, wide = false, isPgn = false, sent = false) {
+  return `<div${wide ? ' class="spec-group"' : ""}><dt>${isPgn ? pgnLink(Number(title), sent) : escape(title)}</dt><dd>${content}</dd></div>`;
 }
 
-function fields(record, sources, parent = "") {
+function fields(record, sources, parent = "", sent = false) {
   const { sourceIds, ...items } = record;
   const rows = Object.entries(items).map(([key, value]) => {
     const item = Array.isArray(value) ? value[0] : value;
     const isPgn = (pgnFields.test(parent) || parent === "relatedPgnFields") && validPgn(Number(key));
-    return row(label(key), render(value, sources, key), typeof item === "object" && !item.unit, isPgn);
+    return row(label(key), render(value, sources, key, sent || sends.test(key)),
+      typeof item === "object" && !item.unit, isPgn, sent);
   }).join("");
   const refs = citations(sourceIds, sources);
   return (refs ? `<small>Sources:${refs}</small>` : "") + (rows ? `<dl>${rows}</dl>` : "");
 }
 
-function render(value, sources, key) {
+function render(value, sources, key, sent = false) {
   if (Array.isArray(value)) {
     if (!value.length) return '<span class="spec-empty">None assigned</span>';
-    if (pgnList.test(key)) return value.map(pgnLink).join(", ");
+    if (pgnList.test(key)) return value.map(n => pgnLink(n, sent)).join(", ");
     const ordered = key === "pins" || key === "outputByPinStartingAtOne";
     if (!ordered && value.every(item => typeof item !== "object")) return value.map(scalar).join(", ");
     const tag = ordered ? "ol" : "ul";
-    return `<${tag}>${value.map(item => `<li>${render(item, sources, key)}</li>`).join("")}</${tag}>`;
+    return `<${tag}>${value.map(item => `<li>${render(item, sources, key, sent)}</li>`).join("")}</${tag}>`;
   }
-  if (/^pgn$/i.test(key) && validPgn(value)) return pgnLink(value);
+  if (/^pgn$/i.test(key) && validPgn(value)) return pgnLink(value, sent);
   if (typeof value !== "object") return scalar(value);
-  return value.unit ? measurement(key, value, sources) : fields(value, sources, key);
+  if (value.unit) return measurement(key, value, sources);
+  // `transmit` records carry their number in a nested `pgn` key.
+  return fields(value, sources, key, sent);
 }
 
 function references(sources) {
@@ -157,17 +166,48 @@ export function renderNotices({ specifications, sources = {} }) {
     ${links.join(" · ")}</aside>`;
 }
 
+const list = values => Array.isArray(values) ? values : [];
+
+export function renderPorts({ specifications, sources = {}, protocols = [] }) {
+  const ports = list(specifications?.ports);
+  if (!ports.length) return "";
+  captured = new Set();
+  const items = publicSpecifications({ ports }).ports.map(port => {
+    const { name, connector, quantity, protocols: carried, viaGateway = [], carries, sourceIds, basis, details } = port;
+    const count = quantity === "NA" ? "Quantity NA" : quantity > 1 ? `× ${quantity}` : "";
+    const chips = carried === "NA" ? [scalar("NA")] : [
+      ...carried.map(protocol => `<span>${escape(protocol)}</span>`),
+      ...viaGateway.map(protocol => `<span>${escape(protocol)} via gateway</span>`),
+    ];
+    return `<div class="port" id="port-${escape(port.id)}">
+      <div><h3>${escape(name)}</h3><small>Connector: ${scalar(connector)}</small>${count ? `<small>${count}</small>` : ""}</div>
+      <div><p>${scalar(carries)}</p>
+        <div class="protocols">${chips.join("") || '<span class="none">No data protocol</span>'}${citations(sourceIds, sources)}</div>
+        ${basis === "capture" ? `<p class="capture">${verifiedMark()} Established by a captured log</p>` : ""}
+        ${details ? `<details><summary>Pinout and limits</summary>${render(details, sources, "details")}</details>` : ""}
+      </div></div>`;
+  }).join("");
+  return `<section id="ports" class="ports"><h2>Ports (${ports.length})</h2>
+    ${protocols.length ? `<p class="protocol-line">Protocols: ${protocols.map(escape).join(" · ")}</p>` : ""}
+    <div class="port-list">${items}</div></section>`;
+}
+
 export function renderSpecs(device) {
-  const { specifications = "NA", identity, sources = {}, gaps = [],
-    functions = "NA", protocols = "NA", simulatedPGNs = "NA" } = device;
+  const { specifications = "NA", identity, sources = {}, gaps = [] } = device;
   const summaryOnly = specifications === "NA";
-  const { sourceIds, serviceAlert, ...groups } = summaryOnly ? {} : specifications;
-  const summary = fields({ functions, protocols, simulatedPGNs }, sources)
-    + "<small>Simulated PGNs describe simulator output only. They do not establish native device support.</small>";
+  const { sourceIds, serviceAlert, ports, ...groups } = summaryOnly ? {} : publicSpecifications(specifications);
+  // Ports have their own section, and the captured list is shown with the PGNs.
+  if (groups.nmea2000) {
+    const { verified, ...documented } = groups.nmea2000;
+    groups.nmea2000 = documented;
+    if (!Object.keys(documented).length) delete groups.nmea2000;
+  }
+  captured = new Set(specifications?.nmea2000?.verified?.transmitPgns ?? []);
   const sections = Object.entries(groups).map(([key, value], index) =>
     `<details${index === 0 ? " open" : ""}><summary>${escape(label(key))}</summary>${render(value, sources, key)}</details>`
   ).join("");
-  const issues = gaps.map(({ field, status, reason, sourceIds, value }) => {
+  const open = gaps.filter(gap => !isSizeField(gap.field));
+  const issues = open.map(({ field, status, reason, sourceIds, value }) => {
     const title = field.replace(/^specifications\./, "").split(".").map(label).join(" › ");
     return row(title, `<strong>${escape(label(status))}</strong>${value != null ? ` · ${scalar(value)}` : ""}
       ${citations(sourceIds, sources)}<div>${escape(reason)}</div>`);
@@ -178,8 +218,7 @@ export function renderSpecs(device) {
           ${issues ? '<a href="#gaps">Review research gaps</a>' : ""}</p>`}
     ${identity?.scope ? `<p>${escape(identity.scope)}</p>` : ""}
     ${identity ? `<details><summary>Product identity</summary>${fields(identity, sources)}</details>` : ""}
-    <details${summaryOnly ? " open" : ""}><summary>Functions, protocols and simulation</summary>${summary}</details>
     ${sourceIds?.length ? `<p>Specification sources:${citations(sourceIds, sources)}</p>` : ""}${sections}
-    ${issues ? `<details id="gaps"><summary>Research gaps and qualifications (${gaps.length})</summary><dl>${issues}</dl></details>` : ""}
+    ${issues ? `<details id="gaps"><summary>Research gaps and qualifications (${open.length})</summary><dl>${issues}</dl></details>` : ""}
     ${references(sources)}</section>`;
 }

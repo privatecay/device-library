@@ -1,5 +1,6 @@
-import { esc, icon, illustration, offsite } from "./shared.js";
-import { formatUnits, renderNotices, renderSpecs } from "./specs.js";
+import { esc, icon, illustration, legend, offsite, verifiedMark, VERIFIED } from "./shared.js";
+import { formatUnits, renderNotices, renderPorts, renderSpecs } from "./specs.js";
+import { tags } from "../tags.js";
 import { directoryContent, pgnContent, productPgns } from "./pgn-pages.js";
 
 const repo = "https://github.com/privatecay/marine-equipment-library";
@@ -11,13 +12,16 @@ const unique = (items, key) => [...new Set(items.flatMap(item => item[key]))]
 function page(view, title, description, items, content) {
   const base = { catalog: "./", compare: "../", device: "../../", pgns: "../", pgn: "../../" }[view];
   const section = { device: "catalog", pgn: "pgns" }[view] ?? view;
-  const index = items.map(({ id, manufacturer, model, keywords, voltages, functions, category, protocols,
-    simulation, kind, simulatedPGNs, alert, image, alt, facts, imperial }) => {
+  const index = items.map(item => {
+    const { id, manufacturer, model, keywords, category, functions, protocols, kind, alert, image, alt, facts, imperial } = item;
     const baseItem = { id, manufacturer, model };
-    if (view === "catalog") return { ...baseItem, keywords, voltages, functions, category, protocols, simulation };
-    if (view === "compare") return { ...baseItem, category, kind, functions, protocols, simulation, simulatedPGNs, alert, image, alt, facts, imperial };
-    return baseItem;
+    if (view === "catalog") return { ...baseItem, keywords, category, functions };
+    if (view !== "compare") return baseItem;
+    const sent = item.messages.filter(message => message.roles.some(role => role !== "rx"))
+      .map(({ number, verified }) => ({ number, verified }));
+    return { ...baseItem, category, kind, functions, protocols, ports: item.ports, sent, alert, image, alt, facts, imperial };
   });
+  const reference = view === "pgns" || view === "pgn";
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -63,7 +67,7 @@ function page(view, title, description, items, content) {
       </div></footer>
     </div>
   </div>
-  ${view === "compare" ? "" : '<aside id="tray" aria-label="Selected for comparison" hidden></aside>'}
+  ${view === "compare" || reference ? "" : '<aside id="tray" aria-label="Selected for comparison" hidden></aside>'}
   <div id="message" role="status"></div>
   <script id="index" type="application/json">${JSON.stringify(index).replaceAll("<", "\\u003c")}</script>
 </body>
@@ -76,17 +80,15 @@ function check(item) {
 
 function card(item) {
   const href = `devices/${item.id}/`;
-  const rating = item.facts["Supply voltage"] ?? item.facts["Nominal capacity"];
-  const labels = [rating, ...item.protocols, ...item.functions].filter(Boolean).slice(0, 2);
   return `<article data-id="${item.id}" class="card">
     <div class="visual">${illustration(item, "./")}</div>
     <div class="copy">
       <div class="make">${esc(item.manufacturer)}</div>
       <h3><a href="${href}">${esc(item.model)}</a></h3>
       <div class="kind">${esc(item.kind)}</div>
-      <div class="tags">${labels.map(text => `<span>${esc(text)}</span>`).join("")}</div>
     </div>
     <div class="card-foot">${check(item)}
+      ${item.verified ? `<span class="card-verified" title="${VERIFIED}">${verifiedMark()}</span>` : ""}
       ${item.alert ? `<span class="warning">${icon("alert")}Service alert</span>` : ""}
       <span class="go">${icon("arrow")}</span>
     </div>
@@ -99,9 +101,7 @@ function filters(items) {
     const controls = options.map((text, i) =>
       `<label><input name="${key}" value="${esc(text)}" type="checkbox"><span>${esc(text)}</span><small>${counts[i]}</small></label>`);
     return `<details open><summary>${title}${icon("down")}</summary>
-      ${controls.slice(0, 6).join("")}
-      ${controls.length > 6 ? `<div hidden>${controls.slice(6).join("")}</div>
-        <button type="button" data-more aria-expanded="false">Show all ${options.length}</button>` : ""}
+      ${controls.join("")}
     </details>`;
   }
   return `<aside id="filters" aria-label="Filter devices">
@@ -110,13 +110,10 @@ function filters(items) {
         <button type="button" data-dismiss aria-label="Close filters">${icon("close")}</button></div>
       ${group("category", "Category")}
       ${group("manufacturer", "Manufacturer")}
-      <details open><summary>Function${icon("down")}</summary>
-        <label class="select"><select name="functions" aria-label="Function"><option value="">All functions</option>
+      <details open><summary>Capability${icon("down")}</summary>
+        <label class="select"><select name="functions" aria-label="Capability"><option value="">All capabilities</option>
           ${unique(items, "functions").map(option).join("")}</select>${icon("down")}</label>
       </details>
-      ${group("protocols", "Protocol")}
-      ${group("voltages", "Operating voltage")}
-      ${group("simulation", "Simulation", ["Supported", "Not simulated"])}
       <button class="btn primary" id="apply" data-dismiss type="button">Show results</button>
     </form>
   </aside>`;
@@ -125,7 +122,7 @@ function filters(items) {
 export function catalogPage(items) {
   const count = items.length;
   const title = "Marine Equipment Library";
-  return page("catalog", title, "Find marine equipment specifications, manuals, protocols and simulation profiles.", items, `
+  return page("catalog", title, "Find marine equipment ports, protocols, PGNs, specifications and manuals.", items, `
     <section class="page-head"><div class="wrap">
       <h1>${title}</h1>
       <p>${count} devices <i></i> ${unique(items, "manufacturer").length} manufacturers <i></i> ${unique(items, "category").length} categories</p>
@@ -150,6 +147,7 @@ export function catalogPage(items) {
             <button data-layout="list" aria-pressed="false" aria-label="List view" title="List view">${icon("list")}</button>
           </div>
         </div>
+        ${legend()}
         <div id="active"></div>
         <div id="results">${items.map(card).join("")}</div>
         <div class="empty" id="none" hidden>${icon("search")}<h2>No matching devices</h2>
@@ -189,8 +187,8 @@ export function detailPage(item, device, items) {
           <a class="make" href="../../?manufacturer=${encodeURIComponent(item.manufacturer)}">${esc(item.manufacturer)}</a>
           <h1>${esc(item.model)}</h1>
           <p>${esc(device.description)}</p>
-          <div class="tags">${[item.kind, ...item.protocols].map(text => `<span>${esc(text)}</span>`).join("")}
-            ${item.simulation === "Supported" ? `<span class="available">${icon("pulse")}Simulation supported</span>` : ""}</div>
+          <div class="tags"><span class="category" title="${esc(tags.categories[item.category] ?? "")}">${esc(item.category)}</span>
+            ${item.functions.map(name => `<span title="${esc(tags.capabilities[name] ?? "")}">${esc(name)}</span>`).join("")}</div>
           ${facts ? `<dl class="facts">${facts}</dl>` : ""}
           <div class="row actions">${check(item)}
             ${Object.keys(device.sources ?? {}).length ? '<a href="#references">Manuals &amp; sources</a>' : ""}
@@ -199,19 +197,20 @@ export function detailPage(item, device, items) {
         </div>
       </section>
       ${renderNotices(device)}
+      ${renderPorts(device)}
       ${productPgns(item)}
       ${renderSpecs(device)}
     </div>`);
 }
 
 export function pgnIndexPage(entries, items, license) {
-  return page("pgns", "NMEA 2000 PGNs", "Find messages, fields and linked devices by parameter group number.",
+  return page("pgns", "NMEA 2000 PGNs", "Find NMEA 2000 messages and fields by parameter group number.",
     items, directoryContent(entries, license));
 }
 
 export function pgnDetailPage(entry, items) {
   const title = `PGN ${entry.number} · ${entry.name}`;
-  return page("pgn", title, `${title} — NMEA 2000 message fields and catalog devices.`, items, pgnContent(entry));
+  return page("pgn", title, `${title} — NMEA 2000 message fields.`, items, pgnContent(entry));
 }
 
 export function comparePage(items) {
@@ -221,6 +220,7 @@ export function comparePage(items) {
         <button class="link" id="share">${icon("share")} Copy link</button></div>
       <div class="row"><h1>Compare devices</h1><a href="../" class="btn" data-return id="add-device">${icon("plus")} Add device</a></div>
       <p class="note">Select two to four devices. NA means unavailable, not zero. Check each model’s sources and qualifications before installation.</p>
+      ${legend()}
       <div id="matrix"></div>
     </div>`);
 }

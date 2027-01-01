@@ -10,7 +10,16 @@
       {"partNumber": "YDEG-04N", "description": "NMEA 2000 DeviceNet Micro Male"},
       {"partNumber": "YDEG-04R", "description": "Raymarine SeaTalk NG female"}
     ],
-    "applications": ["Volvo Penta", "Mercury", "MerCruiser", "BRP Rotax", "Hyundai SeasAll S270", "Yanmar 4JH-CR", "Suzuki SPC 2.0", "J1939 engines and generators"],
+    "applications": [
+      "Volvo Penta",
+      "Mercury",
+      "MerCruiser",
+      "BRP Rotax",
+      "Hyundai SeasAll S270",
+      "Yanmar 4JH-CR",
+      "Suzuki SPC 2.0",
+      "J1939 engines and generators"
+    ],
     "firmware": "1.52",
     "hardwareRevision": "NA",
     "sourceIds": ["product", "manual", "release"]
@@ -67,10 +76,30 @@
       "notes": "Cable routing is illustrative. Serial number and loose accessories omitted. The LED and card slot are on the cable end.",
       "sourceIds": ["gallery", "product", "manual"]
     },
-    "left": {"asset":"NA","status":"unverified","reason":"Cable end is shown obliquely on the R version only.","sourceIds":["gallery","manual"]},
-    "right": {"asset":"NA","status":"unverified","reason":"Connector details are documented, but no square-on assembly view.","sourceIds":["gallery","manual"]},
-    "top": {"asset":"NA","status":"unverified","reason":"No separate top view of the harness and case.","sourceIds":["gallery"]},
-    "bottom": {"asset":"NA","status":"unverified","reason":"No separate bottom view of the harness and case.","sourceIds":["gallery"]},
+    "left": {
+      "asset": "NA",
+      "status": "unverified",
+      "reason": "Cable end is shown obliquely on the R version only.",
+      "sourceIds": ["gallery", "manual"]
+    },
+    "right": {
+      "asset": "NA",
+      "status": "unverified",
+      "reason": "Connector details are documented, but no square-on assembly view.",
+      "sourceIds": ["gallery", "manual"]
+    },
+    "top": {
+      "asset": "NA",
+      "status": "unverified",
+      "reason": "No separate top view of the harness and case.",
+      "sourceIds": ["gallery"]
+    },
+    "bottom": {
+      "asset": "NA",
+      "status": "unverified",
+      "reason": "No separate bottom view of the harness and case.",
+      "sourceIds": ["gallery"]
+    },
     "back": {
       "asset": "NA",
       "status": "referenceOnly",
@@ -78,79 +107,165 @@
       "reason": "The rear photograph shows the SeaTalk NG variant, not the illustrated Micro Male model.",
       "sourceIds": ["gallery"]
     },
-    "axonometric": {"asset":"NA","status":"unverified","reason":"The manufacturer drawing shows the R connector; no verified orthographic projection of the N assembly.","sourceIds":["product","manual"]}
+    "axonometric": {
+      "asset": "NA",
+      "status": "unverified",
+      "reason": "The manufacturer drawing shows the R connector; no verified orthographic projection of the N assembly.",
+      "sourceIds": ["product", "manual"]
+    }
+  },
+  "capabilities": {
+    "Tank level": ["manual"],
+    "Battery monitoring": ["manual"],
+    "Engine data": ["manual"],
+    "Transmission data": ["manual"],
+    "Engine alarms": ["manual"],
+    "Fuel data": ["manual"],
+    "Generator data": ["manual"],
+    "Protocol translation": ["manual", "product"],
+    "Data logging": ["manual"]
   },
   "specifications": {
     "dimensions": {
       "sourceIds": ["manual"],
-      "caseLength": {"value":54,"unit":"mm","conditions":"Cylindrical case only, excluding the network connector."},
+      "caseLength": {
+        "value": 54,
+        "unit": "mm",
+        "conditions": "Cylindrical case only, excluding the network connector."
+      },
       "caseDiameter": "NA",
-      "engineCableLength": {"value":500,"unit":"mm","conditions":"To the male Deutsch connector."},
-      "mass": {"value":0.075,"unit":"kg","original":"75 g","conditions":"Without MicroSD card."},
+      "engineCableLength": {"value": 500, "unit": "mm", "conditions": "To the male Deutsch connector."},
+      "mass": {"value": 0.075, "unit": "kg", "original": "75 g", "conditions": "Without MicroSD card."},
       "connectedEnvelope": "NA"
     },
     "mounting": {
       "sourceIds": ["manual"],
       "location": "Inline on a powered NMEA 2000 network, not directly on a chartplotter port. Keep the LED visible and leave access to the card slot.",
       "warning": "Isolate both networks and disconnect engine power at the breaker before mating or removing connectors. Confirm the exact engine wiring against section IV; similar plugs can have different pinouts.",
-      "panelCutout": {"status":"notApplicable","reason":"Plug-in device with no panel mounting."}
+      "panelCutout": {"status": "notApplicable", "reason": "Plug-in device with no panel mounting."}
     },
     "environment": {
       "sourceIds": ["manual"],
-      "operatingTemperature": {"min":-20,"max":55,"unit":"°C"},
+      "operatingTemperature": {"min": -20, "max": 55, "unit": "°C"},
       "ingress": "NA",
       "limits": "Dry location only. Avoid rain, spray and immersion. Remove the card and seal the slot when not in use.",
       "compliance": ["NMEA 2000 certified", "Manufacturer declaration of EMC Directive 2014/30/EU compliance"]
     },
     "electrical": {
       "sourceIds": ["manual"],
-      "supply": {"min":10,"max":30,"unit":"V","conditions":"DC over NMEA 2000"},
-      "averageCurrent": {"value":0.038,"unit":"A","original":"38 mA","conditions":"Network side, powering the main processor."},
-      "networkLoad": {"value":1,"unit":"LEN"},
-      "engineInterface": {
-        "supply": {"min":10,"max":30,"unit":"V","conditions":"Separate DC supply from the engine network, required for the CAN interface."},
-        "averageCurrent": {"value":0.013,"unit":"A","original":"13 mA"}
+      "supply": {"min": 10, "max": 30, "unit": "V", "conditions": "DC over NMEA 2000"},
+      "averageCurrent": {
+        "value": 0.038,
+        "unit": "A",
+        "original": "38 mA",
+        "conditions": "Network side, powering the main processor."
       },
-      "isolation": {"value":2500,"unit":"V","original":"2500 VRMS","conditions":"Galvanic isolation between engine and NMEA 2000 networks."},
+      "networkLoad": {"value": 1, "unit": "LEN"},
+      "engineInterface": {
+        "supply": {
+          "min": 10,
+          "max": 30,
+          "unit": "V",
+          "conditions": "Separate DC supply from the engine network, required for the CAN interface."
+        },
+        "averageCurrent": {"value": 0.013, "unit": "A", "original": "13 mA"}
+      },
+      "isolation": {
+        "value": 2500,
+        "unit": "V",
+        "original": "2500 VRMS",
+        "conditions": "Galvanic isolation between engine and NMEA 2000 networks."
+      },
       "reversePolarityProtection": true,
       "inrushCurrent": "NA",
       "branchProtection": "NA"
     },
-    "ports": {
-      "sourceIds": ["manual", "product", "gallery"],
-      "count": 4,
-      "network": {
-        "function": "One integral bidirectional NMEA 2000 connector and network power input. Screen is not connected internally.",
-        "microMale": {
-          "model": "YDEG-04N",
-          "connector": "5-pin DeviceNet Micro Male, direct to backbone or via drop cable.",
-          "maximumDrop": {"max":6000,"unit":"mm","original":"up to 6 meters"},
-          "adapter": "For a longer SeaTalk NG connection use this version with a drop cable and A06075 or A06078 adapter."
-        },
-        "seaTalkNg": {
-          "model": "YDEG-04R",
-          "connector": "6-position SeaTalk NG female, directly to a white backbone socket only. No spur cable."
-        },
-        "pinout": "See Appendix E, figure 1, device mating faces with key at bottom. The connector layouts differ."
+    "ports": [
+      {
+        "id": "network",
+        "name": "NMEA 2000",
+        "connector": "DeviceNet Micro Male (YDEG-04N) or SeaTalk NG (YDEG-04R)",
+        "quantity": 1,
+        "protocols": ["NMEA 2000"],
+        "carries": "Translated engine, transmission, battery, tank and generator data, gateway messages and network power.",
+        "sourceIds": ["manual", "product"],
+        "details": {
+          "function": "One integral bidirectional NMEA 2000 connector and network power input. Screen is not connected internally.",
+          "microMale": {
+            "model": "YDEG-04N",
+            "connector": "5-pin DeviceNet Micro Male, direct to backbone or via drop cable.",
+            "maximumDrop": {"max": 6000, "unit": "mm", "original": "up to 6 meters"},
+            "adapter": "For a longer SeaTalk NG connection use this version with a drop cable and A06075 or A06078 adapter."
+          },
+          "seaTalkNg": {
+            "model": "YDEG-04R",
+            "connector": "6-position SeaTalk NG female, directly to a white backbone socket only. No spur cable."
+          },
+          "pinout": "See Appendix E, figure 1, device mating faces with key at bottom. The connector layouts differ."
+        }
       },
-      "engineMale": {"connector":"Deutsch DT04-6P","orientation":"Mating face, latch up: pins 1–3 down the right, 6–4 down the left."},
-      "engineFemale": {"connector":"Deutsch DT06-6S","orientation":"Mating face, latch up: pins 1–3 down the left, 6–4 down the right."},
-      "engineHarness": {
-        "function": "Both Deutsch ends share one integral Y cable. Only CAN1 connects to the gateway electronics.",
-        "pins": ["CAN1 low, green or blue", "CAN2 low, brown", "CAN1 high, yellow", "Ground, black", "CAN2 high, white", "Positive supply, red"],
-        "jumper": "For Volvo Multilink only. The supplied plug bridges 1 to 2 and 3 to 5. It is not a CAN terminator."
+      {
+        "id": "engine",
+        "name": "Engine network",
+        "connector": "Deutsch DT04-6P and DT06-6S on one Y harness",
+        "quantity": 2,
+        "protocols": ["J1939", "SmartCraft 2.0", "Volvo Penta EVC", "BRP CAN", "CAN"],
+        "carries": "Engine and generator CAN data from compatible engines, and the separate supply for the engine-side interface.",
+        "sourceIds": ["manual", "gallery"],
+        "details": {
+          "male": {
+            "connector": "Deutsch DT04-6P",
+            "orientation": "Mating face, latch up: pins 1–3 down the right, 6–4 down the left."
+          },
+          "female": {
+            "connector": "Deutsch DT06-6S",
+            "orientation": "Mating face, latch up: pins 1–3 down the left, 6–4 down the right."
+          },
+          "harness": {
+            "function": "Both Deutsch ends share one integral Y cable. Only CAN1 connects to the gateway electronics.",
+            "pins": [
+              "CAN1 low, green or blue",
+              "CAN2 low, brown",
+              "CAN1 high, yellow",
+              "Ground, black",
+              "CAN2 high, white",
+              "Positive supply, red"
+            ],
+            "jumper": "For Volvo Multilink only. The supplied plug bridges 1 to 2 and 3 to 5. It is not a CAN terminator."
+          }
+        }
       },
-      "cardSlot": {
-        "location": "Cable end, beside the red/green status LED.",
-        "format": "Push-push MicroSD, FAT12, FAT16 or FAT32; no exFAT or NTFS.",
-        "purpose": "YDEG.TXT settings, firmware updates and diagnostic recording of engine traffic."
+      {
+        "id": "card",
+        "name": "Card slot",
+        "connector": "microSD",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "YDEG.TXT settings, firmware updates and diagnostic recording of engine traffic.",
+        "sourceIds": ["manual"],
+        "details": {
+          "location": "Cable end, beside the red/green status LED.",
+          "format": "Push-push MicroSD, FAT12, FAT16 or FAT32; no exFAT or NTFS.",
+          "purpose": "YDEG.TXT settings, firmware updates and diagnostic recording of engine traffic."
+        }
       }
-    },
+    ],
     "engineNetwork": {
       "sourceIds": ["manual", "product", "faq", "release"],
       "factoryMode": "Listens only on the engine side. J1939 and MDI enabled. Requests, protocol handshakes and message forwarding can change this behavior.",
-      "canSpeed": {"values":[250,500],"default":250,"unit":"kbit/s","conditions":"Restart after changing speed. The manual also lists 50 and 125 kbit/s as experimental."},
-      "limits": {"engines":8,"transmissions":8,"batteries":8,"fuelTanks":10,"calibrationPointsPerTank":12},
+      "canSpeed": {
+        "values": [250, 500],
+        "default": 250,
+        "unit": "kbit/s",
+        "conditions": "Restart after changing speed. The manual also lists 50 and 125 kbit/s as experimental."
+      },
+      "limits": {
+        "engines": 8,
+        "transmissions": 8,
+        "batteries": 8,
+        "fuelTanks": 10,
+        "calibrationPointsPerTank": 12
+      },
       "instances": "For engines on a shared bus, source addresses 0 and 1 map to instances 0 and 1 by default. Separate engine networks need separate gateways.",
       "connections": {
         "volvoPenta": "Check EVC generation and connection point in Table 1. Many installations use Multilink or the EVC tachometer Y connection.",
@@ -193,21 +308,85 @@
         "130316": "Exhaust gas, configured intake manifold temperature or Volcano multisensor sea temperature."
       },
       "deviceClass": "Default 50/160 (Propulsion/Engine Controller). GENSET_N2K_CLASS=ON selects 35/180 (Electrical Generation/Engine Gateway).",
-      "updateRates": "NA"
+      "updateRates": "NA",
+      "verified": {
+        "firmware": ["1.51 10/12/2025"],
+        "manufacturerCode": 717,
+        "productCode": 11162,
+        "modelId": "YDEG-04",
+        "modelVersion": "Engine Gateway / YACHTD.COM",
+        "transmitPgns": [60928, 126993, 126996, 127488, 127489, 127508],
+        "nodes": [
+          {
+            "modelId": "YDEG-04",
+            "deviceClass": 50,
+            "deviceFunction": 160,
+            "transmitPgns": [60928, 126993, 126996, 127488, 127489, 127508]
+          }
+        ]
+      }
     },
     "package": {
       "sourceIds": ["manual", "product"],
-      "included": ["Gateway with integral Y harness", "User manual", "Six-pin Deutsch jumper plug", "Six MicroSD slot sealing stickers"],
-      "optional": ["Engine-specific adapters", "Network adapter or drop cable where applicable", "MicroSD card"],
-      "warranty": {"value":2,"unit":"years","conditions":"From purchase, subject to manual p. 5. Repair or replacement excludes installation, configuration and return shipping."},
+      "included": [
+        "Gateway with integral Y harness",
+        "User manual",
+        "Six-pin Deutsch jumper plug",
+        "Six MicroSD slot sealing stickers"
+      ],
+      "optional": [
+        "Engine-specific adapters",
+        "Network adapter or drop cable where applicable",
+        "MicroSD card"
+      ],
+      "warranty": {
+        "value": 2,
+        "unit": "years",
+        "conditions": "From purchase, subject to manual p. 5. Repair or replacement excludes installation, configuration and return shipping."
+      },
       "maintenance": "No periodic maintenance. Do not open the sealed case."
     }
   },
   "gaps": [
-    {"field":"identity.hardwareRevision","status":"unverified","reason":"The manual covers both connector codes by firmware, without identifying hardware revisions.","sourceIds":["manual","gallery"]},
-    {"field":"specifications.dimensions","status":"notPublished","value":"NA","reason":"No case diameter, mated length, cable bend radius or card service clearance in the product drawing or specification table.","sourceIds":["manual","product"]},
-    {"field":"specifications.environment.ingress","status":"notPublished","value":"NA","reason":"Dry installation is required; no IP rating is given.","sourceIds":["manual","product"]},
-    {"field":"specifications.electrical","status":"notPublished","value":"NA","reason":"The manual lists average currents, not inrush or branch protection ratings.","sourceIds":["manual"]},
-    {"field":"specifications.nmea2000.updateRates","status":"notPublished","value":"NA","reason":"The message table, SmartCraft mapping and firmware notes do not specify per-PGN transmission intervals.","sourceIds":["manual","faq","release"]}
+    {
+      "field": "identity.hardwareRevision",
+      "status": "unverified",
+      "reason": "The manual covers both connector codes by firmware, without identifying hardware revisions.",
+      "sourceIds": ["manual", "gallery"]
+    },
+    {
+      "field": "specifications.dimensions",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "No case diameter, mated length, cable bend radius or card service clearance in the product drawing or specification table.",
+      "sourceIds": ["manual", "product"]
+    },
+    {
+      "field": "specifications.environment.ingress",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "Dry installation is required; no IP rating is given.",
+      "sourceIds": ["manual", "product"]
+    },
+    {
+      "field": "specifications.electrical",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "The manual lists average currents, not inrush or branch protection ratings.",
+      "sourceIds": ["manual"]
+    },
+    {
+      "field": "specifications.nmea2000.updateRates",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "The message table, SmartCraft mapping and firmware notes do not specify per-PGN transmission intervals.",
+      "sourceIds": ["manual", "faq", "release"]
+    },
+    {
+      "field": "specifications.nmea2000.verified.firmware",
+      "status": "unverified",
+      "reason": "The captured unit reported firmware 1.51. The catalog retains the documented 1.52 manual revision.",
+      "sourceIds": ["manual", "release"]
+    }
   ]
 }

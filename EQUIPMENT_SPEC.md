@@ -6,6 +6,10 @@ particular boat, application or simulator. Someone comparing two models should
 be able to identify the correct one, check fit, and find the published limits
 and connection requirements without guessing.
 
+The owner's standing rules apply to every entry: list every port and what it
+carries, tag methodically ([TAGGING.md](TAGGING.md)), mark only what a captured
+log proves, and do not list product dimensions.
+
 ## Directory layout
 
 Always create separate manufacturer and model directories, **even for the
@@ -65,7 +69,7 @@ not verified for installation. Record only the model or family actually known.
 Keep possible variants and their ratings separate from established facts.
 
 - **Could not locate:** use the exact JSON string `"NA"` in place of the
-  missing fact, e.g. `"overallDepth": "NA"` or `"asset": "NA"`. Replace the
+  missing fact, e.g. `"connector": "NA"` or `"asset": "NA"`. Replace the
   entire marker with the sourced value when found. Do not use `0`, `false`,
   `null`, `""`, `"N/A"` or a guessed value. Never convert `NA` to a number.
 - **Research gaps:** keep the field path, reason and sources checked in `gaps`.
@@ -85,6 +89,36 @@ equipment: keep it identified as synthetic, with neutral artwork and no claimed
 manufacturer, physical dimensions or installation ratings. Never use a generic
 fixture to work around missing evidence for a branded product.
 
+## Ports: every interface, every real device
+
+Every non-generic record has `specifications.ports`, shown first on its page. A
+test fails without it. List every physical and wireless interface: NMEA 2000,
+NMEA 0183, Ethernet, USB, serial, engine and other CAN buses, VE.Direct and
+VE.Can, sonar, audio, video, switched outputs, analog and digital inputs,
+power, ground, antennas, Wi-Fi, Bluetooth, ANT and card slots.
+
+```json
+{
+  "id": "network",
+  "name": "NMEA 2000",
+  "connector": "Micro-C",
+  "quantity": 1,
+  "protocols": ["NMEA 2000"],
+  "carries": "Heading, attitude and network power.",
+  "sourceIds": ["guide"]
+}
+```
+
+- `protocols` uses the list in `tags.json`. Use `[]` for a port with no data
+  protocol (power, switched outputs, analog signals), `"NA"` when unknown.
+- `viaGateway` names a protocol a documented gateway republishes, for example
+  `["NMEA 2000"]` on a VE.Direct port.
+- `details` may keep pinouts and limits. Every port cites a source; use
+  `"basis": "capture"` only when a captured log is the sole evidence.
+- Never invent. Write an unknown `connector`, `quantity`, `protocols` or
+  `carries` as `"NA"` and add a gap for `specifications.ports.<id>.<key>`.
+- `device.json` `protocols` must equal what the ports carry ([TAGGING.md](TAGGING.md)).
+
 ## 1. Identify the unit and collect evidence
 
 - [ ] Record manufacturer, exact printed model number (including suffixes),
@@ -96,8 +130,8 @@ fixture to work around missing evidence for a branded product.
       they change appearance, fit, wiring, ratings or capabilities. Never merge
       the best figures from several versions. Identify bare unit versus kit.
 - [ ] Check the manufacturer's model page, datasheet, installation and operating
-      manuals, dimensioned drawings/CAD, cutout template, wiring diagrams, parts
-      list, performance curves, certification records and service bulletins.
+      manuals, wiring diagrams, parts list, performance curves, certification
+      records and service bulletins.
       Follow references to supplemental documents and relevant revisions.
 - **Recommended, not required:** When redistribution is permitted, include the
   manufacturer's official manual for the exact model and revision in the model's
@@ -117,6 +151,16 @@ fixture to work around missing evidence for a branded product.
       Do not average them. Follow the gap conventions above.
 
 ### Research NMEA 2000 PGNs for every submission
+
+Documented numbers go in `specifications.nmea2000`. Numbers seen in a captured
+log go only in `specifications.nmea2000.verified` (written by
+`scripts/write-verified.js`) and show the verified mark:
+
+- Documented but not captured: listed without the mark.
+- Captured but undocumented: listed with the mark. No gap is needed for that.
+- A listen-only log proves transmission only, so receive lists are never marked.
+- A simulation profile never documents or verifies anything.
+- Devices that were not captured get no mark.
 
 Check every new model, variant and repeat submission for native NMEA 2000
 support, gateway-only integration or neither. **Research is required; finding
@@ -139,7 +183,7 @@ device supports no messages.
       integer arrays in `transmitPgns` and `receivePgns`. Use `supportedPgns`
       for verified numbers of unknown direction. For more detail use `transmit`
       or `receive` records with `pgn`, `data` and `rate` (Precision-9), or
-      `transmittedPgnFields` / `receivedPgnFields` keyed by number (Control 1).
+      `transmittedPgnFields` / `receivedPgnFields` keyed by number (COI).
       Use `specifications.nmea2000.scope` (or `ports.network.pgns.scope`
       within specifications) to explain firmware and connection requirements.
 - [ ] For gateway output, verify **both** device compatibility and the gateway's
@@ -249,19 +293,19 @@ Use `identity`, `sources` (keyed by ID), `views` (keyed by view), `specification
 Use stable, descriptive camelCase keys. Group repeated ports by physical ID;
 store curves as ordered sets of numeric points, not just pictures.
 
-For example, a measurement inside `specifications.dimensions` could look like
+For example, a measurement inside `specifications.electrical` could look like
 this (illustrative numbers only):
 
 ```json
 {
-  "overallWidth": {
-    "value": 152.4,
-    "unit": "mm",
-    "original": "6 in",
-    "conditions": "With bezel, without bracket",
-    "sourceIds": ["outlineDrawing"]
+  "maximumCurrent": {
+    "value": 1.5,
+    "unit": "A",
+    "original": "1500 mA",
+    "conditions": "At 12 V with outputs off",
+    "sourceIds": ["manual"]
   },
-  "overallDepth": "NA"
+  "inrushCurrent": "NA"
 }
 ```
 
@@ -269,7 +313,7 @@ this (illustrative numbers only):
       distinguish `nominal`, `typical`, `continuous`, `peak` and absolute limits.
       Preserve tolerances, inequalities, significant figures, test conditions
       and durations. Keep different voltage, temperature or load cases separate.
-- [ ] Use `mm` for linear dimensions including holes and diameters, `mm²` for
+- [ ] Use `mm` for lengths such as cable runs, `mm²` for
       conductor area, `kg` for mass, `L` for volume, `L/min` for flow, `m` for
       head, `kPa` for pressure (gauge or absolute), `°C`, `V`, `A`, `W`, `VA`,
       `Wh`, `Ah`, `Hz`, `rpm`, `N·m` and `s` as applicable. Label AC/DC, RMS,
@@ -281,35 +325,22 @@ this (illustrative numbers only):
 - [ ] Keep nominal standards verbatim alongside actual measurements: e.g.
       `1/2-14 NPT` is not a 12.7 mm hole. Keep thread series, pitch, wire
       gauge, pipe designation and hose ID distinct. Label derived values and
-      give formula and inputs. Never derive a fuse, cutout or connector size
+      give formula and inputs. Never derive a fuse or connector rating
       from a photograph, or treat simulator defaults as manufacturer ratings.
 
-## 4. Physical fit and installation — every model
+## 4. Installation and environment — every model
 
-- [ ] Specify front-view width, height and front-to-back depth, or diameter and
-      length, with orientation and datum. Include protrusions, feet, studs and
-      fixed fittings. Separate bare body, overall envelope, bracketed, connected,
-      service and shipping dimensions. Record dry, filled and installed mass.
-- [ ] Mounting methods and allowed orientations: flush, surface, bracket, rail,
-      rack, bulkhead, through-hull or inline. Record mounting face, footprint,
-      bracket sweep/tilt, load, center of gravity, permissible slope and support.
-- [ ] **Panel mount:** outer bezel width/height or OD, corner radii, thickness,
-      front projection, flange overlap, gasket and sealing land. Record rear
-      body shape, depth behind panel and permitted panel thickness separately.
-- [ ] **Cutout:** exact width/height or bore diameter, corner radii, notches,
-      keyways, offsets, clearances and tolerances. Include template ID, revision,
-      scale check and reference edge. Never substitute outer bezel size for the
-      hole. For nonrectangular shapes, reference the actual contour.
-- [ ] **Fasteners:** number and coordinates from a stated origin, spacing or
-      bolt circle, hole diameters, threads, depth, countersink/counterbore,
-      material, torque, backing plate, bedding, sealant and isolation requirements.
-- [ ] **Installed space:** plug and boot projection, cable bend radii, hose
-      runs, vents, cooling gaps, lid/door travel, removal path, tool access,
-      maintenance space and separation from compass, heat and interference.
-- [ ] Housing, bezel, lens, wetted materials, coatings, corrosion compatibility,
-      operating and storage temperature, humidity/condensation, altitude,
-      ventilation, heat rejection, noise, vibration, shock, UV, salt fog,
-      ingress rating by face and mated state, immersion depth and duration.
+Do not research or list product dimensions: no overall or case sizes, cutouts,
+mounting-hole spacing or drawing callouts. Sourced values already in a record
+stay there; the website and published feed leave them out.
+
+- [ ] Mounting methods, allowed orientations and included mounting hardware.
+- [ ] Clearances that affect safe operation: ventilation, service access, cable
+      bend, separation from compass, heat and interference.
+- [ ] Housing and wetted materials, corrosion compatibility, operating and
+      storage temperature, humidity, vibration, shock, UV, ingress rating by
+      face and mated state, immersion depth and duration.
+- [ ] Weight, when published.
 - [ ] Applicable approvals and standards, certificate IDs and scope, ignition
       protection, hazardous-location limits, grounding/bonding, warnings and
       exclusions. Never infer a certification from marketing terms like “marine.”
@@ -327,13 +358,10 @@ this (illustrative numbers only):
       curve, voltage, interrupt capacity and placement per feed/branch; wire
       gauge and run length, voltage drop, terminal torque, return, chassis earth,
       shielding, reverse polarity, surge, overload and thermal shutdown/reset.
-- [ ] **Port inventory:** total count and one record per physical socket,
-      terminal, gland, pigtail, antenna and service port. Record face/location,
-      printed identifier, purpose, direction, protocol, shared functions and
-      simultaneous-use limits. Reconcile counts against photographs and diagrams.
+- [ ] **Ports (required):** complete the [port list](#ports-every-interface-every-real-device).
+      Reconcile counts against photographs and diagrams.
 - [ ] **Connector fit:** manufacturer/series and mating part, gender, shell size,
-      body and panel dimensions, pin count/pitch, keying, locking/thread size,
-      mating clearance, pinout with viewing direction, electrical limits,
+      pin count, keying, locking/thread size, pinout with viewing direction, electrical limits,
       conductor range, lug/stud size, pin colors, seals, caps and required adapters.
 - [ ] **Data and control:** interface versions, physical layer, speed, addressing,
       topology, termination, isolation, network power and NMEA 2000 LEN,
@@ -404,9 +432,11 @@ manufacturer specification and add repeatable checks here.
 - [ ] List included and optional parts, required kits, consumables, spares,
       maintenance intervals, warranty coverage and links to current manuals.
 - [ ] Compare the record line by line with the source tables and notes. Verify
-      dimension axes, unit conversions, cutout versus bezel, port totals, supply
+      unit conversions, port totals and protocols, tags, supply
       variants and safety limits. Identify unavailable information in the review.
       Refer installers to the exact manufacturer documents, never the illustration.
+- [ ] Tag the device by [TAGGING.md](TAGGING.md): one category, every sourced
+      capability, protocols derived from ports.
 - [ ] Check `device.json`, artwork and optional simulation agree on identity.
       Do not include private boat names, actual serials, addresses, installation
       assignments or application-specific objects. Use neutral channel IDs.

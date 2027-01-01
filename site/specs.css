@@ -1,12 +1,12 @@
-:is(.specs, .spec-notice) {
+:is(.specs, .spec-notice, .ports) {
   color: var(--ink);
   line-height: 1.55;
   overflow-wrap: anywhere;
   font-variant-numeric: tabular-nums;
 }
 :is(.specs, .spec-notice) h2 { margin: 0 0 .75rem; font-size: 1.35rem; }
-:is(.specs, .spec-notice) a { color: var(--accent); text-underline-offset: .16em; }
-:is(.specs, .spec-notice) small { display: block; color: var(--muted); font-size: .875rem; }
+:is(.specs, .spec-notice, .ports) a { color: var(--accent); text-underline-offset: .16em; }
+:is(.specs, .spec-notice, .ports) small { display: block; color: var(--muted); font-size: .875rem; }
 .specs p { margin: .5rem 0 1rem; color: var(--muted); }
 .specs, .specs :is(details, section, li) { scroll-margin-top: 6rem; }
 .specs details {
@@ -24,16 +24,16 @@
   font-weight: 650;
 }
 .specs summary:hover, .specs summary::marker, .specs li::marker { color: var(--accent); }
-:is(.specs, .spec-notice) dl { margin: 0; }
-:is(.specs, .spec-notice) dl > div {
+:is(.specs, .spec-notice, .ports) dl { margin: 0; }
+:is(.specs, .spec-notice, .ports) dl > div {
   display: grid;
   grid-template-columns: minmax(0, 30%) minmax(0, 1fr);
   gap: .2rem 1rem;
   padding-block: .65rem;
   border-top: 1px solid var(--line);
 }
-:is(.specs, .spec-notice) dt { color: var(--muted); font-weight: 550; }
-:is(.specs, .spec-notice) dd { margin: 0; }
+:is(.specs, .spec-notice, .ports) dt { color: var(--muted); font-weight: 550; }
+:is(.specs, .spec-notice, .ports) dd { margin: 0; }
 .specs dl > .spec-group { display: block; }
 .specs .spec-group > dt { margin-bottom: .5rem; color: var(--ink); font-weight: 650; }
 .specs .spec-group > dd { border-left: 2px solid var(--line); padding-left: .9rem; }
@@ -68,3 +68,20 @@
   :is(.specs, .spec-notice) dl > div { grid-template-columns: minmax(0, 1fr); }
   .specs .spec-group > dd { padding-left: .55rem; }
 }
+
+/* Ports sit above the PGNs and specifications. */
+.ports { margin-bottom: 2rem; scroll-margin-top: 5rem; }
+.ports > .protocol-line { margin: .35rem 0 0; color: var(--muted); font-size: .875rem; }
+.port-list { margin-top: .85rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); box-shadow: var(--shadow); }
+.port { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: .35rem 1rem; padding: .8rem 1.1rem; overflow-wrap: anywhere; }
+.port + .port { border-top: 1px solid var(--line); }
+.port h3 { margin: 0; font-size: .95rem; font-weight: 600; }
+.port small { display: block; color: var(--muted); font-size: .82rem; }
+.port p { margin: 0 0 .35rem; font-size: .9rem; }
+.port .protocols { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; }
+.port .protocols > span:not(.spec-cites) { font-size: .74rem; font-weight: 550; padding: .1rem .45rem; border-radius: 5px; color: var(--accent); background: var(--accent-tint); }
+.port .protocols .none, .port .protocols .spec-na { color: var(--muted); background: var(--sunken); }
+.port details { margin-top: .4rem; font-size: .875rem; }
+.port summary { cursor: pointer; color: var(--accent); }
+.port .capture { display: flex; align-items: center; gap: .35rem; font-size: .82rem; color: var(--muted); }
+@media (max-width: 40rem) { .port { grid-template-columns: minmax(0, 1fr); } }

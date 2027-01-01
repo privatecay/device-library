@@ -7,28 +7,14 @@
     "sku": "SDS-PWRM-1224-1",
     "gtin": "09361726000011",
     "orderCodes": [
-      {
-        "partNumber": "STAR-power-Matter-150",
-        "description": "Store SKU alias for SDS-PWRM-1224-1"
-      }
+      {"partNumber": "STAR-power-Matter-150", "description": "Store SKU alias for SDS-PWRM-1224-1"}
     ],
     "category": "DC digital switching controller",
-    "applications": [
-      "Vehicle",
-      "Motorhome",
-      "Van",
-      "Caravan"
-    ],
+    "applications": ["Vehicle", "Motorhome", "Van", "Caravan"],
     "region": "Designed and made in Australia (unit marking)",
     "productionStatus": "Active (store lifecycle, accessed 2026-12-27)",
     "status": "published",
-    "sourceIds": [
-      "product",
-      "feed",
-      "manual",
-      "sheet",
-      "photo"
-    ],
+    "sourceIds": ["product", "feed", "manual", "sheet", "photo"],
     "firmware": "NA",
     "revision": "NA"
   },
@@ -132,10 +118,7 @@
       "primary": true,
       "status": "approved",
       "asset": "images/front.svg",
-      "sourceIds": [
-        "photo",
-        "manual"
-      ],
+      "sourceIds": ["photo", "manual"],
       "referenceUrl": "https://safiery.com/.netlify/functions/file-proxy?b=product-photos&p=5e7b388b-e6c2-4e35-8d22-f2d36957eee8%2Fproducts%2F1794891428879_cdeffd_Control_module_with_orange_connector-1.jpg&t=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTQ4OTE0MzAsImV4cCI6MjExMDI1MTQzMCwic3ViIjoiNWU3YjM4OGItZTZjMi00ZTM1LThkMjItZjJkMzY5NTdlZWU4IiwiYiI6InByb2R1Y3QtcGhvdG9zIiwicCI6IjVlN2IzODhiLWU2YzItNGUzNS04ZDIyLWYyZDM2OTU3ZWVlOC9wcm9kdWN0cy8xNzk0ODkxNDI4ODc5X2NkZWZmZF9Db250cm9sX21vZHVsZV93aXRoX29yYW5nZV9jb25uZWN0b3ItMS5qcGciLCJwdXJwb3NlIjoiYmxvYiJ9.w9QKAh3s04usqPXzq30O667xuzlTcP5rk4sOKReIECw",
       "orientation": "Square to the marked face, STAR POWER rail and backup buttons at the top, output plugs below, input connector left and antenna right.",
       "alt": "Blue anodised Safiery STAR-Power with twelve backup buttons along the top rail, an orange power input on the left, a stub antenna on the right, a six-way screw terminal block between two push-in plugs below, and engraved channel and rating markings.",
@@ -146,75 +129,47 @@
     "left": {
       "status": "unverified",
       "reason": "No side photograph or drawing found.",
-      "sourceIds": [
-        "product"
-      ],
+      "sourceIds": ["product"],
       "asset": "NA"
     },
     "right": {
       "status": "unverified",
       "reason": "No side photograph or drawing found.",
-      "sourceIds": [
-        "product"
-      ],
+      "sourceIds": ["product"],
       "asset": "NA"
     },
     "top": {
       "status": "unverified",
       "reason": "No top photograph or drawing found.",
-      "sourceIds": [
-        "product"
-      ],
+      "sourceIds": ["product"],
       "asset": "NA"
     },
     "bottom": {
       "status": "unverified",
       "reason": "No connector-edge photograph found; the front photo shows the plugs only face-on.",
-      "sourceIds": [
-        "product"
-      ],
+      "sourceIds": ["product"],
       "asset": "NA"
     },
     "back": {
       "status": "unverified",
       "reason": "No rear photograph found.",
-      "sourceIds": [
-        "product"
-      ],
+      "sourceIds": ["product"],
       "asset": "NA"
     },
     "axonometric": {
       "status": "unverified",
       "reason": "The store lists an angled photograph, but it did not download from the public link and its projection is unknown.",
-      "sourceIds": [
-        "feed"
-      ],
+      "sourceIds": ["feed"],
       "asset": "NA"
     }
   },
+  "capabilities": {"Digital switching": ["product", "manual"], "Dimming": ["product", "manual"]},
   "specifications": {
     "dimensions": {
-      "sourceIds": [
-        "manual",
-        "sheet",
-        "product"
-      ],
+      "sourceIds": ["manual", "sheet", "product"],
       "published": {
         "original": "160 × 120 × 28mm",
-        "values": [
-          {
-            "value": 160,
-            "unit": "mm"
-          },
-          {
-            "value": 120,
-            "unit": "mm"
-          },
-          {
-            "value": 28,
-            "unit": "mm"
-          }
-        ],
+        "values": [{"value": 160, "unit": "mm"}, {"value": 120, "unit": "mm"}, {"value": 28, "unit": "mm"}],
         "conditions": "Axis order and datum not stated. Not stated whether the antenna, orange input connector or plugs are included."
       },
       "overallWidth": "NA",
@@ -223,33 +178,14 @@
       "mass": "NA"
     },
     "package": {
-      "sourceIds": [
-        "feed"
-      ],
-      "length": {
-        "value": 140,
-        "unit": "mm"
-      },
-      "width": {
-        "value": 205,
-        "unit": "mm"
-      },
-      "height": {
-        "value": 45,
-        "unit": "mm"
-      },
-      "mass": {
-        "value": 0.5,
-        "unit": "kg",
-        "conditions": "Shipping weight"
-      }
+      "sourceIds": ["feed"],
+      "length": {"value": 140, "unit": "mm"},
+      "width": {"value": 205, "unit": "mm"},
+      "height": {"value": 45, "unit": "mm"},
+      "mass": {"value": 0.5, "unit": "kg", "conditions": "Shipping weight"}
     },
     "mounting": {
-      "sourceIds": [
-        "product",
-        "legacyManual",
-        "photo"
-      ],
+      "sourceIds": ["product", "legacyManual", "photo"],
       "location": "Main distribution panel in the rear of a vehicle, motorhome, van or caravan; not the engine bay or the cabin (product page).",
       "height": {
         "max": 2,
@@ -260,13 +196,7 @@
       "holePattern": "NA"
     },
     "environment": {
-      "sourceIds": [
-        "product",
-        "feed",
-        "manual",
-        "photo",
-        "victronGx"
-      ],
+      "sourceIds": ["product", "feed", "manual", "photo", "victronGx"],
       "ingress": "IP54 (product page and store feed)",
       "construction": "Anodised aluminium case, grounded (manual p. 2)",
       "approvals": [
@@ -280,11 +210,7 @@
       "limits": "NA"
     },
     "power": {
-      "sourceIds": [
-        "manual",
-        "sheet",
-        "photo"
-      ],
+      "sourceIds": ["manual", "sheet", "photo"],
       "mainDc": {
         "min": 12.6,
         "max": 24,
@@ -292,16 +218,7 @@
         "original": "12.6–24VDC",
         "conditions": "Nameplate voltage, input and output (unit marking, 2026 manual and spec sheet)"
       },
-      "nominalDc": [
-        {
-          "value": 12,
-          "unit": "V"
-        },
-        {
-          "value": 24,
-          "unit": "V"
-        }
-      ],
+      "nominalDc": [{"value": 12, "unit": "V"}, {"value": 24, "unit": "V"}],
       "maximumOutputTotal": {
         "value": 100,
         "unit": "A",
@@ -312,28 +229,12 @@
       "consumption": "NA"
     },
     "switching": {
-      "sourceIds": [
-        "manual",
-        "sheet",
-        "product",
-        "photo",
-        "victronGx"
-      ],
+      "sourceIds": ["manual", "sheet", "product", "photo", "victronGx"],
       "outputCount": 12,
       "polarity": "Positive switching only. Load returns go directly to ground or battery negative, never back to the controller.",
       "highCurrent": {
-        "channels": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6
-        ],
-        "maximumPerChannel": {
-          "value": 30,
-          "unit": "A"
-        },
+        "channels": [1, 2, 3, 4, 5, 6],
+        "maximumPerChannel": {"value": 30, "unit": "A"},
         "dimming": false,
         "functions": "On/off only (product page; legacy manual)",
         "terminal": "Screw terminal block",
@@ -344,24 +245,10 @@
         }
       },
       "lowCurrent": {
-        "channels": [
-          7,
-          8,
-          9,
-          10,
-          11,
-          12
-        ],
-        "maximumPerChannel": {
-          "value": 10,
-          "unit": "A"
-        },
+        "channels": [7, 8, 9, 10, 11, 12],
+        "maximumPerChannel": {"value": 10, "unit": "A"},
         "dimming": true,
-        "pwmFrequency": {
-          "value": 120,
-          "unit": "Hz",
-          "conditions": "Victron GX manual 6.15, STAR range"
-        },
+        "pwmFrequency": {"value": 120, "unit": "Hz", "conditions": "Victron GX manual 6.15, STAR range"},
         "terminal": "Push connectors"
       },
       "modes": "Victron GX: latched, momentary and dimming. Safiery app: each channel + dimmable, + non-dimmable, − dimmable or − non-dimmable, limited on STAR-Power to positive types; 30 A channels are on/off only.",
@@ -372,55 +259,99 @@
       "suggestedLoads": "30 A channels for light bars, work lights, single-stage compressors of 30 A or less and ovens of about 15 A. Do not switch a fridge with a STAR controller (manual p. 10).",
       "limits": "NA"
     },
-    "ports": {
-      "sourceIds": [
-        "manual",
-        "photo",
-        "legacyManual"
-      ],
-      "input": {
-        "label": "INPUT +",
-        "function": "Positive supply on the orange connector, left side",
-        "connector": "NA"
+    "ports": [
+      {
+        "id": "can",
+        "name": "CAN",
+        "connector": "NA",
+        "quantity": "NA",
+        "protocols": ["NMEA 2000", "VE.Can", "CAN", "J1939"],
+        "carries": "Switch status and control for Victron GX and MFDs, CAN keypads and J1939 devices.",
+        "sourceIds": ["manual", "sheet"],
+        "details": {
+          "pins": {
+            "label": "1, 2, CAN L, CAN H, GND, GND",
+            "function": "Left bottom plug: CAN L, CAN H, two wired inputs and two grounds for redundancy",
+            "connector": "NA"
+          },
+          "nmea": "Conflicting; see gaps."
+        }
       },
-      "outH": {
-        "label": "30A/CHANNEL 1–6",
-        "function": "Outputs 1–6 on a six-way screw terminal block, centre bottom",
-        "connector": "NA"
+      {
+        "id": "bluetooth",
+        "name": "Bluetooth Long Range",
+        "connector": "External stub antenna",
+        "quantity": 1,
+        "protocols": ["Bluetooth"],
+        "carries": "Wireless switches, the Safiery Connect app and firmware updates.",
+        "sourceIds": ["manual", "product"],
+        "details": {"antenna": "External stub antenna, right side, Bluetooth and Wi-Fi"}
       },
-      "outL": {
-        "label": "10A/CHANNEL 7–12",
-        "function": "Outputs 7–12 on a push-in plug, right bottom, marked 7/10, 8/11 and 9/12",
-        "connector": "NA"
+      {
+        "id": "wifi",
+        "name": "Wi-Fi",
+        "connector": "External stub antenna",
+        "quantity": 1,
+        "protocols": ["Wi-Fi", "Matter"],
+        "carries": "Programming access point in a browser, and Matter.",
+        "sourceIds": ["manual", "product"]
       },
-      "control": {
-        "label": "1, 2, CAN L, CAN H, GND, GND",
-        "function": "Left bottom plug: CAN L, CAN H, two wired inputs and two grounds for redundancy",
-        "connector": "NA"
+      {
+        "id": "inputs",
+        "name": "Wired switch inputs 1 and 2",
+        "connector": "NA",
+        "quantity": 2,
+        "protocols": [],
+        "carries": "Two wired switch inputs, on the same plug as CAN.",
+        "sourceIds": ["manual"]
       },
-      "nmea": "Conflicting; see gaps.",
-      "antenna": "External stub antenna, right side, Bluetooth and Wi-Fi",
-      "buttons": "Left: programming mode (hold 10 s). Right: exit programming (hold 10 s). Twelve small backup buttons along the top rail.",
-      "indicators": "LED bars: channel status (red when on) and Wi-Fi status (cyan when connected); deep blue in programming mode."
-    },
+      {
+        "id": "outH",
+        "name": "30 A outputs 1–6",
+        "connector": "Screw terminal block",
+        "quantity": 6,
+        "protocols": [],
+        "carries": "Positive switched on/off outputs.",
+        "sourceIds": ["manual", "photo"],
+        "details": {
+          "label": "30A/CHANNEL 1–6",
+          "function": "Outputs 1–6 on a six-way screw terminal block, centre bottom",
+          "connector": "NA"
+        }
+      },
+      {
+        "id": "outL",
+        "name": "10 A outputs 7–12",
+        "connector": "Push-in plug",
+        "quantity": 6,
+        "protocols": [],
+        "carries": "Positive switched and dimmable outputs.",
+        "sourceIds": ["manual", "photo"],
+        "details": {
+          "label": "10A/CHANNEL 7–12",
+          "function": "Outputs 7–12 on a push-in plug, right bottom, marked 7/10, 8/11 and 9/12",
+          "connector": "NA"
+        }
+      },
+      {
+        "id": "input",
+        "name": "Positive supply",
+        "connector": "NA",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "DC positive feed.",
+        "sourceIds": ["manual", "photo"],
+        "details": {
+          "label": "INPUT +",
+          "function": "Positive supply on the orange connector, left side",
+          "connector": "NA"
+        }
+      }
+    ],
     "nmea2000": {
-      "sourceIds": [
-        "manual",
-        "sheet",
-        "victronGx",
-        "venus370",
-        "vregs",
-        "safieryGuide",
-        "nmeaPgns"
-      ],
+      "sourceIds": ["manual", "sheet", "victronGx", "venus370", "vregs", "safieryGuide", "nmeaPgns"],
       "scope": "Safiery lists CAN (NMEA 2000). Enable the NMEA 2000 service for Victron integration and MFDs, and the CAN service for CAN keypads and J1939 devices (manual p. 13). Venus OS 3.70 supports STAR-Power natively in the GX Switch pane over VE.Can at 250 kbit/s, where channel names are set and each channel shows name, on/off, dimming and current where supported. Victron defines such switching devices by its proprietary digital switching registers (VREG page 0xDF, PGN 61184). Safiery publishes no PGN list, so the message set is inferred, not confirmed.",
-      "services": [
-        "CAN",
-        "MQTT",
-        "NMEA 2000",
-        "Bluetooth",
-        "Matter"
-      ],
+      "services": ["CAN", "MQTT", "NMEA 2000", "Bluetooth", "Matter"],
       "transmitPgns": "NA",
       "receivePgns": "NA",
       "pgnUpdateRates": "NA",
@@ -435,10 +366,7 @@
       "victron": "Isolated CAN interface to VE.Can; up to 128 devices with auto-discovery; connect to the GX VE.Can port, not VE.Bus (Victron GX manual 6.15)."
     },
     "wireless": {
-      "sourceIds": [
-        "manual",
-        "product"
-      ],
+      "sourceIds": ["manual", "product"],
       "bluetooth": "Bluetooth Long Range; up to 80 wireless switches per system",
       "wifi": "Wi-Fi access point for programming (network STAR-XXX, browser at 172.24.24.1) and Matter",
       "range": "100 m line of sight; about 40 m in a typical cabin or RV install",
@@ -446,10 +374,7 @@
       "firmwareUpdate": "Safiery Connect app (iOS and Android), free of charge"
     },
     "warranty": {
-      "sourceIds": [
-        "manual",
-        "sheet"
-      ],
+      "sourceIds": ["manual", "sheet"],
       "standard": {
         "value": 5,
         "unit": "years",
@@ -462,125 +387,102 @@
       "field": "specifications.power.mainDc",
       "status": "unverified",
       "reason": "The unit marking, 2026 manual and spec sheet give 12.6–24 V DC. The product page lists a 10–32 V DC voltage range, as does the V2.4 legacy manual. The nameplate value is recorded.",
-      "sourceIds": [
-        "photo",
-        "manual",
-        "sheet",
-        "product",
-        "legacyManual"
-      ]
+      "sourceIds": ["photo", "manual", "sheet", "product", "legacyManual"]
     },
     {
       "field": "specifications.power.maximumOutputTotal",
       "status": "unverified",
       "reason": "The unit marking, 2026 manual and spec sheet give 100 A combined output. The V2.4 legacy manual says 80 A nominal, 100 A surge on its STAR-Power diagram and 150 A overall in its text.",
-      "sourceIds": [
-        "photo",
-        "manual",
-        "sheet",
-        "legacyManual"
-      ]
+      "sourceIds": ["photo", "manual", "sheet", "legacyManual"]
     },
     {
       "field": "specifications.power.supplyProtection",
       "status": "unverified",
       "reason": "The 2026 manual and store feed give no fuse value, only to fuse the cable and controller per local requirements. The product page and the V2.4 legacy manual give a 16 mm² minimum supply wire and a 150 A maximum fuse.",
-      "sourceIds": [
-        "manual",
-        "feed",
-        "product",
-        "legacyManual"
-      ],
+      "sourceIds": ["manual", "feed", "product", "legacyManual"],
       "value": "NA"
     },
     {
-      "field": "specifications.ports.nmea",
+      "field": "specifications.ports.can",
       "status": "unverified",
       "reason": "The 2026 manual connects CAN through open wires on the left plug. The V2.4 manual shows a 5-pin NMEA connector reserved for a second CAN port, not used in version 1. The product page lists 2 CAN ports with NMEA-style connectors, and the Victron GX manual says the STAR range has an NMEA waterproof connector for cable ASS030520200. The front photo shows no M12 socket; the sides were not photographed.",
-      "sourceIds": [
-        "manual",
-        "legacyManual",
-        "product",
-        "victronGx",
-        "photo"
-      ],
+      "sourceIds": ["manual", "legacyManual", "product", "victronGx", "photo"],
       "value": "NA"
     },
     {
       "field": "specifications.switching.shortCircuit",
       "status": "unverified",
       "reason": "Safiery states 80 microseconds; the Victron GX manual states within 80 ms.",
-      "sourceIds": [
-        "manual",
-        "victronGx"
-      ]
+      "sourceIds": ["manual", "victronGx"]
     },
     {
       "field": "specifications.nmea2000.transmitPgns",
       "status": "notPublished",
       "reason": "Neither Safiery manual nor the spec sheet lists PGNs. Venus OS 3.70 supports STAR-Power natively, and Victron's VE.Can register document says Venus OS presents devices supporting VREG 0xDF01 as switching devices, so VREG page 0xDF on PGN 61184 is the likely transport. No source names STAR-Power's messages, rates, channel indexing or 130060 label fields, and no source mentions 127501 or 127502.",
-      "sourceIds": [
-        "manual",
-        "sheet",
-        "legacyManual",
-        "victronGx",
-        "venus370",
-        "vregs",
-        "safieryGuide"
-      ],
+      "sourceIds": ["manual", "sheet", "legacyManual", "victronGx", "venus370", "vregs", "safieryGuide"],
       "value": "NA"
     },
     {
       "field": "specifications.nmea2000.receivePgns",
       "status": "notPublished",
       "reason": "No receive list published. MFD and GX control is documented without message details.",
-      "sourceIds": [
-        "manual",
-        "sheet",
-        "victronGx"
-      ],
+      "sourceIds": ["manual", "sheet", "victronGx"],
       "value": "NA"
     },
     {
       "field": "specifications.dimensions.overallDepth",
       "status": "unverified",
       "reason": "160 × 120 × 28 mm is published without axis order or whether the antenna, input connector and plugs are included. No dimensioned drawing found.",
-      "sourceIds": [
-        "manual",
-        "sheet"
-      ]
+      "sourceIds": ["manual", "sheet"]
     },
     {
       "field": "specifications.mounting.holePattern",
       "status": "notPublished",
       "reason": "No drawing with hole positions, fastener size or clearances found.",
-      "sourceIds": [
-        "manual",
-        "sheet",
-        "product"
-      ],
+      "sourceIds": ["manual", "sheet", "product"],
       "value": "NA"
     },
     {
       "field": "specifications.environment.limits",
       "status": "notPublished",
       "reason": "Operating and storage temperature, humidity, vibration and certificate scope not found.",
-      "sourceIds": [
-        "manual",
-        "sheet",
-        "product"
-      ],
+      "sourceIds": ["manual", "sheet", "product"],
       "value": "NA"
     },
     {
       "field": "specifications.switching.limits",
       "status": "notPublished",
       "reason": "No derating, inrush, idle consumption or default output states published.",
-      "sourceIds": [
-        "manual",
-        "sheet"
-      ],
+      "sourceIds": ["manual", "sheet"],
       "value": "NA"
+    },
+    {
+      "field": "specifications.ports.can.connector",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "The 2026 manual, the older manual and the product page disagree on or omit the connector types and CAN port count.",
+      "sourceIds": ["manual", "legacyManual"]
+    },
+    {
+      "field": "specifications.ports.can.quantity",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "The 2026 manual, the older manual and the product page disagree on or omit the connector types and CAN port count.",
+      "sourceIds": ["manual", "legacyManual"]
+    },
+    {
+      "field": "specifications.ports.inputs.connector",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "The 2026 manual, the older manual and the product page disagree on or omit the connector types and CAN port count.",
+      "sourceIds": ["manual", "legacyManual"]
+    },
+    {
+      "field": "specifications.ports.input.connector",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "The 2026 manual, the older manual and the product page disagree on or omit the connector types and CAN port count.",
+      "sourceIds": ["manual", "legacyManual"]
     }
   ]
 }

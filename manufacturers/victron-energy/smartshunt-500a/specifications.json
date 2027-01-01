@@ -6,7 +6,7 @@
     "aliases": ["SmartShunt 500A/50mV"],
     "category": "Battery monitor",
     "status": "published",
-    "sourceIds": ["drawing","sheet"],
+    "sourceIds": ["drawing", "sheet"],
     "verification": "modelConfirmed"
   },
   "sources": {
@@ -47,7 +47,7 @@
       "caption": "Standard 500 A / 50 mV model",
       "asset": "images/front.svg",
       "alt": "Standard Victron SmartShunt 500A/50mV with two brass bolts above the blue label, a white VE.Direct socket at left and green Aux and VBatt+ terminals at right.",
-      "sourceIds": ["gallery","drawing"],
+      "sourceIds": ["gallery", "drawing"],
       "referenceUrl": "https://www.victronenergy.com/upload/documents/SmartShunt%20500A-50mV%20%28front%29.png",
       "orientation": "Square to the labeled electronics face, bolts above and mounting feet below.",
       "creator": "Marine Equipment Library, original vector redraw",
@@ -56,13 +56,13 @@
     },
     "left": {
       "asset": "NA",
-      "sourceIds": ["gallery","drawing"],
+      "sourceIds": ["gallery", "drawing"],
       "referenceUrl": "https://www.victronenergy.com/upload/documents/SmartShunt%20500A-50mV%20%28right%29.png",
       "reason": "Victron's right photo shows the system-minus end obliquely. No square-on left end photograph verified."
     },
     "right": {
       "asset": "NA",
-      "sourceIds": ["gallery","drawing"],
+      "sourceIds": ["gallery", "drawing"],
       "referenceUrl": "https://www.victronenergy.com/upload/documents/SmartShunt%20500A-50mV%20%28left%29.png",
       "reason": "Victron's left photo shows the battery-minus end obliquely. No square-on right end photograph verified."
     },
@@ -70,7 +70,7 @@
       "status": "approved",
       "asset": "images/top.svg",
       "alt": "SmartShunt brass terminal blocks, system minus at left and battery minus at right, with a mounting hole at each end.",
-      "sourceIds": ["gallery","drawing"],
+      "sourceIds": ["gallery", "drawing"],
       "referenceUrl": "https://www.victronenergy.com/upload/documents/SmartShunt%20500A-50mV%20%28top%29.png",
       "orientation": "Looking down the two bolt axes with the labeled electronics module nearest the viewer.",
       "creator": "Marine Equipment Library, original vector redraw",
@@ -79,14 +79,14 @@
     },
     "bottom": {
       "asset": "NA",
-      "sourceIds": ["gallery","drawing"],
+      "sourceIds": ["gallery", "drawing"],
       "reason": "No underside photograph of the standard 500 A base verified."
     },
     "back": {
       "status": "approved",
       "asset": "images/back.svg",
       "alt": "Rear of the SmartShunt showing two brass blocks marked 500A and 50mV, the dark shunt elements between them and the black mounting base.",
-      "sourceIds": ["gallery","drawing"],
+      "sourceIds": ["gallery", "drawing"],
       "referenceUrl": "https://www.victronenergy.com/upload/documents/SmartShunt%20500A-50mV%20%28back%29.png",
       "orientation": "Square to the exposed shunt blocks opposite the blue label, mounting feet down.",
       "creator": "Marine Equipment Library, original vector redraw",
@@ -95,45 +95,97 @@
     },
     "axonometric": {
       "asset": "NA",
-      "sourceIds": ["gallery","drawing"],
+      "sourceIds": ["gallery", "drawing"],
       "reason": "Angled photographs use perspective. The drawing includes an isometric reference, not a separate catalog illustration."
     }
   },
+  "capabilities": {"Battery monitoring": ["sheet"]},
   "specifications": {
     "dimensions": {
-      "sourceIds": ["sheet","drawing"],
-      "overallWidth": {"value":120,"unit":"mm"},
-      "overallHeight": {"value":46,"unit":"mm","sourceIds":["sheet"]},
+      "sourceIds": ["sheet", "drawing"],
+      "overallWidth": {"value": 120, "unit": "mm"},
+      "overallHeight": {"value": 46, "unit": "mm", "sourceIds": ["sheet"]},
       "overallDepth": "NA",
-      "datasheetDepth": {"value":54,"unit":"mm","sourceIds":["sheet"]},
-      "drawingDepth": {"value":52.5,"unit":"mm","sourceIds":["drawing"]},
-      "drawingBodyHeight": {"value":34.3,"unit":"mm","conditions":"Base datum to electronics housing, excluding terminal bolts.","sourceIds":["drawing"]}
+      "datasheetDepth": {"value": 54, "unit": "mm", "sourceIds": ["sheet"]},
+      "drawingDepth": {"value": 52.5, "unit": "mm", "sourceIds": ["drawing"]},
+      "drawingBodyHeight": {
+        "value": 34.3,
+        "unit": "mm",
+        "conditions": "Base datum to electronics housing, excluding terminal bolts.",
+        "sourceIds": ["drawing"]
+      }
     },
     "mounting": {
       "sourceIds": ["drawing"],
       "mountingHoles": 2,
-      "holeDiameter": {"value":6,"unit":"mm"},
-      "horizontalPitch": {"value":101,"unit":"mm","tolerance":1,"original":"101 ±1 mm"},
-      "baseWidthAcrossFeet": {"value":120,"unit":"mm"},
-      "baseDepth": {"value":25,"unit":"mm"},
-      "terminalPitch": {"value":55,"unit":"mm"}
+      "holeDiameter": {"value": 6, "unit": "mm"},
+      "horizontalPitch": {"value": 101, "unit": "mm", "tolerance": 1, "original": "101 ±1 mm"},
+      "baseWidthAcrossFeet": {"value": 120, "unit": "mm"},
+      "baseDepth": {"value": 25, "unit": "mm"},
+      "terminalPitch": {"value": 55, "unit": "mm"}
     },
     "electrical": {
-      "sourceIds": ["sheet","drawing"],
-      "supply": {"min":6.5,"max":70,"unit":"V","currentType":"DC"},
-      "shuntRating": {"value":500,"unit":"A"},
-      "ratedVoltageDrop": {"value":50,"unit":"mV","conditions":"At the 500 A shunt rating."}
+      "sourceIds": ["sheet", "drawing"],
+      "supply": {"min": 6.5, "max": 70, "unit": "V", "currentType": "DC"},
+      "shuntRating": {"value": 500, "unit": "A"},
+      "ratedVoltageDrop": {"value": 50, "unit": "mV", "conditions": "At the 500 A shunt rating."}
     },
-    "ports": {
-      "sourceIds": ["sheet","drawing","gallery"],
-      "negative": "Two M10 bolts: one for system minus, one for battery minus.",
-      "positive": "VBatt+ supply and voltage sense.",
-      "auxiliary": "Aux: second battery voltage, midpoint or optional temperature sensor.",
-      "interfaces": ["VE.Direct","Bluetooth"],
-      "includedCables": "Two cables with 1 A fuses for positive and starter battery or midpoint connections."
-    },
+    "ports": [
+      {
+        "id": "veDirect",
+        "name": "VE.Direct",
+        "connector": "VE.Direct socket",
+        "quantity": 1,
+        "protocols": ["VE.Direct"],
+        "carries": "Battery data to a GX device or a veKonvert gateway.",
+        "sourceIds": ["sheet", "veKonvert"],
+        "viaGateway": ["NMEA 2000"]
+      },
+      {
+        "id": "bluetooth",
+        "name": "Bluetooth",
+        "connector": "Wireless",
+        "quantity": 1,
+        "protocols": ["Bluetooth", "VE.Smart Networking"],
+        "carries": "VictronConnect readings and settings, and shared battery sensing.",
+        "sourceIds": ["sheet"]
+      },
+      {
+        "id": "negative",
+        "name": "Shunt terminals",
+        "connector": "M10 bolt",
+        "quantity": 2,
+        "protocols": [],
+        "carries": "Battery minus and system minus through the shunt.",
+        "sourceIds": ["sheet", "drawing"],
+        "details": {"terminals": "Two M10 bolts: one for system minus, one for battery minus."}
+      },
+      {
+        "id": "vbatt",
+        "name": "VBatt+",
+        "connector": "NA",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "Supply and voltage sensing through a fused cable.",
+        "sourceIds": ["sheet"],
+        "details": {
+          "function": "VBatt+ supply and voltage sense.",
+          "cables": "Two cables with 1 A fuses for positive and starter battery or midpoint connections."
+        }
+      },
+      {
+        "id": "aux",
+        "name": "Aux",
+        "connector": "NA",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "Second battery voltage, midpoint or an optional temperature sensor.",
+        "sourceIds": ["sheet"],
+        "details": {"function": "Aux: second battery voltage, midpoint or optional temperature sensor."}
+      }
+    ],
     "nmea2000": {
-      "sourceIds": ["sheet","veKonvert"],
+      "sourceIds": ["sheet", "veKonvert"],
       "scope": "Digital Yacht veKonvert sends these messages from VE.Direct data. The SmartShunt has no native NMEA 2000 port.",
       "gatewayPgnFields": {
         "127506": "Battery DC status, including state of charge and consumed amp-hours.",
@@ -144,7 +196,7 @@
     "environment": {
       "sourceIds": ["sheet"],
       "ingress": "IP21",
-      "operatingTemperature": {"min":-40,"max":50,"unit":"°C"}
+      "operatingTemperature": {"min": -40, "max": 50, "unit": "°C"}
     }
   },
   "gaps": [
@@ -160,13 +212,27 @@
       "status": "unverified",
       "value": "NA",
       "reason": "The standard 500 A datasheet gives 46 × 120 × 54 mm (H × W × D); Rev01 shows 52.5 mm depth. Verify the part revision, connector projection and cable clearance before fitting.",
-      "sourceIds": ["sheet","drawing"]
+      "sourceIds": ["sheet", "drawing"]
     },
     {
       "field": "views",
       "status": "unverified",
       "reason": "The gallery does not establish a complete orthographic photo set.",
-      "sourceIds": ["gallery","drawing"]
+      "sourceIds": ["gallery", "drawing"]
+    },
+    {
+      "field": "specifications.ports.vbatt.connector",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "The datasheet does not name the cable terminal type.",
+      "sourceIds": ["sheet"]
+    },
+    {
+      "field": "specifications.ports.aux.connector",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "The datasheet does not name the cable terminal type.",
+      "sourceIds": ["sheet"]
     }
   ]
 }

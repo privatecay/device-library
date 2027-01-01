@@ -2,14 +2,23 @@
   "identity": {
     "manufacturer": "Simrad",
     "model": "NSX 3012UW",
+    "aliases": ["NSX-12UW"],
     "category": "Chartplotter multifunction display",
     "status": "published",
-    "sourceIds": ["product","comparison","manual","brochure"],
+    "sourceIds": ["product", "comparison", "manual", "brochure"],
     "scope": "12-inch NSX ULTRAWIDE display only. Package and included transducer are not established by display model.",
     "packages": [
-      {"sku":"000-16299-001","description":"Without transducer","sourceIds":["display"]},
-      {"sku":"000-16216-001","description":"Active Imaging 3-in-1 and North America Discover X card","sourceIds":["combo"]},
-      {"sku":"000-16279-001","description":"Finnish listing with Active Imaging 3-in-1; selectable charts","sourceIds":["regional"]}
+      {"sku": "000-16299-001", "description": "Without transducer", "sourceIds": ["display"]},
+      {
+        "sku": "000-16216-001",
+        "description": "Active Imaging 3-in-1 and North America Discover X card",
+        "sourceIds": ["combo"]
+      },
+      {
+        "sku": "000-16279-001",
+        "description": "Finnish listing with Active Imaging 3-in-1; selectable charts",
+        "sourceIds": ["regional"]
+      }
     ],
     "verification": "modelConfirmed"
   },
@@ -75,7 +84,7 @@
       "caption": "Illustrative chart and sonar",
       "asset": "images/front.svg",
       "status": "approved",
-      "sourceIds": ["display","brochure","manual"],
+      "sourceIds": ["display", "brochure", "manual"],
       "referenceUrl": "https://cdn.shopify.com/s/files/1/0586/1405/5074/files/105658XL.jpg?v=1726576590",
       "alt": "Black Simrad NSX 3012UW ultrawide display with one power key below the left edge of the screen and a split chart and sonar illustration.",
       "creator": "Marine Equipment Library, original vector illustration",
@@ -83,139 +92,479 @@
       "orientation": "Upright, head-on to the touchscreen in landscape orientation, without bracket or cover.",
       "notes": "Matched the 000-16299-001 photograph to the labeled 12-inch display in the brochure and the 12-inch UW outline on manual page 18. The chart and sonar are fictional, not a screenshot or evidence of a bundled transducer."
     },
-    "left": {"status":"unverified","reason":"No verified left illustration.","sourceIds":["product"],"asset":"NA"},
-    "right": {"status":"unverified","reason":"No verified right illustration.","sourceIds":["product"],"asset":"NA"},
-    "top": {"status":"unverified","reason":"No verified top illustration.","sourceIds":["product"],"asset":"NA"},
-    "bottom": {"status":"unverified","reason":"No verified bottom illustration.","sourceIds":["product"],"asset":"NA"},
-    "back": {"sourceIds":["manual"],"reason":"Connector diagram on page 5 is not a rear photograph.","asset":"NA"},
-    "axonometric": {"status":"unverified","reason":"No verified axonometric illustration.","sourceIds":["product"],"asset":"NA"}
+    "left": {
+      "status": "unverified",
+      "reason": "No verified left illustration.",
+      "sourceIds": ["product"],
+      "asset": "NA"
+    },
+    "right": {
+      "status": "unverified",
+      "reason": "No verified right illustration.",
+      "sourceIds": ["product"],
+      "asset": "NA"
+    },
+    "top": {
+      "status": "unverified",
+      "reason": "No verified top illustration.",
+      "sourceIds": ["product"],
+      "asset": "NA"
+    },
+    "bottom": {
+      "status": "unverified",
+      "reason": "No verified bottom illustration.",
+      "sourceIds": ["product"],
+      "asset": "NA"
+    },
+    "back": {
+      "sourceIds": ["manual"],
+      "reason": "Connector diagram on page 5 is not a rear photograph.",
+      "asset": "NA"
+    },
+    "axonometric": {
+      "status": "unverified",
+      "reason": "No verified axonometric illustration.",
+      "sourceIds": ["product"],
+      "asset": "NA"
+    }
+  },
+  "capabilities": {
+    "Chartplotting": ["product"],
+    "Route navigation": ["comparison"],
+    "GNSS position": ["comparison"],
+    "Autopilot control": ["product", "comparison"],
+    "Radar display": ["product", "comparison"],
+    "AIS display": ["comparison"],
+    "Engine data display": ["product"],
+    "Switching control": ["product"],
+    "Depth": ["comparison", "manual"],
+    "Sonar": ["comparison"],
+    "Water temperature": ["manual"],
+    "Audio control": ["product"]
   },
   "specifications": {
-    "sourceIds": ["manual","brochure","product","comparison"],
+    "sourceIds": ["manual", "brochure", "product", "comparison"],
     "dimensions": {
       "sourceIds": ["manual"],
       "datum": "12″ Ultrawide outline, display facing viewer; not cutout or connected clearance.",
-      "overallWidth": {"value":337.72,"unit":"mm"},
-      "overallHeight": {"value":147.85,"unit":"mm"},
-      "overallDepth": {"value":88.49,"unit":"mm"},
-      "gimbalHeight": {"value":157.87,"unit":"mm"},
-      "additionalDrawingCallouts": {"values":[60,120.4],"unit":"mm","conditions":"See p. 18 for datums; do not use as cutout."},
-      "displayMass": {"value":1.5,"unit":"kg"}
+      "overallWidth": {"value": 337.72, "unit": "mm"},
+      "overallHeight": {"value": 147.85, "unit": "mm"},
+      "overallDepth": {"value": 88.49, "unit": "mm"},
+      "gimbalHeight": {"value": 157.87, "unit": "mm"},
+      "additionalDrawingCallouts": {
+        "values": [60, 120.4],
+        "unit": "mm",
+        "conditions": "See p. 18 for datums; do not use as cutout."
+      },
+      "displayMass": {"value": 1.5, "unit": "kg"}
     },
     "mounting": {
       "sourceIds": ["manual"],
-      "included": ["Dash gasket","Rear mount kit","Sun cover","Power cable","Fuse holder and fuse","Documentation"],
+      "included": [
+        "Dash gasket",
+        "Rear mount kit",
+        "Sun cover",
+        "Power cable",
+        "Fuse holder and fuse",
+        "Documentation"
+      ],
       "rearMount": "Four studs into brass inserts, rear brackets and two thumb nuts per stud. Hand tighten brackets only. Use exact cutout template.",
       "optionalMetalGimbal": "000-16217-001",
       "clearance": "Allow tilt, side knobs, plugs, card access, drip loops and rear ventilation. Exclude hazardous atmospheres.",
-      "compassSafeDistance": {"value":650,"unit":"mm","original":"65 cm"},
-      "transmitterSeparation": {"min":1000,"unit":"mm","original":"1 m including cables"},
-      "ssbSeparation": {"min":2000,"unit":"mm","original":"2 m including cables"},
-      "radarBeamSeparation": {"value":2000,"operator":">","unit":"mm","original":"more than 2 m including cables"},
+      "compassSafeDistance": {"value": 650, "unit": "mm", "original": "65 cm"},
+      "transmitterSeparation": {"min": 1000, "unit": "mm", "original": "1 m including cables"},
+      "ssbSeparation": {"min": 2000, "unit": "mm", "original": "2 m including cables"},
+      "radarBeamSeparation": {
+        "value": 2000,
+        "operator": ">",
+        "unit": "mm",
+        "original": "more than 2 m including cables"
+      },
       "cutout": "NA",
       "panelThickness": "NA"
     },
     "display": {
-      "sourceIds": ["manual","brochure"],
-      "sizeClass": {"value":304.8,"unit":"mm","original":"12 in nominal, not measured active area"},
-      "resolution": {"width":1920,"height":720,"unit":"px"},
-      "brightness": {"value":1000,"operator":">","unit":"cd/m²","original":">1000 nits"},
-      "viewingAngle": {"value":85,"unit":"°","conditions":"Typical per direction, contrast ratio 10"},
+      "sourceIds": ["manual", "brochure"],
+      "sizeClass": {"value": 304.8, "unit": "mm", "original": "12 in nominal, not measured active area"},
+      "resolution": {"width": 1920, "height": 720, "unit": "px"},
+      "brightness": {"value": 1000, "operator": ">", "unit": "cd/m²", "original": ">1000 nits"},
+      "viewingAngle": {"value": 85, "unit": "°", "conditions": "Typical per direction, contrast ratio 10"},
       "controls": "Multi-touch and power/quick access/brightness key"
     },
     "electrical": {
       "sourceIds": ["manual"],
-      "supply": {"nominal":12,"min":10,"max":17,"unit":"V","currentType":"DC"},
-      "maximumPower": {"value":19.7,"unit":"W"},
-      "maximumCurrent": {"value":1.427,"unit":"A","original":"1427 mA at 13.8 V"},
-      "recommendedFuse": {"value":3,"unit":"A","conditions":"Positive feed; fuse or corresponding breaker"},
+      "supply": {"nominal": 12, "min": 10, "max": 17, "unit": "V", "currentType": "DC"},
+      "maximumPower": {"value": 19.7, "unit": "W"},
+      "maximumCurrent": {"value": 1.427, "unit": "A", "original": "1427 mA at 13.8 V"},
+      "recommendedFuse": {
+        "value": 3,
+        "unit": "A",
+        "conditions": "Positive feed; fuse or corresponding breaker"
+      },
       "protection": "Reverse polarity, undervoltage and limited-duration overvoltage",
-      "overvoltageProtectionLimit": {"value":18,"unit":"V","conditions":"Not operating voltage"}
+      "overvoltageProtectionLimit": {"value": 18, "unit": "V", "conditions": "Not operating voltage"}
     },
     "environment": {
       "sourceIds": ["manual"],
-      "ingress": ["IPX6","IPX7"],
-      "operatingTemperature": {"min":-15,"max":55,"unit":"°C"},
-      "storageTemperature": {"min":-20,"max":60,"unit":"°C"},
-      "shockAndVibration": {"value":20,"unit":"g","cycles":100000}
+      "ingress": ["IPX6", "IPX7"],
+      "operatingTemperature": {"min": -15, "max": 55, "unit": "°C"},
+      "storageTemperature": {"min": -20, "max": 60, "unit": "°C"},
+      "shockAndVibration": {"value": 20, "unit": "g", "cycles": 100000}
     },
-    "ports": {
-      "sourceIds": ["manual"],
-      "count": 7,
-      "datum": "Six rear connections A–F on p. 5 plus card slot. Pin numbers refer to unit socket diagrams.",
-      "ethernet": {"id":"A","direction":"bidirectional","pins":{"1":"TX+","2":"TX−","3":"RX+","4":"RX−","5":"Shield"}},
-      "network": {
-        "id": "B",
-        "direction": "bidirectional",
-        "connector": "NMEA 2000 Micro-C male",
-        "pins": {"1":"Shield","2":"NET-S","3":"NET-C","4":"NET-H","5":"NET-L"},
-        "load": {"value":1,"unit":"LEN","sourceIds":["comparison","combo"]}
+    "ports": [
+      {
+        "id": "network",
+        "name": "NMEA 2000",
+        "connector": "Micro-C male",
+        "quantity": 1,
+        "protocols": ["NMEA 2000"],
+        "carries": "GPS, depth, navigation, switching, autopilot and engine data.",
+        "sourceIds": ["manual", "comparison"],
+        "details": {
+          "id": "B",
+          "direction": "bidirectional",
+          "connector": "NMEA 2000 Micro-C male",
+          "pins": {"1": "Shield", "2": "NET-S", "3": "NET-C", "4": "NET-H", "5": "NET-L"},
+          "load": {"value": 1, "unit": "LEN", "sourceIds": ["comparison", "combo"]},
+          "topology": {
+            "topology": "Separately powered backbone terminated at each end",
+            "backboneLength": {"max": 100000, "unit": "mm", "original": "100 m"},
+            "singleDrop": {"max": 6000, "unit": "mm", "original": "6 m"},
+            "allDrops": {"max": 78000, "unit": "mm", "original": "78 m"},
+            "networkSupply": {"value": 12, "unit": "V", "conditions": "Separate DC supply"},
+            "networkFuse": {"value": 3, "unit": "A"}
+          }
+        }
       },
-      "power": {
-        "id": "C",
-        "connector": "Male",
-        "pins": {"1":"Black DC negative","2":"Yellow power control","3":"Red positive","4":"Blue external alarm output"},
-        "alarmRelayRequiredAbove": {"value":1,"unit":"A","conditions":"Siren current"}
+      {
+        "id": "ethernet",
+        "name": "Ethernet",
+        "connector": "5-pin",
+        "quantity": 1,
+        "protocols": ["Ethernet"],
+        "carries": "Sonar sharing, radar, IP cameras and data between devices.",
+        "sourceIds": ["manual", "comparison"],
+        "details": {
+          "id": "A",
+          "direction": "bidirectional",
+          "pins": {"1": "TX+", "2": "TX−", "3": "RX+", "4": "RX−", "5": "Shield"}
+        }
       },
-      "ground": {"id":"D","type":"Grounding terminal"},
-      "echosounder": {
-        "id": "E",
-        "pins": {
-          "1": "Drain/ground",
-          "2": "notApplicable",
-          "3": "notApplicable",
-          "4": "Transducer −",
-          "5": "Transducer +",
-          "6": "notApplicable",
-          "7": "notApplicable",
-          "8": "Temperature +",
-          "9": "Transducer ID"
-        },
-        "modes": ["CHIRP","DownScan","SideScan","Active Imaging","TotalScan","StructureScan"],
-        "adapter": "7-to-9 pin adapter does not carry paddle-wheel speed to display."
+      {
+        "id": "wifi",
+        "name": "Wi-Fi",
+        "connector": "Wireless",
+        "quantity": 1,
+        "protocols": ["Wi-Fi"],
+        "carries": "IEEE 802.11b/g/n for internet services and mobile apps.",
+        "sourceIds": ["comparison", "manual"]
       },
-      "usb": {
-        "id": "F",
-        "connector": "USB-A",
-        "function": "Storage or card reader",
-        "outputVoltage": {"value":5,"unit":"V"},
-        "outputCurrent": {"value":1.5,"unit":"A"}
+      {
+        "id": "bluetooth",
+        "name": "Bluetooth",
+        "connector": "Wireless",
+        "quantity": 1,
+        "protocols": ["Bluetooth"],
+        "carries": "Bluetooth 4.0 and Classic accessories.",
+        "sourceIds": ["comparison", "product"]
       },
-      "card": {
-        "type": "microSD",
-        "maximum": {"value":256,"unit":"GB"},
-        "formats": ["FAT32","ExFAT","NTFS"],
-        "function": "Charts, software updates and data transfer; seal cover after use."
-      }
-    },
-    "navigation": {
-      "sourceIds": ["manual","product"],
-      "internalGpsRate": {"value":10,"unit":"Hz"},
-      "wifi": "IEEE 802.11b/g/n",
-      "nmea2000": {
+      {
+        "id": "usb",
+        "name": "USB",
+        "connector": "USB Type A",
+        "quantity": 1,
+        "protocols": ["USB"],
+        "carries": "Storage or card reader, with 5 V power output.",
         "sourceIds": ["manual"],
-        "topology": "Separately powered backbone terminated at each end",
-        "backboneLength": {"max":100000,"unit":"mm","original":"100 m"},
-        "singleDrop": {"max":6000,"unit":"mm","original":"6 m"},
-        "allDrops": {"max":78000,"unit":"mm","original":"78 m"},
-        "networkSupply": {"value":12,"unit":"V","conditions":"Separate DC supply"},
-        "networkFuse": {"value":3,"unit":"A"},
-        "scope": "NSX installation manual 988-12613-002 (2024) includes the 12-inch Ultrawide on pp. 18–19. The common native PGN table lists receive on pp. 15–16 through 130585 and transmit on p. 16 starting at 60160. Repeated numbers counted once per direction. No firmware version is specified for this table.",
-        "receivePgns": [59392,59904,60160,60416,60928,65240,126208,126992,126996,126998,127233,127237,127245,127250,127251,127252,127257,127258,127488,127489,127493,127500,127501,127503,127504,127505,127506,127507,127508,127509,128259,128267,128275,129025,129026,129029,129033,129038,129039,129040,129041,129283,129284,129539,129540,129545,129549,129551,129793,129794,129798,129801,129802,129808,129809,129810,130060,130074,130306,130310,130311,130312,130313,130314,130316,130569,130570,130571,130572,130573,130574,130576,130577,130578,130579,130580,130581,130582,130583,130584,130585],
-        "transmitPgns": [60160,60416,126208,126992,126993,126996,127237,127250,127258,127502,128259,128267,128275,129025,129026,129029,129283,129284,129285,129539,129540,130074,130306,130310,130311,130312,130577,130578],
-        "transmissionIntervals": "NA"
+        "details": {
+          "id": "F",
+          "connector": "USB-A",
+          "function": "Storage or card reader",
+          "outputVoltage": {"value": 5, "unit": "V"},
+          "outputCurrent": {"value": 1.5, "unit": "A"}
+        }
       },
-      "bluetooth": "Bluetooth 4.0 with Bluetooth Classic"
-    },
+      {
+        "id": "card",
+        "name": "Card slot",
+        "connector": "microSD",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "Charts, software updates and data transfer.",
+        "sourceIds": ["manual"],
+        "details": {
+          "type": "microSD",
+          "maximum": {"value": 256, "unit": "GB"},
+          "formats": ["FAT32", "ExFAT", "NTFS"],
+          "function": "Charts, software updates and data transfer; seal cover after use."
+        }
+      },
+      {
+        "id": "echosounder",
+        "name": "Sonar",
+        "connector": "9-pin",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "CHIRP, DownScan, SideScan and Active Imaging transducer signals and transducer temperature.",
+        "sourceIds": ["manual", "comparison"],
+        "details": {
+          "id": "E",
+          "pins": {
+            "1": "Drain/ground",
+            "2": "notApplicable",
+            "3": "notApplicable",
+            "4": "Transducer −",
+            "5": "Transducer +",
+            "6": "notApplicable",
+            "7": "notApplicable",
+            "8": "Temperature +",
+            "9": "Transducer ID"
+          },
+          "modes": ["CHIRP", "DownScan", "SideScan", "Active Imaging", "TotalScan", "StructureScan"],
+          "adapter": "7-to-9 pin adapter does not carry paddle-wheel speed to display."
+        }
+      },
+      {
+        "id": "power",
+        "name": "Power and alarm",
+        "connector": "NA",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "12 V supply, power control and external alarm output.",
+        "sourceIds": ["manual"],
+        "details": {
+          "id": "C",
+          "connector": "Male",
+          "pins": {
+            "1": "Black DC negative",
+            "2": "Yellow power control",
+            "3": "Red positive",
+            "4": "Blue external alarm output"
+          },
+          "alarmRelayRequiredAbove": {"value": 1, "unit": "A", "conditions": "Siren current"}
+        }
+      },
+      {
+        "id": "ground",
+        "name": "Ground",
+        "connector": "Grounding terminal",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "Chassis earth.",
+        "sourceIds": ["manual"]
+      }
+    ],
+    "navigation": {"sourceIds": ["manual", "product"], "internalGpsRate": {"value": 10, "unit": "Hz"}},
     "publishedProductRatings": {
-      "sourceIds": ["product","comparison","combo"],
+      "sourceIds": ["product", "comparison", "combo"],
       "resolution": "The product pages differ from the installation manual above. Verify revision and use the matched template before installation.",
-      "width": {"value":337,"unit":"mm","sourceIds":["product","combo"]},
-      "comparisonWidth": {"value":337.7,"unit":"mm","sourceIds":["comparison"]},
-      "gimbalDepth": {"value":96.5,"unit":"mm","sourceIds":["product","comparison"]},
-      "maximumPower": {"value":19.8,"unit":"W"},
-      "maximumCurrent": {"value":1.434,"unit":"A","original":"1434 mA at 13.8 V"},
-      "compassSafeDistance": {"value":500,"unit":"mm","original":"50 cm"}
+      "width": {"value": 337, "unit": "mm", "sourceIds": ["product", "combo"]},
+      "comparisonWidth": {"value": 337.7, "unit": "mm", "sourceIds": ["comparison"]},
+      "gimbalDepth": {"value": 96.5, "unit": "mm", "sourceIds": ["product", "comparison"]},
+      "maximumPower": {"value": 19.8, "unit": "W"},
+      "maximumCurrent": {"value": 1.434, "unit": "A", "original": "1434 mA at 13.8 V"},
+      "compassSafeDistance": {"value": 500, "unit": "mm", "original": "50 cm"}
+    },
+    "nmea2000": {
+      "sourceIds": ["manual"],
+      "scope": "NSX installation manual 988-12613-002 (2024) includes the 12-inch Ultrawide on pp. 18–19. The common native PGN table lists receive on pp. 15–16 through 130585 and transmit on p. 16 starting at 60160. Repeated numbers counted once per direction. No firmware version is specified for this table.",
+      "receivePgns": [
+        59392,
+        59904,
+        60160,
+        60416,
+        60928,
+        65240,
+        126208,
+        126992,
+        126996,
+        126998,
+        127233,
+        127237,
+        127245,
+        127250,
+        127251,
+        127252,
+        127257,
+        127258,
+        127488,
+        127489,
+        127493,
+        127500,
+        127501,
+        127503,
+        127504,
+        127505,
+        127506,
+        127507,
+        127508,
+        127509,
+        128259,
+        128267,
+        128275,
+        129025,
+        129026,
+        129029,
+        129033,
+        129038,
+        129039,
+        129040,
+        129041,
+        129283,
+        129284,
+        129539,
+        129540,
+        129545,
+        129549,
+        129551,
+        129793,
+        129794,
+        129798,
+        129801,
+        129802,
+        129808,
+        129809,
+        129810,
+        130060,
+        130074,
+        130306,
+        130310,
+        130311,
+        130312,
+        130313,
+        130314,
+        130316,
+        130569,
+        130570,
+        130571,
+        130572,
+        130573,
+        130574,
+        130576,
+        130577,
+        130578,
+        130579,
+        130580,
+        130581,
+        130582,
+        130583,
+        130584,
+        130585
+      ],
+      "transmitPgns": [
+        60160,
+        60416,
+        126208,
+        126992,
+        126993,
+        126996,
+        127237,
+        127250,
+        127258,
+        127502,
+        128259,
+        128267,
+        128275,
+        129025,
+        129026,
+        129029,
+        129283,
+        129284,
+        129285,
+        129539,
+        129540,
+        130074,
+        130306,
+        130310,
+        130311,
+        130312,
+        130577,
+        130578
+      ],
+      "transmissionIntervals": "NA",
+      "verified": {
+        "firmware": ["2.3.190", "01000_E 2.3.190"],
+        "manufacturerCode": 1857,
+        "productCode": 25695,
+        "modelId": "NSX-12UW",
+        "transmitPgns": [
+          59904,
+          60160,
+          60416,
+          60928,
+          65323,
+          126720,
+          126992,
+          126993,
+          126996,
+          127258,
+          127502,
+          128267,
+          129025,
+          129026,
+          129029,
+          129283,
+          129284,
+          129285,
+          129539,
+          129540,
+          130822,
+          130829,
+          130845,
+          130850
+        ],
+        "nodes": [
+          {
+            "modelId": "NSX-12UW Echo CH1",
+            "deviceClass": 60,
+            "deviceFunction": 135,
+            "transmitPgns": [60928, 126993, 126996, 128267]
+          },
+          {
+            "modelId": "NSX-12UW iGPS",
+            "deviceClass": 60,
+            "deviceFunction": 145,
+            "transmitPgns": [
+              60160,
+              60416,
+              60928,
+              126992,
+              126993,
+              126996,
+              127258,
+              129025,
+              129026,
+              129029,
+              129539,
+              129540
+            ]
+          },
+          {
+            "modelId": "NSX-12UW Navigator",
+            "deviceClass": 60,
+            "deviceFunction": 190,
+            "transmitPgns": [60928, 126993, 126996, 127258, 129283, 129284, 129285]
+          },
+          {
+            "modelId": "NSX-12UW MFD",
+            "deviceClass": 120,
+            "deviceFunction": 130,
+            "transmitPgns": [
+              59904,
+              60928,
+              65323,
+              126720,
+              126993,
+              126996,
+              127502,
+              130822,
+              130829,
+              130845,
+              130850
+            ]
+          }
+        ]
+      }
     }
   },
   "gaps": [
@@ -223,32 +572,39 @@
       "field": "identity.packages",
       "status": "unverified",
       "reason": "Display identified. Confirm package SKU only for bundled chart region, transducer and included accessories.",
-      "sourceIds": ["display","combo","regional"]
+      "sourceIds": ["display", "combo", "regional"]
     },
     {
-      "field": "specifications.navigation.nmea2000.transmissionIntervals",
+      "field": "specifications.nmea2000.transmissionIntervals",
       "status": "notPublished",
       "value": "NA",
       "reason": "The supported data table does not specify per-PGN transmission intervals.",
       "sourceIds": ["manual"]
     },
     {
-      "field": "specifications.navigation.nmea2000",
+      "field": "specifications.nmea2000.receivePgns",
       "status": "unverified",
-      "reason": "Page 15 gives conflicting descriptions for 129540 (AIS Class B extended position or GNSS satellites in view), 129794 (AIS aids to navigation or Class A static and voyage data) and 129801 (cross-track error or AIS addressed safety message). The numbers and receive direction are explicit; verify field support for the installed firmware.",
-      "sourceIds": ["manual","product"]
+      "reason": "Page 15 gives conflicting descriptions for 129540 (AIS Class B extended position or GNSS satellites in view), 129794 (AIS aids to navigation or Class A static and voyage data) and 129801 (cross-track error or AIS addressed safety message). The numbers and receive direction are explicit; verify field support for the installed firmware. A live NSX-12UW also transmitted proprietary 126720, 130822, 130829, 130845 and 130850, which are absent from the installation-manual transmit list.",
+      "sourceIds": ["manual", "product"]
     },
     {
       "field": "specifications.mounting",
       "status": "unverified",
       "reason": "Verify template, panel limits, fasteners and gimbal sweep. Manufacturer documents differ on compass separation (500 vs 650 mm), width and maximum consumption.",
-      "sourceIds": ["manual","product","comparison"]
+      "sourceIds": ["manual", "product", "comparison"]
     },
     {
       "field": "views",
       "status": "unverified",
       "reason": "No verified illustrations for the other six views.",
-      "sourceIds": ["display","manual","brochure"]
+      "sourceIds": ["display", "manual", "brochure"]
+    },
+    {
+      "field": "specifications.ports.power.connector",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "The installation manual gives the pin functions without naming the connector series.",
+      "sourceIds": ["manual"]
     }
   ]
 }

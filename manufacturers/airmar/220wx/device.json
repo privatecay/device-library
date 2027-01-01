@@ -2,15 +2,17 @@
   "manufacturer": "Airmar",
   "model": "220WX",
   "profile": "wind",
-  "description": "Ultrasonic weather station. This profile simulates apparent wind speed and angle.",
+  "description": "Ultrasonic weather station with wind, air temperature, pressure, GPS, compass and motion sensing over NMEA 2000 or NMEA 0183.",
+  "category": "Sensors",
   "functions": [
-    "Wind speed",
-    "Wind angle"
+    "GNSS position",
+    "Heading",
+    "Rate of turn",
+    "Attitude",
+    "Wind",
+    "Air temperature",
+    "Barometric pressure"
   ],
-  "protocols": [
-    "NMEA 2000"
-  ],
-  "simulatedPGNs": [
-    130306
-  ]
+  "protocols": ["NMEA 2000", "NMEA 0183"],
+  "simulatedPGNs": [130306]
 }

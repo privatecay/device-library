@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 120" width="1000" height="600" role="img" aria-labelledby="c1-title">
-  <title id="c1-title">CZone Control 1 with latched clear cover, sixteen circuit indicators and downward-facing connectors</title>
+  <title id="c1-title">CZone Combination Output Interface with latched clear cover, sixteen circuit indicators and downward-facing connectors</title>
   <defs>
     <linearGradient id="c1-base" x2=".25" y2="1">
       <stop stop-color="#48484d"/><stop offset=".25" stop-color="#18191d"/><stop offset=".85" stop-color="#101114"/><stop offset="1" stop-color="#373638"/>
@@ -158,7 +158,7 @@
       </g>
       <use xlink:href="#c1-mark" color="#f7f8fc" transform="translate(771 42) scale(.154)"/>
       <g font-size="9.3">
-        <text x="796" y="68">CONTROL 1</text><text x="800" y="87">POWER</text>
+        <text x="796" y="68">COI</text><text x="800" y="87">POWER</text>
         <text x="800" y="145">NETWORK</text><text x="800" y="157">STATUS</text>
       </g>
       <use xlink:href="#c1-lens" x="770" y="99"/><use xlink:href="#c1-lens" x="770" y="164"/>

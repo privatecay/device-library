@@ -6,7 +6,7 @@
     "category": "Chartplotter multifunction display",
     "status": "published",
     "scope": "12-inch NSS evo3S display. The reference listing identifies the exterior, not the installed package, chart region or rear port variant.",
-    "sourceIds": ["display","installation","controls"]
+    "sourceIds": ["display", "installation", "controls"]
   },
   "sources": {
     "display": {
@@ -46,7 +46,7 @@
       "caption": "Illustrative chart and sonar",
       "asset": "images/front.svg",
       "status": "approved",
-      "sourceIds": ["display","installation","controls","outline"],
+      "sourceIds": ["display", "installation", "controls", "outline"],
       "referenceUrl": "https://navstore.com/cdn/shop/products/94114XL.jpg?v=1654029301",
       "alt": "Simrad NSS12 evo3S with silver-trimmed black bezel, chart and sonar illustration, and seven keys, a rotary knob and a circular arrow pad on the right.",
       "creator": "Marine Equipment Library, original vector illustration",
@@ -54,31 +54,277 @@
       "orientation": "Upright, head-on to the landscape touchscreen and keypad, card door closed, without gimbal or sun cover.",
       "notes": "Matched the 12-inch drawing and front controls to the 000-15403-002 photograph. MOB is the Enter and Exit key combination, not a separate key. The chart, readings and sonar returns are fictional, not a screenshot."
     },
-    "left": {"asset":"NA","status":"unverified","reason":"No verified left-side illustration of the display alone.","sourceIds":["installation"]},
-    "right": {"asset":"NA","status":"unverified","reason":"The side drawing includes mounting hardware and cable; no isolated right-side illustration.","sourceIds":["installation"]},
-    "top": {"asset":"NA","status":"unverified","reason":"No verified top illustration.","sourceIds":["display","installation"]},
-    "bottom": {"asset":"NA","status":"unverified","reason":"No verified underside illustration.","sourceIds":["display","installation"]},
-    "back": {"asset":"NA","status":"unverified","reason":"Confirm the rear port variant before illustrating it.","sourceIds":["display","installation"]},
-    "axonometric": {"asset":"NA","status":"unverified","reason":"No verified axonometric illustration.","sourceIds":["display","installation"]}
+    "left": {
+      "asset": "NA",
+      "status": "unverified",
+      "reason": "No verified left-side illustration of the display alone.",
+      "sourceIds": ["installation"]
+    },
+    "right": {
+      "asset": "NA",
+      "status": "unverified",
+      "reason": "The side drawing includes mounting hardware and cable; no isolated right-side illustration.",
+      "sourceIds": ["installation"]
+    },
+    "top": {
+      "asset": "NA",
+      "status": "unverified",
+      "reason": "No verified top illustration.",
+      "sourceIds": ["display", "installation"]
+    },
+    "bottom": {
+      "asset": "NA",
+      "status": "unverified",
+      "reason": "No verified underside illustration.",
+      "sourceIds": ["display", "installation"]
+    },
+    "back": {
+      "asset": "NA",
+      "status": "unverified",
+      "reason": "Confirm the rear port variant before illustrating it.",
+      "sourceIds": ["display", "installation"]
+    },
+    "axonometric": {
+      "asset": "NA",
+      "status": "unverified",
+      "reason": "No verified axonometric illustration.",
+      "sourceIds": ["display", "installation"]
+    }
+  },
+  "capabilities": {
+    "Chartplotting": ["display", "installation"],
+    "Route navigation": ["installation"],
+    "GNSS position": ["installation"],
+    "Autopilot control": ["installation"],
+    "Radar display": ["installation"],
+    "AIS display": ["installation"],
+    "Engine data display": ["installation"],
+    "Switching control": ["installation"],
+    "Depth": ["installation"],
+    "Sonar": ["installation"],
+    "Water temperature": ["installation"]
   },
   "specifications": {
     "dimensions": {
       "sourceIds": ["installation"],
       "datum": "Outer display face, excluding the gimbal and its knobs. Not a panel cutout or clearance envelope.",
-      "overallWidth": {"value":351.5,"unit":"mm"},
-      "overallHeight": {"value":225.3,"unit":"mm"},
+      "overallWidth": {"value": 351.5, "unit": "mm"},
+      "overallHeight": {"value": 225.3, "unit": "mm"},
       "overallDepth": "NA",
-      "gimbalWidth": {"value":377.1,"unit":"mm","conditions":"Including side knobs."},
-      "gimbalHeight": {"value":240.6,"unit":"mm","conditions":"Display upright on bracket."}
+      "gimbalWidth": {"value": 377.1, "unit": "mm", "conditions": "Including side knobs."},
+      "gimbalHeight": {"value": 240.6, "unit": "mm", "conditions": "Display upright on bracket."}
     },
     "nmea2000": {
       "sourceIds": ["installation"],
       "scope": "Native display PGNs from NSS evo3S installation manual 988-12578-001, pp. 46–48, covering the 12-inch unit. Repeated numbers counted once per direction. PGN 130585 ends the receive list on p. 48, before the transmit heading. No firmware version is specified for this table.",
       "waypointTransfer": "Send and receive are separately configurable. A single waypoint can be sent or received when it is created (p. 39).",
-      "receivePgns": [59392,59904,60160,60416,60928,65240,126208,126992,126996,126998,127233,127237,127245,127250,127251,127252,127257,127258,127488,127489,127493,127500,127501,127503,127504,127505,127506,127507,127508,127509,128259,128267,128275,129025,129026,129029,129033,129038,129039,129040,129041,129283,129284,129539,129540,129545,129549,129551,129793,129794,129798,129801,129802,129808,129809,129810,130060,130074,130306,130310,130311,130312,130313,130314,130316,130569,130570,130571,130572,130573,130574,130576,130577,130578,130579,130580,130581,130582,130583,130584,130585],
-      "transmitPgns": [60160,60416,126208,126992,126993,126996,127237,127250,127258,127502,128259,128267,128275,129025,129026,129029,129283,129284,129285,129539,129540,130074,130306,130310,130311,130312,130577,130578],
+      "receivePgns": [
+        59392,
+        59904,
+        60160,
+        60416,
+        60928,
+        65240,
+        126208,
+        126992,
+        126996,
+        126998,
+        127233,
+        127237,
+        127245,
+        127250,
+        127251,
+        127252,
+        127257,
+        127258,
+        127488,
+        127489,
+        127493,
+        127500,
+        127501,
+        127503,
+        127504,
+        127505,
+        127506,
+        127507,
+        127508,
+        127509,
+        128259,
+        128267,
+        128275,
+        129025,
+        129026,
+        129029,
+        129033,
+        129038,
+        129039,
+        129040,
+        129041,
+        129283,
+        129284,
+        129539,
+        129540,
+        129545,
+        129549,
+        129551,
+        129793,
+        129794,
+        129798,
+        129801,
+        129802,
+        129808,
+        129809,
+        129810,
+        130060,
+        130074,
+        130306,
+        130310,
+        130311,
+        130312,
+        130313,
+        130314,
+        130316,
+        130569,
+        130570,
+        130571,
+        130572,
+        130573,
+        130574,
+        130576,
+        130577,
+        130578,
+        130579,
+        130580,
+        130581,
+        130582,
+        130583,
+        130584,
+        130585
+      ],
+      "transmitPgns": [
+        60160,
+        60416,
+        126208,
+        126992,
+        126993,
+        126996,
+        127237,
+        127250,
+        127258,
+        127502,
+        128259,
+        128267,
+        128275,
+        129025,
+        129026,
+        129029,
+        129283,
+        129284,
+        129285,
+        129539,
+        129540,
+        130074,
+        130306,
+        130310,
+        130311,
+        130312,
+        130577,
+        130578
+      ],
       "transmissionIntervals": "NA"
-    }
+    },
+    "ports": [
+      {
+        "id": "nmea2000",
+        "name": "NMEA 2000",
+        "connector": "Micro-C",
+        "quantity": 1,
+        "protocols": ["NMEA 2000"],
+        "carries": "Navigation, sensor, engine, switching and autopilot data.",
+        "sourceIds": ["installation"]
+      },
+      {
+        "id": "ethernet",
+        "name": "Ethernet",
+        "connector": "5-pin",
+        "quantity": 2,
+        "protocols": ["Ethernet"],
+        "carries": "Sonar, radar, chart and user data sharing between devices, and an NMEA 0183 data stream.",
+        "sourceIds": ["installation"]
+      },
+      {
+        "id": "videoSerial",
+        "name": "Video in and NMEA 0183",
+        "connector": "NA",
+        "quantity": 1,
+        "protocols": ["NMEA 0183", "Composite video"],
+        "carries": "Two composite video inputs and one NMEA 0183 talker/listener through an optional adapter cable.",
+        "sourceIds": ["installation"]
+      },
+      {
+        "id": "hdmi",
+        "name": "HDMI out",
+        "connector": "HDMI Type A",
+        "quantity": 1,
+        "protocols": ["HDMI"],
+        "carries": "Screen mirroring to an external display.",
+        "sourceIds": ["installation"]
+      },
+      {
+        "id": "wifi",
+        "name": "Wi-Fi",
+        "connector": "Wireless",
+        "quantity": 1,
+        "protocols": ["Wi-Fi", "NMEA 0183"],
+        "carries": "Internet downloads, app connection and an NMEA 0183 data stream.",
+        "sourceIds": ["installation"]
+      },
+      {
+        "id": "bluetooth",
+        "name": "Bluetooth",
+        "connector": "Wireless",
+        "quantity": 1,
+        "protocols": ["Bluetooth"],
+        "carries": "Bluetooth 4.0 accessories such as Power-Pole anchor control.",
+        "sourceIds": ["installation"]
+      },
+      {
+        "id": "sonar1",
+        "name": "Sonar channel 1",
+        "connector": "9-pin blue",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "CHIRP and DownScan transducer signals and transducer temperature.",
+        "sourceIds": ["installation"]
+      },
+      {
+        "id": "sonar2",
+        "name": "Sonar channel 2",
+        "connector": "9-pin black",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "CHIRP, DownScan, SideScan, StructureScan or ForwardScan transducer signals and temperature.",
+        "sourceIds": ["installation"]
+      },
+      {
+        "id": "cards",
+        "name": "Card reader",
+        "connector": "microSD",
+        "quantity": 2,
+        "protocols": [],
+        "carries": "Charts, software updates, user data transfer and backups.",
+        "sourceIds": ["installation"]
+      },
+      {
+        "id": "power",
+        "name": "Power",
+        "connector": "NA",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "12 V supply, power control and external alarm output.",
+        "sourceIds": ["installation"]
+      }
+    ]
   },
   "gaps": [
     {
@@ -98,19 +344,39 @@
       "field": "specifications.dimensions",
       "status": "unverified",
       "reason": "Marinea lists 349 mm wide and 98 mm deep. The installation drawing places 349.0 mm across the bracket base and 351.5 mm across the face; use the latter for the illustration. It shows separate 18.5 mm and 78.1 mm side dimensions and a 170.3 mm connected envelope, not a single bare-unit depth. Verify the matched mounting template before installation.",
-      "sourceIds": ["installation","outline"]
+      "sourceIds": ["installation", "outline"]
     },
     {
       "field": "identity",
       "status": "unverified",
       "reason": "The catalog model alone does not establish the package SKU, transducer, chart region or HDMI variant. Verify the unit label before adding port or electrical ratings.",
-      "sourceIds": ["display","installation"]
+      "sourceIds": ["display", "installation"]
     },
     {
       "field": "views",
       "status": "unverified",
       "reason": "No verified illustrations for the other six views.",
-      "sourceIds": ["display","installation","controls"]
+      "sourceIds": ["display", "installation", "controls"]
+    },
+    {
+      "field": "specifications.ports.videoSerial.connector",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "The checked installation manual pages identify the socket by function only.",
+      "sourceIds": ["installation"]
+    },
+    {
+      "field": "specifications.ports.power.connector",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "The checked installation manual pages identify the socket by function only.",
+      "sourceIds": ["installation"]
+    },
+    {
+      "field": "specifications.ports.hdmi",
+      "status": "unverified",
+      "reason": "The installation manual shows HDMI on 12-inch units, but the referenced 000-15403-002 listing is sold as having no HDMI video output. Check the exact part number.",
+      "sourceIds": ["installation", "display"]
     }
   ]
 }

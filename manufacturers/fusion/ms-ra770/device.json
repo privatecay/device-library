@@ -3,18 +3,8 @@
   "model": "MS-RA770",
   "profile": "fusion-ms-ra770",
   "description": "Apollo touchscreen marine stereo with four audio zones and two internally amplified zones.",
-  "functions": [
-    "Stereo",
-    "Audio streaming",
-    "Digital signal processing"
-  ],
-  "protocols": [
-    "NMEA 2000",
-    "Fusion PartyBus",
-    "Ethernet",
-    "Wi-Fi",
-    "Bluetooth",
-    "ANT"
-  ],
-  "simulatedPGNs": []
+  "category": "Audio",
+  "functions": ["Audio playback", "Audio streaming", "Audio processing", "Multi-zone audio", "Radio receiver"],
+  "protocols": ["NMEA 2000", "Ethernet", "Wi-Fi", "Bluetooth", "ANT", "USB", "Fusion PartyBus", "S/PDIF"],
+  "simulatedPGNs": [126993, 130820]
 }

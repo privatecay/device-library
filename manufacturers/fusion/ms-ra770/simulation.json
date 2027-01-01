@@ -1,0 +1,253 @@
+{
+  "fields": {
+    "volume1": {
+      "label": "Zone 1 volume",
+      "min": 0,
+      "max": 24,
+      "step": 1
+    },
+    "volume2": {
+      "label": "Zone 2 volume",
+      "min": 0,
+      "max": 24,
+      "step": 1
+    },
+    "volume3": {
+      "label": "Zone 3 volume",
+      "min": 0,
+      "max": 24,
+      "step": 1
+    },
+    "volume4": {
+      "label": "Zone 4 volume",
+      "min": 0,
+      "max": 24,
+      "step": 1
+    },
+    "mute": {
+      "label": "Mute (0 off, 1 on)",
+      "min": 0,
+      "max": 1,
+      "step": 1
+    }
+  },
+  "deviceClass": 125,
+  "deviceFunction": 130,
+  "productCode": 9275,
+  "instanceGroup": "audio",
+  "defaults": {
+    "modelId": "MS-RA770",
+    "manufacturerCode": 419,
+    "values": {
+      "volume1": 8,
+      "volume2": 8,
+      "volume3": 8,
+      "volume4": 8,
+      "mute": 0
+    }
+  },
+  "nodes": [
+    {
+      "modelId": "MS-RA770",
+      "deviceClass": 125,
+      "deviceFunction": 130,
+      "softwareVersion": "6.90.225",
+      "modelVersion": "FUSION-LINK-1.0",
+      "messages": [
+        {
+          "pgn": 126993,
+          "periodMs": 60000,
+          "priority": 7,
+          "fields": {
+            "dataTransmitOffset": "00:10:00",
+            "sequenceCounter": "$sid"
+          }
+        },
+        {
+          "pgn": 130820,
+          "periodMs": 1000,
+          "priority": 7,
+          "fields": {
+            "manufacturerCode": "Fusion Electronics",
+            "industryCode": "Marine Industry",
+            "messageId": "Power",
+            "state": "On"
+          }
+        },
+        {
+          "pgn": 130820,
+          "periodMs": 10000,
+          "priority": 7,
+          "data": "a399018002000a00065ae100"
+        },
+        {
+          "pgn": 130820,
+          "periodMs": 10000,
+          "priority": 7,
+          "fields": {
+            "manufacturerCode": "Fusion Electronics",
+            "industryCode": "Marine Industry",
+            "messageId": "Unit Name",
+            "name": "Fusion"
+          }
+        },
+        {
+          "pgn": 130820,
+          "periodMs": 10000,
+          "priority": 7,
+          "fields": {
+            "manufacturerCode": "Fusion Electronics",
+            "industryCode": "Marine Industry",
+            "messageId": "Zone Name",
+            "number": 0,
+            "name": "Zone 1"
+          }
+        },
+        {
+          "pgn": 130820,
+          "periodMs": 10000,
+          "priority": 7,
+          "fields": {
+            "manufacturerCode": "Fusion Electronics",
+            "industryCode": "Marine Industry",
+            "messageId": "Zone Name",
+            "number": 1,
+            "name": "Zone 2"
+          }
+        },
+        {
+          "pgn": 130820,
+          "periodMs": 10000,
+          "priority": 7,
+          "fields": {
+            "manufacturerCode": "Fusion Electronics",
+            "industryCode": "Marine Industry",
+            "messageId": "Zone Name",
+            "number": 2,
+            "name": "Zone 3"
+          }
+        },
+        {
+          "pgn": 130820,
+          "periodMs": 10000,
+          "priority": 7,
+          "fields": {
+            "manufacturerCode": "Fusion Electronics",
+            "industryCode": "Marine Industry",
+            "messageId": "Zone Name",
+            "number": 3,
+            "name": "Zone 4"
+          }
+        },
+        {
+          "pgn": 130820,
+          "periodMs": 10000,
+          "priority": 7,
+          "fields": {
+            "manufacturerCode": "Fusion Electronics",
+            "industryCode": "Marine Industry",
+            "messageId": "Source",
+            "sourceId": 8,
+            "currentSourceId": 8,
+            "sourceType": "Bluetooth",
+            "flags": 133,
+            "source": "BT"
+          }
+        },
+        {
+          "pgn": 130820,
+          "periodMs": 10000,
+          "priority": 7,
+          "fields": {
+            "manufacturerCode": "Fusion Electronics",
+            "industryCode": "Marine Industry",
+            "messageId": "Track Info",
+            "sourceId": 8,
+            "flags": "Paused",
+            "track": 0,
+            "trackCount": 0,
+            "length": "00:00:00",
+            "positionInTrack": "00:00:00"
+          }
+        },
+        {
+          "pgn": 130820,
+          "periodMs": 10000,
+          "priority": 7,
+          "fields": {
+            "manufacturerCode": "Fusion Electronics",
+            "industryCode": "Marine Industry",
+            "messageId": "Track Title",
+            "sourceId": 8,
+            "index": 0,
+            "track": ""
+          }
+        },
+        {
+          "pgn": 130820,
+          "periodMs": 10000,
+          "priority": 7,
+          "fields": {
+            "manufacturerCode": "Fusion Electronics",
+            "industryCode": "Marine Industry",
+            "messageId": "Track Artist",
+            "sourceId": 8,
+            "index": 0,
+            "artist": ""
+          }
+        },
+        {
+          "pgn": 130820,
+          "periodMs": 10000,
+          "priority": 7,
+          "fields": {
+            "manufacturerCode": "Fusion Electronics",
+            "industryCode": "Marine Industry",
+            "messageId": "Track Album",
+            "sourceId": 8,
+            "index": 0,
+            "album": ""
+          }
+        },
+        {
+          "pgn": 130820,
+          "periodMs": 10000,
+          "priority": 7,
+          "fields": {
+            "manufacturerCode": "Fusion Electronics",
+            "industryCode": "Marine Industry",
+            "messageId": "Volume",
+            "zone1": 8,
+            "zone2": 8,
+            "zone3": 8,
+            "zone4": 8
+          },
+          "bind": {
+            "zone1": "volume1",
+            "zone2": "volume2",
+            "zone3": "volume3",
+            "zone4": "volume4"
+          }
+        },
+        {
+          "pgn": 130820,
+          "periodMs": 10000,
+          "priority": 7,
+          "fields": {
+            "manufacturerCode": "Fusion Electronics",
+            "industryCode": "Marine Industry",
+            "messageId": "Mute",
+            "mute": 2
+          },
+          "bind": {
+            "mute": {
+              "value": "mute",
+              "scale": -1,
+              "offset": 2
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

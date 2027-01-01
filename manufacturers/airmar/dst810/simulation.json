@@ -1,35 +1,56 @@
 {
   "fields": {
-    "depth": {
-      "label": "Water depth (m)",
-      "min": 0,
-      "max": 100,
-      "step": 0.01
-    },
-    "temperature": {
-      "label": "Water temperature (°C)",
-      "min": -10,
-      "max": 40,
-      "step": 0.1
-    },
-    "speed": {
-      "label": "Speed through water (kn)",
-      "min": 0,
-      "max": 45,
-      "step": 0.1
-    }
+    "depth": {"label": "Water depth (m)", "min": 0, "max": 100, "step": 0.01},
+    "temperature": {"label": "Water temperature (°C)", "min": -10, "max": 40, "step": 0.1},
+    "speed": {"label": "Speed through water (kn)", "min": 0, "max": 45, "step": 0.1}
   },
   "deviceClass": 60,
   "deviceFunction": 136,
-  "productCode": 810,
+  "productCode": 14367,
   "instanceGroup": "multisensor",
   "defaults": {
-    "modelId": "Airmar DST810",
+    "modelId": "DST XXX",
     "manufacturerCode": 135,
-    "values": {
-      "depth": 4.8,
-      "temperature": 24.5,
-      "speed": 6.8
+    "values": {"depth": 4.8, "temperature": 24.5, "speed": 6.8}
+  },
+  "nodes": [
+    {
+      "modelId": "DST XXX",
+      "deviceClass": 60,
+      "deviceFunction": 136,
+      "softwareVersion": "3.004,3.050",
+      "modelVersion": "OEM-ModelVersion",
+      "messages": [
+        {
+          "pgn": 128259,
+          "periodMs": 1000,
+          "priority": 2,
+          "fields": {"speedWaterReferenced": 3.5, "speedWaterReferencedType": "Paddle wheel"},
+          "bind": {"speedWaterReferenced": {"value": "speed", "scale": 0.5144444444444445}}
+        },
+        {
+          "pgn": 128267,
+          "periodMs": 1000,
+          "priority": 3,
+          "fields": {"depth": 4.8, "offset": 0},
+          "bind": {"depth": "depth"}
+        },
+        {"pgn": 128275, "periodMs": 1000, "priority": 6, "fields": {"log": 18520, "tripLog": 1852}},
+        {
+          "pgn": 130311,
+          "periodMs": 500,
+          "priority": 5,
+          "fields": {"temperatureSource": "Sea Temperature", "temperature": 297.65},
+          "bind": {"temperature": {"value": "temperature", "offset": 273.15}}
+        },
+        {
+          "pgn": 130316,
+          "periodMs": 2000,
+          "priority": 5,
+          "fields": {"instance": "$instance", "source": "Sea Temperature", "temperature": 297.65},
+          "bind": {"temperature": {"value": "temperature", "offset": 273.15}}
+        }
+      ]
     }
-  }
+  ]
 }

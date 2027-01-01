@@ -1,0 +1,519 @@
+{
+  "identity": {
+    "manufacturer": "BEP Marine New Zealand",
+    "brand": "CZone",
+    "model": "COI",
+    "productName": "CZone Combination Output Interface",
+    "partNumber": "80-911-0120-00",
+    "aliases": ["Combination Output Interface", "Combination Output Interface Only"],
+    "category": "DC digital switching and monitoring module",
+    "applications": ["Marine", "RV", "Specialty vehicle"],
+    "status": "published",
+    "scope": "Module-only Combination Output Interface without connectors. The illustration depicts the Control 1 housing. Smooth start and load shedding are stated only in Control 1 documents; other facts come from COI documents and a captured log.",
+    "sourceIds": ["catalog", "catalogPdf", "manual"]
+  },
+  "sources": {
+    "catalog": {
+      "publisher": "CZone / Navico Group",
+      "title": "DC Interfaces",
+      "url": "https://czone.navico.com/products/dc-interfaces/",
+      "section": "Combination Output Interface product card and Combination Output Interface Only variant",
+      "evidence": "The public DC Interfaces page lists Combination Output Interface and the Interface Only variant. Control 1 is a separate card. Package dimensions on this page describe shipping, not the bare module.",
+      "accessed": "2027-01-01"
+    },
+    "catalogPdf": {
+      "publisher": "CZone / Navico Group",
+      "title": "CZone 2024 catalog",
+      "url": "https://www.nautiradar.pt/media/catalogs/226/czone_2024_catalog_web.pdf",
+      "host": "Distributor-hosted copy of the public CZone catalog",
+      "section": "Combination Output Interface part table: 80-911-0119-00 COI with Connectors; 80-911-0120-00 COI No Connectors",
+      "evidence": "The catalog names 80-911-0120-00 as COI No Connectors.",
+      "accessed": "2027-01-01"
+    },
+    "photo": {
+      "publisher": "CZone / Navico Group",
+      "title": "Combination Output Interface product card photograph",
+      "url": "https://czone.navico.com/products/dc-interfaces/",
+      "section": "Combination Output Interface card",
+      "evidence": "Manufacturer photograph showing the top cover, three gray sockets and two circular connectors on the lower end.",
+      "accessed": "2027-01-01"
+    },
+    "manual": {
+      "publisher": "BEP Marine / CZone",
+      "title": "CZone COI Combination Output Interface User and Installation Manual",
+      "documentNumber": "v1-3",
+      "url": "https://emarinerv.com.au/media/documents/CZ80-911-0119-00/CZone_COI_User_and_Installation_Manual_v1-3.pdf",
+      "host": "Distributor-hosted copy of the manufacturer manual",
+      "section": "Figures 1, 2, 8-16; sections 2-4 safety and installation; section 5 specifications and NMEA 2000 PGNs; section 6 ordering",
+      "evidence": "Covers part numbers 80-911-0119-00 and 80-911-0120-00: ports, ratings, mounting, indicators, accessories and the PGNs sent from the COI.",
+      "accessed": "2027-01-01"
+    },
+    "control1Manual": {
+      "publisher": "BEP Marine",
+      "title": "Control 1 User and Installation Manual",
+      "revision": "V1.1, English, © 2019",
+      "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/Control_1_User_and_Installation_Manual_v1-1.pdf/4e1c9494065b11f082da723e63fc0c25",
+      "section": "pp. 5–6 safety and scope; 7–11 overview; 13–20 installation; 21–23 specifications, Fig. 13 and ordering",
+      "evidence": "Control 1 (80-911-0122-00) manual, a sibling module. Used only for facts the COI manual does not cover or contradict, and for the illustration.",
+      "accessed": "2026-12-21"
+    },
+    "control1Sheet": {
+      "publisher": "CZone",
+      "title": "Control 1 Module Datasheet",
+      "revision": "1.0",
+      "url": "https://cxjdfr.files.cmp.optimizely.com/download/assets/Control1_Datasheet.pdf/517a85b0065b11f0b2260e487c38239b",
+      "section": "pp. 1–3, final comparison guide (Control 1 column)",
+      "evidence": "Control 1 datasheet. Used only for smooth start and load shedding, which the COI documents do not describe or contradict.",
+      "accessed": "2026-12-21"
+    },
+    "control1Photo": {
+      "publisher": "CZone / Navico Group",
+      "title": "Control_1_HR.jpg",
+      "url": "https://images2.cmp.optimizely.com/assets/Control_1_HR.jpg/Zz01NTI4NWIxYTA2NWIxMWYwYmRmYzcyM2U2M2ZjMGMyNQ==",
+      "section": "https://czone.navico.com/download-manager/#/338/374",
+      "evidence": "Control 1 photograph. Reference for the illustration, which depicts the Control 1 housing.",
+      "accessed": "2026-12-21"
+    }
+  },
+  "views": {
+    "front": {
+      "primary": true,
+      "status": "approved",
+      "asset": "images/front.svg",
+      "sourceIds": ["control1Photo", "control1Manual"],
+      "referenceUrl": "https://images2.cmp.optimizely.com/assets/Control_1_HR.jpg/Zz01NTI4NWIxYTA2NWIxMWYwYmRmYzcyM2U2M2ZjMGMyNQ==",
+      "orientation": "Square to the latched cover, circuit numbers upright and field connectors below.",
+      "alt": "CZone module with smoked clear cover, twin side latches, sixteen numbered circuit indicators, power and network lamps and three projecting gray sockets.",
+      "creator": "Marine Equipment Library (AI-assisted SVG illustration)",
+      "permission": "Original catalog illustration; reference photo not redistributed.",
+      "notes": "Depicts the Control 1 housing (80-911-0122-00), drawn from its photograph and manual; the product marking is relabelled COI. Circuit names are illustrative. The COI also has a digital switch input connector that this view does not show."
+    },
+    "left": {
+      "asset": "NA",
+      "status": "unverified",
+      "reason": "No verified view of the COI.",
+      "sourceIds": ["catalog"]
+    },
+    "right": {
+      "asset": "NA",
+      "status": "unverified",
+      "reason": "No verified view of the COI.",
+      "sourceIds": ["catalog"]
+    },
+    "top": {
+      "asset": "NA",
+      "status": "unverified",
+      "reason": "No verified view of the COI.",
+      "sourceIds": ["catalog"]
+    },
+    "bottom": {
+      "asset": "NA",
+      "status": "unverified",
+      "reason": "No verified view of the COI.",
+      "sourceIds": ["catalog"]
+    },
+    "back": {
+      "asset": "NA",
+      "status": "unverified",
+      "reason": "No verified view of the COI.",
+      "sourceIds": ["catalog"]
+    },
+    "axonometric": {
+      "asset": "NA",
+      "status": "unverified",
+      "reason": "No verified view of the COI.",
+      "sourceIds": ["catalog"]
+    }
+  },
+  "capabilities": {
+    "Tank level": ["manual"],
+    "Temperature": ["manual"],
+    "Pressure": ["manual"],
+    "Digital switching": ["manual"],
+    "Dimming": ["manual"],
+    "Circuit monitoring": ["manual"],
+    "Bilge pump control": ["manual"],
+    "Battery monitoring": ["manual"]
+  },
+  "specifications": {
+    "dimensions": {
+      "sourceIds": ["control1Manual", "control1Sheet"],
+      "datum": "Fig. 13, cover face upright, unconnected. Use consistent metric width; inch annotations differ between projections.",
+      "overallWidth": {"value": 339, "unit": "mm", "original": "339 [13 5/16 in] and 339 [13 3/8 in]"},
+      "overallHeight": {"value": 194, "unit": "mm", "original": "194 [7 5/8 in]"},
+      "depthCandidates": [
+        {
+          "value": 68,
+          "unit": "mm",
+          "original": "68 [2 11/16 in]",
+          "conditions": "V1.1 Fig. 13 side projection",
+          "sourceIds": ["control1Manual"]
+        },
+        {
+          "value": 65,
+          "unit": "mm",
+          "original": "65 [2 9/16 in]",
+          "conditions": "V1.1 Fig. 13 lower projection and V1.0 drawing",
+          "sourceIds": ["control1Manual", "control1Sheet"]
+        }
+      ],
+      "mass": {"value": 1.9, "unit": "kg", "sourceIds": ["manual"]},
+      "overallDepth": "NA"
+    },
+    "power": {
+      "sourceIds": ["manual"],
+      "mainDc": {"min": 9, "max": 32, "unit": "V"},
+      "maximumContinuousTotal": {
+        "value": 150,
+        "unit": "A",
+        "ambient": {"value": 40, "unit": "°C"},
+        "conditions": "Derate above this temperature."
+      },
+      "networkConsumption": {
+        "operating": {"value": 0.25, "unit": "A", "original": "250 mA at 12 V"},
+        "standby": {"value": 0.18, "unit": "A", "original": "180 mA at 12 V"}
+      }
+    },
+    "switchingAndProtection": {
+      "sourceIds": ["manual"],
+      "outputCount": 16,
+      "currentMonitoring": "Circuit current is monitored on all 16 output channels.",
+      "protection": "Configurable electronic fuse plus an ATC fuse on each circuit, rated one size above the software fuse.",
+      "alarms": ["Overcurrent", "Short circuit", "Low run current", "Fuse tripped", "Fuse in override"],
+      "bypass": "Mechanical protection and bypass on all output channels.",
+      "bilgePump": "Four high-current channels have integrated manual control and pump-running detection. All 25 A channels can alarm on external voltage.",
+      "parallelRestriction": "Parallel up to 80 A on OUT-H and 100 A on OUT-L. Do not parallel outputs between connectors.",
+      "loadShedding": {
+        "sourceIds": ["control1Manual", "control1Sheet"],
+        "note": "Configurable shedding of nonessential loads."
+      }
+    },
+    "mounting": {
+      "sourceIds": ["manual"],
+      "method": "Vertical or horizontal on a flat, solid surface. Remove the top cover to reach four mounting points.",
+      "fasteners": {"count": 4, "type": "8G or 10G self-tapping screws or bolts"},
+      "sideAndTopClearance": {"min": 10, "unit": "mm", "conditions": "Also allow the cover to be removed."},
+      "interferenceSeparation": {
+        "min": 50,
+        "unit": "mm",
+        "conditions": "High-current cables, winches, thrusters, speakers and transformers."
+      }
+    },
+    "environment": {
+      "sourceIds": ["manual"],
+      "ingress": "IPX5 mounted at 0° or ±90°; plug unused connector cavities and clip the cover shut.",
+      "restrictions": "Install in a closed space protected against rain, moisture, dust and condensation. Never where there is a danger of gas or dust explosion.",
+      "manufacturerClaims": ["CE", "ABYC", "NMEA"]
+    },
+    "indicators": {
+      "sourceIds": ["manual"],
+      "channel": "Off = channel off; solid green = on.",
+      "redFlashCounts": {
+        "1": "Module not configured",
+        "2": "Configuration conflict",
+        "3": "DIP switch conflict",
+        "4": "Memory failure",
+        "5": "No modules detected",
+        "6": "Low run current",
+        "7": "Over current",
+        "8": "Short circuit",
+        "9": "Missing commander",
+        "10": "Over temperature",
+        "11": "Reverse current",
+        "12": "Current calibration"
+      },
+      "power": "Green when available: above 12 V on a 12 V system or 20 V on a 24 V system. Red when low.",
+      "network": "Green when network power is present; flashing red with traffic."
+    },
+    "network": {
+      "sourceIds": ["manual"],
+      "configuration": "Set a unique DIP switch address that matches the configuration, then write the configuration with the CZone Configuration Tool or a USB stick.",
+      "usb": "FAT32 memory stick, 32 GB or less recommended. USB configuration and updates need firmware 6.11.30.0 or newer.",
+      "firmwareUpdateDuration": {"min": 600, "max": 2400, "unit": "s", "original": "10–40 minutes"}
+    },
+    "accessoriesAndService": {
+      "sourceIds": ["manual"],
+      "connectorKit": "80-911-0131-00 Deutsch connector kit; included with 80-911-0119-00, not with 80-911-0120-00.",
+      "cableCover": "80-911-0123-00",
+      "digitalSwitchBreakout": "80-911-0134-00, with 5 m lead 80-911-0129-00",
+      "crimpTool": "80-911-0133-00 (Deutsch HDT-48-00)",
+      "kitContents": [
+        {
+          "partNumber": "0462-203-12141",
+          "count": 4,
+          "size": 12,
+          "wire": "14–12 AWG",
+          "area": {"min": 2, "max": 4, "unit": "mm²"}
+        },
+        {
+          "partNumber": "1062-12-0222",
+          "count": 4,
+          "size": 12,
+          "wire": "10 AWG",
+          "area": {"min": 4, "max": 6, "unit": "mm²"}
+        },
+        {
+          "partNumber": "0462-201-16141",
+          "count": 20,
+          "size": 16,
+          "wire": "20–16 AWG",
+          "area": {"min": 0.5, "max": 1.5, "unit": "mm²"}
+        },
+        {
+          "partNumber": "0462-209-16141",
+          "count": 4,
+          "size": 16,
+          "wire": "14 AWG",
+          "area": {"value": 2, "unit": "mm²"}
+        }
+      ],
+      "sealingPlugs": {"partNumber": "114017-ZZ", "count": 12, "size": "12–16"},
+      "inspection": "Check wiring at least once a year. Isolate power before servicing and use original spares.",
+      "standardGuarantee": {"value": 2, "unit": "years"}
+    },
+    "nmea2000": {
+      "sourceIds": ["manual"],
+      "scope": "The COI manual v1-3 table lists the numbers sent for battery, tank, temperature and pressure data.",
+      "transmitPgns": [127505, 127508, 130312, 130314, 130316],
+      "receivePgns": "NA",
+      "verified": {
+        "firmware": ["6.29.15.0"],
+        "manufacturerCode": 295,
+        "productCode": 21933,
+        "modelId": "C1 (80-911-0120-00)",
+        "modelVersion": "3",
+        "transmitPgns": [
+          60928,
+          65280,
+          65281,
+          65284,
+          65294,
+          65295,
+          65301,
+          65302,
+          126996,
+          127501,
+          127508,
+          130822
+        ],
+        "nodes": [
+          {
+            "modelId": "C1 (80-911-0120-00)",
+            "deviceClass": 30,
+            "deviceFunction": 150,
+            "transmitPgns": [
+              60928,
+              65280,
+              65281,
+              65284,
+              65294,
+              65295,
+              65301,
+              65302,
+              126996,
+              127501,
+              127508,
+              130822
+            ]
+          }
+        ]
+      },
+      "transmittedPgnFields": {
+        "127505": "Fluid level",
+        "127508": "Battery voltage",
+        "130312": "Actual temperature",
+        "130314": "Pressure",
+        "130316": "Actual temperature, extended range"
+      }
+    },
+    "ports": [
+      {
+        "id": "nmea2000",
+        "name": "NMEA 2000",
+        "connector": "5-pin",
+        "quantity": 1,
+        "protocols": ["NMEA 2000"],
+        "carries": "CZone switching and status, battery voltage, and tank, temperature and pressure readings.",
+        "sourceIds": ["manual"]
+      },
+      {
+        "id": "usb",
+        "name": "USB",
+        "connector": "USB socket",
+        "quantity": 1,
+        "protocols": ["USB"],
+        "carries": "Configuration read and write and firmware updates from a memory stick.",
+        "sourceIds": ["manual"],
+        "details": {
+          "function": "Configuration read/write and firmware update via FAT32 memory stick, programming button and status LED",
+          "recommendedCapacity": {"max": 32, "unit": "GB"}
+        }
+      },
+      {
+        "id": "outH",
+        "name": "OUT-H outputs 1–4",
+        "connector": "Deutsch DTP06-4S mating plug",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "Four switched positive outputs, 25 A each.",
+        "sourceIds": ["manual"],
+        "details": {
+          "label": "OUT-H",
+          "matingPlug": "Deutsch DTP06-4S",
+          "wedge": "WP-4S",
+          "pinCount": 4,
+          "outputByPinStartingAtOne": [1, 2, 3, 4],
+          "maximumPerChannel": {"value": 25, "unit": "A"},
+          "paralleledLoadLimit": {"value": 80, "unit": "A"},
+          "functions": "Switched positive; external voltage alarm, single-wire bilge pump manual control and running detection. No dimming."
+        }
+      },
+      {
+        "id": "outL",
+        "name": "OUT-L outputs 5–16",
+        "connector": "Deutsch DT06-12SA mating plug",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "Twelve switched and dimmable positive outputs, 10 A each.",
+        "sourceIds": ["manual", "control1Manual"],
+        "details": {
+          "label": "OUT-L",
+          "matingPlug": "Deutsch DT06-12SA",
+          "wedge": "W12S",
+          "pinCount": 12,
+          "outputByPinStartingAtOne": [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+          "maximumPerChannel": {"value": 10, "unit": "A"},
+          "paralleledLoadLimit": {"value": 100, "unit": "A"},
+          "functions": "Switched positive with dimming; smooth start per the Control 1 manual. No external voltage alarm."
+        }
+      },
+      {
+        "id": "inA",
+        "name": "IN-A analog inputs",
+        "connector": "Deutsch DT06-08SA mating plug",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "Eight inputs for switches, 0–32 V, 0–1000 Ω or 4–20 mA senders.",
+        "sourceIds": ["manual"],
+        "details": {
+          "label": "IN-A",
+          "matingPlug": "Deutsch DT06-08SA",
+          "wedge": "W8S",
+          "pinCount": 8,
+          "inputCount": 8,
+          "modes": ["Switch to positive", "Switch to negative", "Voltage", "Resistance", "Current"],
+          "voltage": {"min": 0, "max": 32, "unit": "V"},
+          "resistance": {"min": 0, "max": 1000, "unit": "Ω"},
+          "current": {"min": 0.004, "max": 0.02, "unit": "A", "original": "4–20 mA"}
+        }
+      },
+      {
+        "id": "inD",
+        "name": "IN-D digital switch inputs",
+        "connector": "12-pin",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "Six digital switch inputs with backlight outputs through a breakout harness.",
+        "sourceIds": ["manual", "photo"],
+        "details": {
+          "inputCount": 6,
+          "breakout": "80-911-0134-00 digital switch breakout (optional), with a 2 m lead; 5 m lead 80-911-0129-00. Fit the blanking cap when unused."
+        }
+      },
+      {
+        "id": "positive",
+        "name": "DC positive",
+        "connector": "M8 stud",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "Main 9–32 V supply and voltage sensing.",
+        "sourceIds": ["manual"],
+        "details": {
+          "type": "M8 (5/16 in) main DC positive stud, spring washer, integral voltage sensing",
+          "nutTorque": {"min": 8, "max": 10, "unit": "N·m", "original": "8–10 Nm max; 70–88 in-lb"},
+          "recommendedDirectCable": {"max": 70, "unit": "mm²", "original": "70 mm² (2/0)"},
+          "connection": "Size for maximum combined load and minimize drop. Larger conductors require an intermediate positive stud and link. Two cables back-to-back allowed for linking modules."
+        }
+      },
+      {
+        "id": "negative",
+        "name": "DC negative",
+        "connector": "M6 stud",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "Supply return.",
+        "sourceIds": ["manual"],
+        "details": {
+          "type": "M6 (1/4 in) DC negative stud with spring washer to battery negative or negative bus",
+          "nutTorque": {"min": 4, "max": 5, "unit": "N·m", "original": "4–5 Nm max; 35–44 in-lb"},
+          "manualCableClaim": {
+            "value": 2.5,
+            "unit": "mm²",
+            "original": "2.5 mm² (12 AWG)",
+            "conditions": "Inconsistent gauge equivalence; verify before installation."
+          },
+          "loadReturns": "Return loads to common negative bus, not this stud. Route paired conductors together and strain-relieve on bulkhead."
+        }
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "field": "identity.partNumber",
+      "status": "unverified",
+      "reason": "The public DC Interfaces page prints the Interface Only variant as 80-911-0120-00s. The 2024 catalog and the module's NMEA 2000 Model ID use 80-911-0120-00. Confirm the ordering code before purchase.",
+      "sourceIds": ["catalog", "catalogPdf"]
+    },
+    {
+      "field": "views.front",
+      "status": "unverified",
+      "reason": "The illustration depicts the Control 1 housing. The COI documents show the same style of enclosure with an additional digital switch input connector.",
+      "sourceIds": ["control1Photo", "manual"]
+    },
+    {
+      "field": "specifications.switchingAndProtection.loadShedding",
+      "status": "unverified",
+      "reason": "Stated in Control 1 documents only. The COI manual neither describes nor rules out load shedding.",
+      "sourceIds": ["control1Manual", "control1Sheet", "manual"]
+    },
+    {
+      "field": "specifications.ports.outL.details",
+      "status": "unverified",
+      "reason": "Smooth start is stated in the Control 1 manual only.",
+      "sourceIds": ["control1Manual", "manual"]
+    },
+    {
+      "field": "specifications.environment.ignitionProtection",
+      "status": "unverified",
+      "value": "NA",
+      "reason": "Control 1 documents claim ignition protection with the cover latched. The COI manual states none, so the claim is not carried over.",
+      "sourceIds": ["control1Manual", "manual"]
+    },
+    {
+      "field": "specifications.ports.negative",
+      "status": "unverified",
+      "reason": "The manual gives 2.5 mm² as 12 AWG; those are not equivalent. Confirm the conductor size with BEP.",
+      "sourceIds": ["manual"]
+    },
+    {
+      "field": "specifications.environment.limits",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "The manual gives no operating or storage temperature range, humidity or housing material.",
+      "sourceIds": ["manual"]
+    },
+    {
+      "field": "specifications.nmea2000.receivePgns",
+      "status": "notPublished",
+      "value": "NA",
+      "reason": "The manual table lists sent numbers only.",
+      "sourceIds": ["manual"]
+    },
+    {
+      "field": "specifications.dimensions.overallDepth",
+      "status": "unverified",
+      "reason": "Control 1 drawings conflict (65 and 68 mm); the COI manual shows 68 mm without covers and 69 mm with covers.",
+      "sourceIds": ["control1Manual", "control1Sheet", "manual"]
+    }
+  ]
+}

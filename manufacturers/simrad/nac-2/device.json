@@ -3,13 +3,8 @@
   "model": "NAC-2",
   "profile": "simrad-nac-2",
   "description": "Low-current autopilot computer for a compatible steering drive, heading sensor and controller.",
-  "functions": [
-    "Autopilot",
-    "Steering control",
-    "Rudder feedback"
-  ],
-  "protocols": [
-    "NMEA 2000"
-  ],
-  "simulatedPGNs": []
+  "category": "Autopilots",
+  "functions": ["Autopilot", "Rudder angle"],
+  "protocols": ["NMEA 2000"],
+  "simulatedPGNs": [65305, 65341, 127237, 127245, 127501, 130860]
 }

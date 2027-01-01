@@ -10,7 +10,7 @@ test("all catalog records render readable technical details with reachable citat
   for (const device of devices) {
     const html = renderSpecs(device);
     assert.match(html, /id="references"/);
-    assert.match(html, /<details open><summary>/);
+    if (device.specifications !== "NA") assert.match(html, /<details open><summary>/);
     assert.doesNotMatch(html, /<img|<h1|undefined|NaN|\[object Object\]|sourceIds|notApplicable|modelConfirmed|simulatedPGNs/);
     assert.doesNotMatch(html, /href="(?!#|https:\/\/|\.\.\/\.\.\/pgns\/\d+\/")/);
     for (const [, id] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(html.includes(`id="${id}"`));
@@ -63,21 +63,31 @@ test("separate service notice preserves scope, action, required part and both au
   assert.match(renderSpecs(device), /Do not apply as a general recommendation/);
 });
 
-test("device vs. simulated PGNs, missing values and conflicting measurements stay distinct", () => {
-  const html = renderSpecs(catalog.manufacturers.CZone["Control 1"]);
-  assert.match(html, /Simulated PGNs<\/dt><dd><a href="\.\.\/\.\.\/pgns\/127501\/"[^>]*>127501<\/a>/);
+test("documented PGNs, missing values and conflicting claims stay distinct, without dimensions", () => {
+  const html = renderSpecs(catalog.manufacturers.CZone.COI);
   assert.match(html, /Native transmit PGN fields.*href="\.\.\/\.\.\/pgns\/127505\/".*Fluid level/s);
-  assert.match(html, /Overall depth<\/dt><dd><span class="spec-na">NA/);
-  assert.match(html, /Depth candidates.*68 mm.*65 mm/s);
-  assert.match(html, /Not applicable/);
+  assert.doesNotMatch(html, /<summary>Dimensions|<dt>(Overall depth|Depth candidates)</);
+  assert.match(html, /pgns\/127505\/[^>]*>127505<\/a><\/dt>/);
+  assert.match(html, /pgns\/127508\/[^>]*>127508<\/a><svg class="verified-mark"/);
+  assert.doesNotMatch(renderSpecs(catalog.manufacturers.Airmar["220WX"]), /verified-mark/);
+  assert.match(renderSpecs(catalog.manufacturers["Epoch Batteries"].DP12300H), /Not applicable/);
   assert.match(html, /Unverified/);
   assert.match(html, /Not published/);
   const nsx = renderSpecs(catalog.manufacturers.Simrad["NSX 3012UW"]);
   assert.match(nsx, /Native receive PGNs.*pgns\/59392\/.*Native transmit PGNs.*pgns\/60160\//s);
-  const compass = renderSpecs(catalog.manufacturers.Simrad["Precision-9 Compass"]);
-  assert.match(compass, /href="\.\.\/\.\.\/pgns\/127250\/" title="Vessel Heading">127250<\/a>/);
   assert.match(nsx, /1920 × 720 px/);
-  assert.match(nsx, /None assigned/);
+  assert.doesNotMatch(nsx, /<summary>Dimensions|<dt>(Overall width|Cutout|Panel thickness)</);
+  assert.match(renderSpecs(catalog.manufacturers["Epoch Batteries"].DP12300H), /Weight/);
+});
+
+test("only transmit claims that were captured carry the verified mark", () => {
+  const html = renderSpecs(catalog.manufacturers.Simrad["NSX 3012UW"]);
+  const [, receive, transmit] = html.match(/Native receive PGNs<\/dt><dd>(.*?)<\/dd>.*?Native transmit PGNs<\/dt><dd>(.*?)<\/dd>/s);
+  assert.doesNotMatch(receive, /verified-mark/);
+  assert.match(transmit, /pgns\/129025\/[^>]*>129025<\/a><svg class="verified-mark"/);
+  assert.match(transmit, /pgns\/130306\/[^>]*>130306<\/a>, /); // Documented, not captured.
+  const compass = renderSpecs(catalog.manufacturers.Simrad["Precision-9 Compass"]);
+  assert.match(compass, /title="Vessel Heading">127250<\/a><svg class="verified-mark"/);
 });
 
 test("convert only whole metric quantities; leave standards and compound units intact", () => {

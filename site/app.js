@@ -1,4 +1,4 @@
-import { esc, icon, illustration, matches, matchesPgn, normalize, selection } from "./shared.js";
+import { esc, icon, illustration, matches, matchesPgn, normalize, selection, verifiedMark } from "./shared.js";
 
 const $ = id => document.getElementById(id);
 const { page, root } = document.body.dataset;
@@ -38,7 +38,6 @@ function browse() {
   const layoutButtons = document.querySelectorAll("[data-layout]");
   const controls = [...form.querySelectorAll("[name]")];
   const cards = new Map([...results.children].map(card => [card.dataset.id, card]));
-  const moreButtons = form.querySelectorAll("[data-more]");
   const collator = new Intl.Collator("en", { numeric: true, sensitivity: "base" });
 
   search.value = parts.get("q") ?? "";
@@ -57,16 +56,6 @@ function browse() {
     layout(button.dataset.layout);
     storage("layout", button.dataset.layout);
   };
-  for (const button of moreButtons) {
-    const group = button.previousElementSibling, label = button.textContent;
-    function expand(open) {
-      group.hidden = !open;
-      button.textContent = open ? "Show fewer" : label;
-      button.setAttribute("aria-expanded", String(open));
-    }
-    button.onclick = () => expand(group.hidden);
-    if (group.querySelector(":checked")) expand(true);
-  }
   $("open-filter").onclick = () => {
     drawer.append(form);
     drawer.showModal();
@@ -132,35 +121,27 @@ function browse() {
 }
 
 function browsePgns() {
-  const search = $("search"), coverage = $("coverage"), list = $("pgn-list");
-  const names = new Map(items.map(item => [item.id, normalize(`${item.manufacturer} ${item.model}`)]));
-  const rows = [...list.children].map(row => ({
-    row, keywords: normalize(row.dataset.keywords),
-    devices: JSON.parse(row.dataset.support).map(({ id, roles }) => ({ name: names.get(id), roles })),
-  }));
+  const search = $("search"), list = $("pgn-list");
+  const rows = [...list.children].map(row => ({ row, keywords: normalize(row.dataset.keywords) }));
   search.value = parts.get("q") ?? "";
-  if ([...coverage.options].some(o => o.value === parts.get("support"))) coverage.value = parts.get("support");
   function update() {
-    const query = search.value.trim(), filter = coverage.value;
+    const query = search.value.trim();
     const terms = query.split(/\s+/).map(normalize);
     let count = 0;
     for (const entry of rows) {
-      entry.row.hidden = !matchesPgn(entry, terms, filter);
+      entry.row.hidden = !matchesPgn(entry, terms);
       if (!entry.row.hidden) count++;
     }
     $("pgn-count").textContent = `${count} PGN${count === 1 ? "" : "s"}`;
     $("none").hidden = count > 0;
     list.hidden = !count;
-    const params = new URLSearchParams();
-    if (query) params.set("q", query);
-    if (filter) params.set("support", filter);
-    const url = params.size ? `?${params}` : "";
+    const url = query ? `?${new URLSearchParams({ q: query })}` : "";
     if (location.search !== url) history.replaceState(null, "", location.pathname + url);
     storage("pgns", url, true);
   }
-  search.oninput = coverage.onchange = update;
+  search.oninput = update;
   $("clear").onclick = () => {
-    search.value = coverage.value = "";
+    search.value = "";
     update();
     search.focus();
   };
@@ -177,8 +158,8 @@ function matrix(selected) {
   }
   const labels = new Set(selected.flatMap(item => Object.keys(item.facts)));
   const specs = [
-    ["Device type", "kind"], ["Functions", "functions"], ["Protocols", "protocols"],
-    ["Simulation", "simulation"], ["Simulated PGNs", "simulatedPGNs"],
+    ["Category", "category"], ["Device type", "kind"], ["Capabilities", "functions"], ["Protocols", "protocols"],
+    ["Ports", "ports"], ["PGNs sent", "sent"],
     ...[...labels].map(label => [label, null]),
   ];
   const columns = selected.map(item => `<th scope="col">
@@ -188,13 +169,14 @@ function matrix(selected) {
     ${item.alert ? `<span class="warning">${icon("alert")} Service alert</span>` : ""}</th>`).join("");
   const rows = specs.map(([label, key]) => {
     const cells = selected.map(item => {
+      if (key === "sent" && item.sent.length) {
+        return `<td><div class="pgn-chips">${item.sent.map(({ number, verified }) =>
+          `<span class="verified-pgn"><a class="link" href="../pgns/${esc(number)}/">${esc(number)}</a>${verified ? verifiedMark() : ""}</span>`)
+          .join("")}</div></td>`;
+      }
       if (key) {
         const value = item[key];
-        if (key === "simulatedPGNs" && value.length) {
-          return `<td>${value.map(n => `<a class="link" href="../pgns/${esc(n)}/">${esc(n)}</a>`).join(", ")}</td>`;
-        }
-        const text = Array.isArray(value) ? value.join(", ") : value;
-        return `<td>${esc(text || (key === "simulatedPGNs" ? "Not simulated" : "NA"))}</td>`;
+        return `<td>${esc((Array.isArray(value) ? value.join(", ") : value) || "NA")}</td>`;
       }
       return Object.hasOwn(item.facts, label)
         ? `<td data-imperial="${esc(item.imperial[label])}">${esc(item.facts[label])}</td>` : "<td>NA</td>";
@@ -224,6 +206,7 @@ function sync() {
     box.disabled = !box.checked && picked.length === 4;
   }
   const tray = $("tray");
+  if (!tray) return;
   tray.hidden = !picked.length;
   document.body.classList.toggle("selecting", Boolean(picked.length));
   tray.innerHTML = `<div class="wrap row">

@@ -1,0 +1,144 @@
+{
+  "fields": {
+    "heading": {
+      "label": "Magnetic heading (°)",
+      "min": 0,
+      "max": 359.9,
+      "step": 0.1
+    },
+    "rateOfTurn": {
+      "label": "Rate of turn (°/s, + starboard)",
+      "min": -30,
+      "max": 30,
+      "step": 0.1
+    },
+    "pitch": {
+      "label": "Pitch (°, + bow up)",
+      "min": -45,
+      "max": 45,
+      "step": 0.1
+    },
+    "roll": {
+      "label": "Roll (°, + starboard down)",
+      "min": -45,
+      "max": 45,
+      "step": 0.1
+    },
+    "heave": {
+      "label": "Heave (m)",
+      "min": -10,
+      "max": 10,
+      "step": 0.01
+    }
+  },
+  "deviceClass": 60,
+  "deviceFunction": 140,
+  "productCode": 13233,
+  "instanceGroup": "heading",
+  "defaults": {
+    "modelId": "Precision-9 Compass",
+    "manufacturerCode": 275,
+    "values": {
+      "heading": 90,
+      "rateOfTurn": 0,
+      "pitch": 1,
+      "roll": 0,
+      "heave": 0
+    }
+  },
+  "nodes": [
+    {
+      "modelId": "Precision-9 Compass",
+      "deviceClass": 60,
+      "deviceFunction": 140,
+      "softwareVersion": "2.0.5-1",
+      "messages": [
+        {
+          "pgn": 126993,
+          "periodMs": 60000,
+          "priority": 7,
+          "fields": {
+            "dataTransmitOffset": "00:10:00",
+            "sequenceCounter": "$sid"
+          }
+        },
+        {
+          "pgn": 127250,
+          "periodMs": 50,
+          "priority": 2,
+          "fields": {
+            "sid": 0,
+            "heading": 1.5707963267948966,
+            "reference": "Magnetic"
+          },
+          "bind": {
+            "heading": {
+              "value": "heading",
+              "scale": 0.017453292519943295
+            }
+          }
+        },
+        {
+          "pgn": 127251,
+          "periodMs": 50,
+          "priority": 3,
+          "fields": {
+            "sid": 0,
+            "rate": 0
+          },
+          "bind": {
+            "rate": {
+              "value": "rateOfTurn",
+              "scale": 0.017453292519943295
+            }
+          }
+        },
+        {
+          "pgn": 127252,
+          "periodMs": 100,
+          "priority": 3,
+          "fields": {
+            "sid": 0,
+            "heave": 0
+          },
+          "bind": {
+            "heave": "heave"
+          }
+        },
+        {
+          "pgn": 127257,
+          "periodMs": 100,
+          "priority": 3,
+          "fields": {
+            "sid": 0,
+            "pitch": 0.017453292519943295,
+            "roll": 0
+          },
+          "bind": {
+            "pitch": {
+              "value": "pitch",
+              "scale": 0.017453292519943295
+            },
+            "roll": {
+              "value": "roll",
+              "scale": 0.017453292519943295
+            }
+          }
+        },
+        {
+          "pgn": 65350,
+          "periodMs": 100,
+          "priority": 2,
+          "fields": {
+            "manufacturerCode": "Simrad",
+            "industryCode": "Marine Industry",
+            "a": 0,
+            "b": 200,
+            "c": 0,
+            "d": 0.05
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -4,14 +4,10 @@ import { metadata } from "../site/metadata.js";
 import { catalogPage, comparePage, detailPage, pgnIndexPage, pgnDetailPage } from "../site/pages.js";
 import { pgnDirectory } from "../site/pgns.js";
 import { formatUnits } from "../site/specs.js";
+import { publicSpecifications } from "../site/publish.js";
 
 const root = new URL("../", import.meta.url);
 const out = new URL("dist/", root);
-const sprite = readFileSync(new URL("instruments.svg", root), "utf8");
-const definitions = sprite.match(/<defs>[\s\S]*?<\/defs>/)[0];
-const symbols = new Map([...sprite.matchAll(/<symbol id="([^"]+)"[^>]*>([\s\S]*?)<\/symbol>/g)]
-  .map(([, id, body]) => [id, body]));
-
 function write(path, content) {
   const file = new URL(path, out);
   mkdirSync(new URL(".", file), { recursive: true });
@@ -19,7 +15,7 @@ function write(path, content) {
 }
 
 // Publish an allowlist, never the working tree, private quotes, or reference photographs.
-function gallery(manufacturer, device, folder) {
+function gallery(device, folder) {
   const files = [];
   for (const [view, entry] of Object.entries(device.views ?? {})) {
     const { asset, status, alt, creator, permission, referenceUrl, sourceIds } = entry;
@@ -33,13 +29,6 @@ function gallery(manufacturer, device, folder) {
     const file = `art/${device.profile}/${asset.slice(7)}`;
     write(file, readFileSync(new URL(asset, folder)));
     files.push({ view, file, alt });
-  }
-  // Simulator icons are not evidence of what a branded product looks like.
-  if (manufacturer === "Generic" && !files.some(entry => entry.view === "front") && symbols.has(device.profile)) {
-    const file = `art/${device.profile}.svg`;
-    write(file, `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 120">
-      ${definitions}${symbols.get(device.profile)}</svg>`);
-    files.unshift({ view: "front", file });
   }
   return files.sort((a, b) => Number(b.view === "front") - Number(a.view === "front"));
 }
@@ -63,24 +52,25 @@ for (const path of readdirSync(library, { recursive: true })) {
   if (!/^[a-z][a-z0-9-]*$/.test(id) || ids.has(id)) throw new Error(`Invalid or duplicate profile: ${id}`);
   ids.add(id);
   const data = metadata(manufacturer, model, device);
-  const images = gallery(manufacturer, device, new URL(".", file));
+  const images = gallery(device, new URL(".", file));
   // One atomic download for offline labs. Only include reviewed, published
   // artwork, not source URLs, the working tree or the site's JavaScript.
   const artwork = Object.fromEntries(images.filter(image => device.views?.[image.view]?.status === "approved")
     .map(({ view, file }) => [view, {
       format: file.split(".").pop(), data: readFileSync(new URL(file, out)).toString("base64"),
     }]));
-  const { profile, description, functions, protocols, simulatedPGNs, specifications } = device;
+  const { profile, description, functions, protocols, simulatedPGNs } = device;
   devices.push({
-    manufacturer, model, profile, description, functions, protocols, simulatedPGNs, specifications,
-    simulation: simulations[id] ?? null, artwork,
+    manufacturer, model, profile, description, functions, protocols, simulatedPGNs,
+    specifications: publicSpecifications(device.specifications), simulation: simulations[id] ?? null, artwork,
   });
+  // Generic fixtures are not real equipment. They stay in the data and feed, not on the website.
+  if (manufacturer === "Generic") continue;
   const front = images.find(image => image.view === "front");
   const imperial = Object.fromEntries(Object.entries(data.facts).map(([label, text]) => [label, formatUnits(text, true)]));
   items.push({
     ...data, id, manufacturer, model, imperial, gallery: images, image: front?.file, alt: front?.alt,
-    functions: device.functions, protocols: device.protocols, simulatedPGNs: device.simulatedPGNs,
-    simulation: simulations[id] ? "Supported" : "Not simulated",
+    functions: device.functions, protocols: device.protocols,
     alert: Boolean(device.specifications?.serviceAlert && device.specifications.serviceAlert !== "NA"),
   });
 }

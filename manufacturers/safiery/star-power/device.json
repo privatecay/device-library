@@ -3,20 +3,8 @@
   "model": "STAR-Power",
   "profile": "safiery-star-power",
   "description": "Digital switching controller with six 30 A on/off outputs and six 10 A dimmable outputs, 100 A combined. Positive switching only, with 12 manual backup buttons, controlled over CAN (NMEA 2000), Bluetooth or Matter Wi-Fi.",
-  "functions": [
-    "Digital switching",
-    "Dimming",
-    "Lighting"
-  ],
-  "protocols": [
-    "NMEA 2000",
-    "VE.Can",
-    "CAN",
-    "Bluetooth",
-    "Matter",
-    "Wi-Fi"
-  ],
-  "simulatedPGNs": [
-    61184
-  ]
+  "category": "Digital switching",
+  "functions": ["Digital switching", "Dimming"],
+  "protocols": ["NMEA 2000", "Wi-Fi", "Bluetooth", "VE.Can", "CAN", "J1939", "Matter"],
+  "simulatedPGNs": [61184]
 }

@@ -3,13 +3,8 @@
   "model": "EEC-4",
   "profile": "glendinning-eec4",
   "description": "Electronic throttle and shift control system for single or twin engines. The helm control head varies by installation.",
-  "functions": [
-    "Throttle control",
-    "Gear shifting",
-    "Engine synchronization"
-  ],
-  "protocols": [
-    "CAN bus"
-  ],
+  "category": "Propulsion",
+  "functions": ["Throttle and shift control", "Engine synchronization"],
+  "protocols": ["CAN"],
   "simulatedPGNs": []
 }

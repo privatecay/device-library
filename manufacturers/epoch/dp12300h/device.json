@@ -3,15 +3,8 @@
   "model": "DP12300H",
   "profile": "epoch-dp12300h",
   "description": "Group 8D heated 12.8 V, 300 Ah LiFePO₄ battery for cranking and deep-cycle service. NMEA 2000 integration requires a communications box.",
-  "functions": [
-    "Battery storage",
-    "Engine starting",
-    "Battery monitoring"
-  ],
-  "protocols": [
-    "CAN Link",
-    "Bluetooth",
-    "NMEA 2000 via gateway"
-  ],
+  "category": "Power",
+  "functions": ["Energy storage", "Engine starting", "Self-heating", "Battery monitoring"],
+  "protocols": ["NMEA 2000 via gateway", "Bluetooth", "CAN"],
   "simulatedPGNs": []
 }

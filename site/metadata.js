@@ -1,27 +1,28 @@
 import { deviceMessages, pgnName, relatedMessages } from "./pgns.js";
 
-// Match product types, not model numbers or incidental mentions of accessories.
+// The product type shown under a model name. The category comes from the tagging vocabulary.
 const types = [
-  [/chartplotter|multifunction display/i, "Navigation", "Multifunction display"],
-  [/autopilot computer/i, "Navigation", "Autopilot computer"],
-  [/compass|magnetic heading/i, "Navigation", "Compass"],
-  [/weather station/i, "Sensors", "Weather station"],
-  [/multisensor/i, "Sensors", "Multisensor"],
-  [/tank|level sender/i, "Sensors", "Tank sender"],
-  [/digital switching|switching module/i, "Switching", "Digital switching module"],
-  [/subwoofer/i, "Audio", "Subwoofer"],
-  [/tower speaker/i, "Audio", "Tower speakers"],
-  [/amplifier/i, "Audio", "Amplifier"],
-  [/stereo/i, "Audio", "Stereo"],
-  [/propulsion control|throttle control/i, "Propulsion", "Engine controls"],
-  [/engine control unit/i, "Propulsion", "Engine control unit"],
-  [/engine gateway/i, "Propulsion", "Engine gateway"],
-  [/diesel engine/i, "Propulsion", "Diesel engine"],
-  [/battery monitor/i, "Power & charging", "Battery monitor"],
-  [/solar charge/i, "Power & charging", "Solar charge controller"],
-  [/DC-DC battery charger/i, "Power & charging", "DC-DC charger"],
-  [/AC battery charger/i, "Power & charging", "AC battery charger"],
-  [/^battery$/i, "Power & charging", "Battery"],
+  [/chartplotter|multifunction display/i, "Multifunction display"],
+  [/autopilot computer/i, "Autopilot computer"],
+  [/compass|magnetic heading/i, "Compass"],
+  [/weather station/i, "Weather station"],
+  [/multisensor/i, "Multisensor"],
+  [/tank|level sender/i, "Tank sender"],
+  [/digital switching|switching module/i, "Digital switching module"],
+  [/subwoofer/i, "Subwoofer"],
+  [/tower speaker/i, "Tower speakers"],
+  [/amplifier/i, "Amplifier"],
+  [/stereo/i, "Stereo"],
+  [/propulsion control|throttle control/i, "Engine controls"],
+  [/engine control unit/i, "Engine control unit"],
+  [/engine gateway/i, "Engine gateway"],
+  [/diesel engine/i, "Diesel engine"],
+  [/battery monitor/i, "Battery monitor"],
+  [/solar charge/i, "Solar charge controller"],
+  [/DC-DC battery charger/i, "DC-DC charger"],
+  [/AC battery charger/i, "AC battery charger"],
+  [/sensor/i, "Sensor"],
+  [/^battery$/i, "Battery"],
 ];
 
 const positive = n => Number.isFinite(n) && n > 0;
@@ -80,15 +81,10 @@ function ratings(specs, gaps) {
     if (text) facts[label] = text;
   }
 
-  for (const axis of ["Width", "Height", "Depth", "Diameter"]) {
-    // Some product listings disagree with the installation manual (e.g. NSX width).
-    if (!get(`publishedProductRatings.${axis.toLowerCase()}`)) {
-      measurement(`Overall ${axis.toLowerCase()}`, "mm", `dimensions.overall${axis}`);
-    }
-    measurement(`Case ${axis.toLowerCase()}`, "mm", `dimensions.case${axis}`);
-  }
   measurement("Weight", "kg", "dimensions.mass", "dimensions.displayMass", "dimensions.moduleMass");
-  measurement("Network load", "LEN", "electrical.networkLoad", "ports.network.load");
+  const port = specs?.ports?.find?.(item => item.details?.load);
+  const networkLoad = get("electrical.networkLoad") ?? port?.details.load;
+  if (networkLoad?.unit === "LEN" && positive(networkLoad.value)) facts["Network load"] = `${networkLoad.value} LEN`;
   measurement("Nominal capacity", "Ah", "battery.nominalCapacity");
   measurement("Nominal energy", "Wh", "battery.nominalEnergy");
   measurement("Rated charge current", "A", "charging.ratedChargeCurrent");
@@ -125,18 +121,20 @@ export function metadata(manufacturer, model, device) {
   const { identity = {}, specifications, gaps = [], description, functions = [], protocols = [] } = device;
   const productType = identity.category === "NA" ? undefined : identity.category;
   const product = productType ?? description?.split(". ")[0] ?? functions[0] ?? model;
-  const [, category, kind] = types.find(([pattern]) => pattern.test(product)) ??
-    [null, "Other", productType ?? functions[0] ?? "Marine equipment"];
+  const [, kind] = types.find(([pattern]) => pattern.test(product)) ?? [null, productType ?? functions[0] ?? "Marine equipment"];
+  const category = device.category ?? "Other";
   const messages = deviceMessages(device);
   const pgns = messages.map(message => message.number);
-  const pgnScope = specifications?.nmea2000?.scope ?? specifications?.ports?.network?.pgns?.scope
-    ?? specifications?.navigation?.nmea2000?.scope ?? specifications?.network?.scope;
+  const pgnScope = specifications?.nmea2000?.scope;
+  const firmware = specifications?.nmea2000?.verified?.firmware ?? [];
+  const verified = messages.some(message => message.verified);
   const { facts, voltages } = ratings(specifications, gaps);
   // Keep the printed spellings and codes. Exclude research notes (which may
   // mention unrelated products, e.g. an explicitly excluded battery variant).
   const ids = [identity, identity.packages, identity.orderCodes, identity.bundles].flat().filter(Boolean);
+  const ports = Array.isArray(specifications?.ports) ? specifications.ports.map(port => port.name) : [];
   const keywords = [
-    manufacturer, model, category, kind, description, ...functions, ...protocols,
+    manufacturer, model, category, kind, description, ...functions, ...protocols, ...ports,
     ...ids.flatMap(id => [
       id.brand, id.manufacturer, id.model, id.productName, id.category, id.series, id.finish,
       id.sku, id.partNumber, id.mpn, id.gtin, id.gtin8, id.gtin12, id.gtin13, id.gtin14,
@@ -144,5 +142,8 @@ export function metadata(manufacturer, model, device) {
     ]),
     ...voltages, ...Object.values(facts), ...pgns.map(n => `PGN ${n} ${pgnName(n)}`),
   ].flat().filter(v => v && v !== "NA" && typeof v !== "object").join(" ");
-  return { category, kind, voltages, pgns, pgnScope, messages, related: relatedMessages(device), keywords, facts };
+  return {
+    category, kind, voltages, pgns, pgnScope, firmware, verified, ports, messages,
+    related: relatedMessages(device), keywords, facts,
+  };
 }

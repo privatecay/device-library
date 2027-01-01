@@ -4,7 +4,7 @@
     "model": "Smart IP43 Charger 12/30 (3) 120–240 V",
     "category": "AC battery charger, three outputs",
     "status": "published",
-    "sourceIds": ["drawingUniversal","manual","sheet"],
+    "sourceIds": ["drawingUniversal", "manual", "sheet"],
     "partNumber": "PSC123053095",
     "verification": "modelConfirmed"
   },
@@ -68,7 +68,7 @@
       "caption": "120–240 V · Three outputs",
       "asset": "images/front.svg",
       "alt": "Blue Victron Smart IP43 12 V 30 A three-output charger with a mode button, charge-stage indicators, four recessed DC screws and two green control connectors.",
-      "sourceIds": ["product","drawingUniversal"],
+      "sourceIds": ["product", "drawingUniversal"],
       "referenceUrl": "https://www.victronenergy.com/upload/documents/Smart%20IP43%20Charger%2012V%2030A%203%20outputs%20%28top%29.png",
       "orientation": "Square to the upright labeled control face, terminals down. Victron calls this view top.",
       "creator": "Marine Equipment Library, original vector redraw",
@@ -86,82 +86,180 @@
       "reason": "Victron's top photograph shows the catalog front, not the edge opposite the terminals.",
       "asset": "NA"
     },
-    "left": {"sourceIds":["product"],"reason":"No verified variant-specific left photograph.","asset":"NA"},
-    "right": {"sourceIds":["product"],"reason":"12/50 (3) photograph excluded.","asset":"NA"},
-    "bottom": {"sourceIds":["product"],"reason":"No verified variant-specific bottom photograph.","asset":"NA"},
-    "back": {"sourceIds":["product"],"reason":"No verified variant-specific rear photograph.","asset":"NA"},
-    "axonometric": {"sourceIds":["product"],"reason":"Angled photo is not a verified orthogonal projection.","asset":"NA"}
+    "left": {
+      "sourceIds": ["product"],
+      "reason": "No verified variant-specific left photograph.",
+      "asset": "NA"
+    },
+    "right": {"sourceIds": ["product"], "reason": "12/50 (3) photograph excluded.", "asset": "NA"},
+    "bottom": {
+      "sourceIds": ["product"],
+      "reason": "No verified variant-specific bottom photograph.",
+      "asset": "NA"
+    },
+    "back": {
+      "sourceIds": ["product"],
+      "reason": "No verified variant-specific rear photograph.",
+      "asset": "NA"
+    },
+    "axonometric": {
+      "sourceIds": ["product"],
+      "reason": "Angled photo is not a verified orthogonal projection.",
+      "asset": "NA"
+    }
   },
+  "capabilities": {"Shore power charging": ["manual", "sheet"], "Power supply": ["manual"]},
   "specifications": {
-    "sourceIds": ["drawingUniversal","manual","sheet"],
+    "sourceIds": ["drawingUniversal", "manual", "sheet"],
     "dimensions": {
-      "sourceIds": ["drawingUniversal","manual","sheet"],
-      "drawingWidth": {"value":248.5,"unit":"mm"},
-      "drawingHeight": {"value":179.6,"unit":"mm"},
-      "drawingDepth": {"value":108,"unit":"mm"},
-      "horizontalPitch": {"value":226.5,"unit":"mm"},
-      "verticalPitch": {"value":100.4,"unit":"mm"},
-      "manualWidth": {"value":249,"unit":"mm"},
-      "manualHeight": {"value":180,"unit":"mm"},
-      "manualDepth": {"value":116,"unit":"mm"},
-      "mass": {"value":2.7,"unit":"kg"}
+      "sourceIds": ["drawingUniversal", "manual", "sheet"],
+      "drawingWidth": {"value": 248.5, "unit": "mm"},
+      "drawingHeight": {"value": 179.6, "unit": "mm"},
+      "drawingDepth": {"value": 108, "unit": "mm"},
+      "horizontalPitch": {"value": 226.5, "unit": "mm"},
+      "verticalPitch": {"value": 100.4, "unit": "mm"},
+      "manualWidth": {"value": 249, "unit": "mm"},
+      "manualHeight": {"value": 180, "unit": "mm"},
+      "manualDepth": {"value": 116, "unit": "mm"},
+      "mass": {"value": 2.7, "unit": "kg"}
     },
     "input": {
       "sourceIds": ["manual"],
-      "nominalAc": {"min":120,"max":240,"unit":"V"},
-      "operatingAc": {"min":85,"max":250,"unit":"V"},
-      "startupAc": {"min":90,"unit":"V"},
-      "fullPowerAc": {"min":100,"unit":"V"},
-      "frequency": {"min":45,"max":65,"unit":"Hz"},
-      "alternativeDcSupply": {"min":90,"max":375,"unit":"V"},
-      "powerFactor": {"min":0.99,"exclusiveMin":true,"unit":"1"},
-      "maximumEfficiency230Vac": {"value":95,"unit":"%"},
-      "maximumEfficiency120Vac": {"value":93,"unit":"%"}
+      "nominalAc": {"min": 120, "max": 240, "unit": "V"},
+      "operatingAc": {"min": 85, "max": 250, "unit": "V"},
+      "startupAc": {"min": 90, "unit": "V"},
+      "fullPowerAc": {"min": 100, "unit": "V"},
+      "frequency": {"min": 45, "max": 65, "unit": "Hz"},
+      "alternativeDcSupply": {"min": 90, "max": 375, "unit": "V"},
+      "powerFactor": {"min": 0.99, "exclusiveMin": true, "unit": "1"},
+      "maximumEfficiency230Vac": {"value": 95, "unit": "%"},
+      "maximumEfficiency120Vac": {"value": 93, "unit": "%"}
     },
     "outputs": {
-      "sourceIds": ["manual","sheet"],
-      "nominalBatteryDc": {"value":12,"unit":"V"},
-      "banks": {"min":1,"max":3,"unit":"banks"},
+      "sourceIds": ["manual", "sheet"],
+      "nominalBatteryDc": {"value": 12, "unit": "V"},
+      "banks": {"min": 1, "max": 3, "unit": "banks"},
       "sharing": "FET-isolated positive outputs, common negative bus. One charging algorithm, not independently regulated. Each may supply full current but the combined limit applies. No separate 1+1 starter output.",
-      "singleBankCurrent": {"max":30,"unit":"A"},
-      "totalNormal": {"max":30,"unit":"A"},
-      "totalLow": {"max":15,"unit":"A"},
-      "backDrain": {"max":1,"exclusiveMax":true,"unit":"mA"},
+      "singleBankCurrent": {"max": 30, "unit": "A"},
+      "totalNormal": {"max": 30, "unit": "A"},
+      "totalLow": {"max": 15, "unit": "A"},
+      "backDrain": {"max": 1, "exclusiveMax": true, "unit": "mA"},
       "protection": "Short-circuit shutdown, thermal derating, reverse polarity blows non-replaceable internal fuse."
     },
     "charging": {
-      "sourceIds": ["manual","sheet"],
+      "sourceIds": ["manual", "sheet"],
       "algorithm": "Six-stage adaptive for lead-acid, three-stage for lithium. Configurable power supply mode.",
-      "normal": {"absorption":{"value":14.4,"unit":"V"},"float":{"value":13.8,"unit":"V"},"storage":{"value":13.2,"unit":"V"}},
-      "high": {"absorption":{"value":14.7,"unit":"V"},"float":{"value":13.8,"unit":"V"},"storage":{"value":13.2,"unit":"V"}},
-      "lithium": {"absorption":{"value":14.2,"unit":"V"},"float":"Not applicable","storage":{"value":13.5,"unit":"V"}},
-      "temperatureCompensation": {"value":-16,"unit":"mV/°C","conditions":"Not Li-ion"},
-      "recommendedCapacity": {"max":300,"unit":"Ah"},
-      "leadNormalCapacity": {"min":120,"unit":"Ah"},
-      "leadLowCapacity": {"min":60,"unit":"Ah"},
-      "lithiumNormalCapacity": {"min":60,"unit":"Ah"},
-      "lithiumLowCapacity": {"min":30,"unit":"Ah"}
+      "normal": {
+        "absorption": {"value": 14.4, "unit": "V"},
+        "float": {"value": 13.8, "unit": "V"},
+        "storage": {"value": 13.2, "unit": "V"}
+      },
+      "high": {
+        "absorption": {"value": 14.7, "unit": "V"},
+        "float": {"value": 13.8, "unit": "V"},
+        "storage": {"value": 13.2, "unit": "V"}
+      },
+      "lithium": {
+        "absorption": {"value": 14.2, "unit": "V"},
+        "float": "Not applicable",
+        "storage": {"value": 13.5, "unit": "V"}
+      },
+      "temperatureCompensation": {"value": -16, "unit": "mV/°C", "conditions": "Not Li-ion"},
+      "recommendedCapacity": {"max": 300, "unit": "Ah"},
+      "leadNormalCapacity": {"min": 120, "unit": "Ah"},
+      "leadLowCapacity": {"min": 60, "unit": "Ah"},
+      "lithiumNormalCapacity": {"min": 60, "unit": "Ah"},
+      "lithiumLowCapacity": {"min": 30, "unit": "Ah"}
     },
-    "ports": {
-      "sourceIds": ["manual","sheet"],
-      "ac": "IEC 320 C14 inlet with retaining clip; separately ordered cable; earthed outlet required.",
-      "positive1": "Battery bank 1 DC positive",
-      "positive2": "Battery bank 2 DC positive",
-      "positive3": "Battery bank 3 DC positive",
-      "negative": "DC return to common negative bus",
-      "veDirect": "Wired monitoring and configuration",
-      "remote": "Two poles H/L with factory bridge. Switch, relay or BMS contact across H/L; open and floating disables charging. See unresolved L logic.",
-      "relay": {
-        "type": "Programmable SPDT NO/C/NC; requires AC and charging enabled.",
-        "acVoltage": {"max":250,"unit":"V"},
-        "acCurrent": {"max":5,"unit":"A"},
-        "dcVoltage": {"max":28,"unit":"V"},
-        "dcCurrent": {"max":5,"unit":"A"}
+    "ports": [
+      {
+        "id": "veDirect",
+        "name": "VE.Direct",
+        "connector": "VE.Direct socket",
+        "quantity": 1,
+        "protocols": ["VE.Direct"],
+        "carries": "Wired monitoring and configuration. A Victron GX device can republish it as NMEA 2000.",
+        "sourceIds": ["manual", "gx"],
+        "viaGateway": ["NMEA 2000"],
+        "details": {"note": "Wired monitoring and configuration"}
+      },
+      {
+        "id": "bluetooth",
+        "name": "Bluetooth",
+        "connector": "Wireless",
+        "quantity": 1,
+        "protocols": ["Bluetooth", "VE.Smart Networking"],
+        "carries": "VictronConnect setup and monitoring, remote sensing and synchronised charging.",
+        "sourceIds": ["manual", "sheet"]
+      },
+      {
+        "id": "ac",
+        "name": "AC input",
+        "connector": "IEC 320 C14",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "AC supply through a separately ordered cord.",
+        "sourceIds": ["manual", "sheet"],
+        "details": {
+          "inlet": "IEC 320 C14 inlet with retaining clip; separately ordered cable; earthed outlet required."
+        }
+      },
+      {
+        "id": "outputs",
+        "name": "Battery outputs",
+        "connector": "Screw terminal",
+        "quantity": 3,
+        "protocols": [],
+        "carries": "Positive outputs to three battery banks.",
+        "sourceIds": ["manual", "sheet"],
+        "details": {
+          "bank1": "Battery bank 1 DC positive",
+          "bank2": "Battery bank 2 DC positive",
+          "bank3": "Battery bank 3 DC positive"
+        }
+      },
+      {
+        "id": "negative",
+        "name": "Common negative",
+        "connector": "Screw terminal",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "Shared DC return.",
+        "sourceIds": ["manual"],
+        "details": {"terminal": "DC return to common negative bus"}
+      },
+      {
+        "id": "remote",
+        "name": "Remote on/off",
+        "connector": "Two-pole H/L terminal",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "Switch, relay or BMS contact that enables charging.",
+        "sourceIds": ["manual"],
+        "details": {
+          "contact": "Two poles H/L with factory bridge. Switch, relay or BMS contact across H/L; open and floating disables charging. See unresolved L logic."
+        }
+      },
+      {
+        "id": "relay",
+        "name": "Programmable relay",
+        "connector": "NO/C/NC terminal",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "Dry changeover contact for alarms or status.",
+        "sourceIds": ["manual", "sheet"],
+        "details": {
+          "type": "Programmable SPDT NO/C/NC; requires AC and charging enabled.",
+          "acVoltage": {"max": 250, "unit": "V"},
+          "acCurrent": {"max": 5, "unit": "A"},
+          "dcVoltage": {"max": 28, "unit": "V"},
+          "dcCurrent": {"max": 5, "unit": "A"}
+        }
       }
-    },
+    ],
     "nmea2000": {
-      "sourceIds": ["manual","gx","gxData","veDirect"],
-      "scope": "Requires a VE.Direct connection to a Victron GX with NMEA 2000-out enabled. Monitoring and control require shore power. The lab simulates three monitored outputs, not AC input data or control commands.",
+      "sourceIds": ["manual", "gx", "gxData", "veDirect"],
+      "scope": "Requires a VE.Direct connection to a Victron GX with NMEA 2000-out enabled. Monitoring and control require shore power.",
       "gatewayPgnFields": {
         "60928": "GX address claim for the virtual device.",
         "127508": "GX Battery Status voltage and current per charging output. The three-output model uses default instances 0, 1 and 2 for banks 1, 2 and 3. All three share the 30 A limit in normal mode."
@@ -169,51 +267,73 @@
       "transmissionIntervals": "NA"
     },
     "wireless": {
-      "sourceIds": ["manual","sheet"],
-      "protocol": "Bluetooth / VictronConnect, VE.Smart Networking remote sensing and synchronised charging with matching charger settings",
-      "frequency": {"min":2402,"max":2480,"unit":"MHz"},
-      "power": {"value":4,"unit":"dBm"}
+      "sourceIds": ["manual", "sheet"],
+      "frequency": {"min": 2402, "max": 2480, "unit": "MHz"},
+      "power": {"value": 4, "unit": "dBm"}
     },
     "wiring": {
       "sourceIds": ["manual"],
       "protection": "Inline DC fuse or circuit breaker at each connected bank as close to battery as practical. Derated conductor ampacity must exceed both normal current and device rating.",
-      "terminalCapacity": {"value":16,"unit":"mm²","original":"Rising-clamp screw terminals, 16 mm² / AWG6"},
-      "batteryTerminalTorque": {"value":2.4,"unit":"N·m"},
+      "terminalCapacity": {
+        "value": 16,
+        "unit": "mm²",
+        "original": "Rising-clamp screw terminals, 16 mm² / AWG6"
+      },
+      "batteryTerminalTorque": {"value": 2.4, "unit": "N·m"},
       "conductor": "Flexible class 5 or 6 fine multi-stranded oxygen-free copper, unbundled and unenclosed for table values. One-way distance, double for circuit length. Retain published boundary overlaps.",
-      "strandDiameter": {"max":0.4,"unit":"mm"},
-      "strandArea": {"max":0.125,"unit":"mm²"},
-      "insulationRating": {"min":90,"unit":"°C","conditions":"105 °C preferred"},
-      "tableAmbient": {"value":30,"unit":"°C"},
-      "voltageDrop": {"max":3,"unit":"%","conditions":"At maximum normal current"},
+      "strandDiameter": {"max": 0.4, "unit": "mm"},
+      "strandArea": {"max": 0.125, "unit": "mm²"},
+      "insulationRating": {"min": 90, "unit": "°C", "conditions": "105 °C preferred"},
+      "tableAmbient": {"value": 30, "unit": "°C"},
+      "voltageDrop": {"max": 3, "unit": "%", "conditions": "At maximum normal current"},
       "minimumCableByLength": [
-        {"length":{"max":1500,"exclusiveMax":true,"unit":"mm","original":"<1.5 m"},"area":{"min":10,"unit":"mm²"},"gauge":"8 AWG"},
-        {"length":{"min":1500,"max":3000,"unit":"mm","original":"1.5–3.0 m"},"area":{"min":10,"unit":"mm²"},"gauge":"8 AWG"},
-        {"length":{"min":3000,"max":4500,"unit":"mm","original":"3.0–4.5 m"},"area":{"min":16,"unit":"mm²"},"gauge":"6 AWG"},
-        {"length":{"min":4500,"max":6000,"unit":"mm","original":"4.5–6.0 m"},"guidance":"Not recommended"}
+        {
+          "length": {"max": 1500, "exclusiveMax": true, "unit": "mm", "original": "<1.5 m"},
+          "area": {"min": 10, "unit": "mm²"},
+          "gauge": "8 AWG"
+        },
+        {
+          "length": {"min": 1500, "max": 3000, "unit": "mm", "original": "1.5–3.0 m"},
+          "area": {"min": 10, "unit": "mm²"},
+          "gauge": "8 AWG"
+        },
+        {
+          "length": {"min": 3000, "max": 4500, "unit": "mm", "original": "3.0–4.5 m"},
+          "area": {"min": 16, "unit": "mm²"},
+          "gauge": "6 AWG"
+        },
+        {
+          "length": {"min": 4500, "max": 6000, "unit": "mm", "original": "4.5–6.0 m"},
+          "guidance": "Not recommended"
+        }
       ],
       "branchFuseRating": "NA",
       "acBreakerRating": "NA",
       "interruptCapacity": "NA"
     },
     "mounting": {
-      "sourceIds": ["manual","drawingUniversal"],
+      "sourceIds": ["manual", "drawingUniversal"],
       "orientation": "Vertical with terminals down, integrated heat sink flanges on non-flammable surface. Ventilate; never over the battery or sealed in with it. Protect from water, moisture, dust and flammable gases.",
-      "clearanceAround": {"min":100,"unit":"mm","original":"10 cm (quick start)"},
+      "clearanceAround": {"min": 100, "unit": "mm", "original": "10 cm (quick start)"},
       "fasteners": 4,
-      "fastenerDiameter": {"max":5,"unit":"mm","conditions":"Approximate thread OD, pan/flange head, not countersunk."}
+      "fastenerDiameter": {
+        "max": 5,
+        "unit": "mm",
+        "conditions": "Approximate thread OD, pan/flange head, not countersunk."
+      }
     },
     "environment": {
-      "sourceIds": ["manual","sheet"],
+      "sourceIds": ["manual", "sheet"],
       "housing": "Aluminium, RAL 5012 blue",
       "ingress": "IP43",
-      "humidity": {"max":95,"unit":"%"},
-      "operatingTemperature": {"min":-20,"max":60,"unit":"°C"},
-      "fullCurrentTemperature": {"max":40,"unit":"°C"},
-      "manualRemainingCurrentAt60C": {"value":25,"unit":"%","sourceIds":["manual"]},
-      "datasheetRemainingCurrentAt60C": {"value":20,"unit":"%","sourceIds":["sheet"]},
-      "safety": ["EN 60335-1","EN 60335-2-29"],
-      "emissions": ["EN 55014-1","EN 61000-6-3","EN 61000-3-2"],
-      "immunity": ["EN 55014-2","EN 61000-6-1","EN 61000-6-2","EN 61000-3-3"]
+      "humidity": {"max": 95, "unit": "%"},
+      "operatingTemperature": {"min": -20, "max": 60, "unit": "°C"},
+      "fullCurrentTemperature": {"max": 40, "unit": "°C"},
+      "manualRemainingCurrentAt60C": {"value": 25, "unit": "%", "sourceIds": ["manual"]},
+      "datasheetRemainingCurrentAt60C": {"value": 20, "unit": "%", "sourceIds": ["sheet"]},
+      "safety": ["EN 60335-1", "EN 60335-2-29"],
+      "emissions": ["EN 55014-1", "EN 61000-6-3", "EN 61000-3-2"],
+      "immunity": ["EN 55014-2", "EN 61000-6-1", "EN 61000-6-2", "EN 61000-3-3"]
     }
   },
   "gaps": [
@@ -221,20 +341,20 @@
       "field": "specifications.nmea2000.transmissionIntervals",
       "status": "notPublished",
       "reason": "The GX manual documents AC charger instances but no complete Smart IP43 PGN, command or rate table. Do not substitute the Skylla table.",
-      "sourceIds": ["gx","gxData"],
+      "sourceIds": ["gx", "gxData"],
       "value": "NA"
     },
     {
       "field": "specifications.dimensions",
       "status": "unverified",
       "reason": "Drawing shows 108 mm depth; manual and sheet state 116 mm. Confirm datum, protrusions and connected clearance before fitting.",
-      "sourceIds": ["drawingUniversal","manual","sheet"]
+      "sourceIds": ["drawingUniversal", "manual", "sheet"]
     },
     {
       "field": "specifications.environment",
       "status": "unverified",
       "reason": "Both specify linear derating above 40 °C but disagree on remaining current at 60 °C. Obtain revision-specific confirmation.",
-      "sourceIds": ["manual","sheet"]
+      "sourceIds": ["manual", "sheet"]
     },
     {
       "field": "specifications.ports.remote",
@@ -246,14 +366,14 @@
       "field": "specifications.wiring",
       "status": "notPublished",
       "reason": "No numeric branch fuse rating, interrupt capacity, trip curve or AC breaker size found in §§5 or 9. Do not derive from output current.",
-      "sourceIds": ["manual","sheet"],
+      "sourceIds": ["manual", "sheet"],
       "value": "NA"
     },
     {
       "field": "views",
       "status": "unverified",
       "reason": "No complete variant-specific photographic projection set; the angled photo obscures the AC inlet.",
-      "sourceIds": ["product","drawingUniversal"]
+      "sourceIds": ["product", "drawingUniversal"]
     }
   ]
 }

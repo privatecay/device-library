@@ -4,7 +4,7 @@
     "model": "SmartSolar MPPT 100/30",
     "category": "Solar charge controller",
     "status": "published",
-    "sourceIds": ["drawing","smartManual"],
+    "sourceIds": ["drawing", "smartManual"],
     "partNumber": "SCC110030210",
     "verification": "modelConfirmed"
   },
@@ -83,7 +83,7 @@
       "status": "approved",
       "asset": "images/front.svg",
       "alt": "Blue Victron SmartSolar MPPT 100/30 charge controller, with three charge indicators at right and four battery and PV screws below the orange stripe.",
-      "sourceIds": ["smartGallery","drawing"],
+      "sourceIds": ["smartGallery", "drawing"],
       "referenceUrl": "https://www.victronenergy.com/upload/documents/SmartSolar%20MPPT%20100-30%20%28top%29.png",
       "orientation": "Upright label and charge indicators, terminals down. Victron calls this view top.",
       "creator": "Marine Equipment Library, original vector redraw",
@@ -117,106 +117,179 @@
       "status": "approved",
       "asset": "images/bottom.svg",
       "alt": "SmartSolar terminal edge with a ground screw at left, four wire openings, VE.Direct socket, rotary selector and black cooling fins.",
-      "sourceIds": ["smartGallery","drawing","smartManual"],
+      "sourceIds": ["smartGallery", "drawing", "smartManual"],
       "referenceUrl": "https://www.victronenergy.com/upload/documents/SmartSolar%20MPPT%20100-30%20%28conn%29.png",
       "orientation": "Looking up at the connection edge with the labeled cover above the heat sink.",
       "creator": "Marine Equipment Library, original vector redraw",
       "permission": "Original catalog illustration; reference photo not redistributed.",
       "notes": "Connector detail from the 100/30 photo, projected square-on using the drawing's terminal elevation. Selector position is illustrative, not a charging recommendation."
     },
-    "back": {"sourceIds":["smartGallery"],"reason":"No verified rear photo.","asset":"NA"},
-    "axonometric": {"sourceIds":["smartGallery"],"reason":"No verified axonometric projection.","asset":"NA"}
+    "back": {"sourceIds": ["smartGallery"], "reason": "No verified rear photo.", "asset": "NA"},
+    "axonometric": {
+      "sourceIds": ["smartGallery"],
+      "reason": "No verified axonometric projection.",
+      "asset": "NA"
+    }
   },
+  "capabilities": {"Solar charging": ["smartManual", "smartSheet"]},
   "specifications": {
     "dimensions": {
-      "sourceIds": ["drawing","smartManual"],
-      "drawingEnvelope": {"overallWidth":{"value":186,"unit":"mm"},"overallHeight":{"value":131,"unit":"mm"},"overallDepth":{"value":71,"unit":"mm"}},
-      "manualTable": {"width":{"value":186,"unit":"mm"},"height":{"value":130,"unit":"mm"},"depth":{"value":70,"unit":"mm"}},
-      "mass": {"value":1.3,"unit":"kg"},
+      "sourceIds": ["drawing", "smartManual"],
+      "drawingEnvelope": {
+        "overallWidth": {"value": 186, "unit": "mm"},
+        "overallHeight": {"value": 131, "unit": "mm"},
+        "overallDepth": {"value": 71, "unit": "mm"}
+      },
+      "manualTable": {
+        "width": {"value": 186, "unit": "mm"},
+        "height": {"value": 130, "unit": "mm"},
+        "depth": {"value": 70, "unit": "mm"}
+      },
+      "mass": {"value": 1.3, "unit": "kg"},
       "colour": "Blue RAL 5012"
     },
     "mounting": {
-      "sourceIds": ["drawing","smartManual"],
+      "sourceIds": ["drawing", "smartManual"],
       "orientation": "Vertical on non-flammable substrate, terminals down; never directly above battery. Fit optional WireBox base before mounting.",
       "mountingFeatures": 4,
-      "horizontalPitch": {"value":176,"unit":"mm"},
-      "verticalPitch": {"value":122,"unit":"mm"},
-      "topAndBottomClearanceEach": {"min":100,"unit":"mm","original":"10 cm"},
-      "batteryDistance": {"max":3000,"unit":"mm","original":"3 m"},
-      "recommendedAmbientDifferenceFromBattery": {"max":5,"unit":"°C","conditions":"Use direct battery temperature sensing for larger differences."}
+      "horizontalPitch": {"value": 176, "unit": "mm"},
+      "verticalPitch": {"value": 122, "unit": "mm"},
+      "topAndBottomClearanceEach": {"min": 100, "unit": "mm", "original": "10 cm"},
+      "batteryDistance": {"max": 3000, "unit": "mm", "original": "3 m"},
+      "recommendedAmbientDifferenceFromBattery": {
+        "max": 5,
+        "unit": "°C",
+        "conditions": "Use direct battery temperature sensing for larger differences."
+      }
     },
     "solarInput": {
       "sourceIds": ["smartManual"],
-      "openCircuitVoltageDc": {"max":100,"unit":"V","conditions":"Include cold-weather Voc rise."},
-      "shortCircuitCurrent": {"max":35,"unit":"A","conditions":"Excess Isc can cause damage if PV polarity is reversed."},
-      "startupAboveBattery": {"min":5,"exclusiveMin":true,"unit":"V"},
-      "runningAboveBattery": {"min":1,"unit":"V"},
+      "openCircuitVoltageDc": {"max": 100, "unit": "V", "conditions": "Include cold-weather Voc rise."},
+      "shortCircuitCurrent": {
+        "max": 35,
+        "unit": "A",
+        "conditions": "Excess Isc can cause damage if PV polarity is reversed."
+      },
+      "startupAboveBattery": {"min": 5, "exclusiveMin": true, "unit": "V"},
+      "runningAboveBattery": {"min": 1, "unit": "V"},
       "array": "Mono- or polycrystalline; no panel optimizers. Excess available power is limited; Voc and Isc limits still apply."
     },
     "charging": {
       "sourceIds": ["smartManual"],
-      "ratedChargeCurrent": {"value":30,"unit":"A"},
-      "maximumEfficiencyTable": {"value":98,"unit":"%"},
+      "ratedChargeCurrent": {"value": 30, "unit": "A"},
+      "maximumEfficiencyTable": {"value": 98, "unit": "%"},
       "algorithm": "Automatic battery voltage selection; adaptive multistage, eight presets or user-defined. Adjustable voltages. Equalization disabled by default.",
       "cases": [
         {
-          "batteryDc": {"value":12,"unit":"V"},
-          "nominalPvPower": {"value":440,"unit":"W"},
-          "selfConsumption": {"value":30,"unit":"mA"},
-          "absorption": {"value":14.4,"unit":"V"},
-          "float": {"value":13.8,"unit":"V"},
-          "equalizationTable": {"value":16.2,"unit":"V"},
-          "temperatureCompensation": {"value":-16,"unit":"mV/°C"}
+          "batteryDc": {"value": 12, "unit": "V"},
+          "nominalPvPower": {"value": 440, "unit": "W"},
+          "selfConsumption": {"value": 30, "unit": "mA"},
+          "absorption": {"value": 14.4, "unit": "V"},
+          "float": {"value": 13.8, "unit": "V"},
+          "equalizationTable": {"value": 16.2, "unit": "V"},
+          "temperatureCompensation": {"value": -16, "unit": "mV/°C"}
         },
         {
-          "batteryDc": {"value":24,"unit":"V"},
-          "nominalPvPower": {"value":880,"unit":"W"},
-          "selfConsumption": {"value":20,"unit":"mA"},
-          "absorption": {"value":28.8,"unit":"V"},
-          "float": {"value":27.6,"unit":"V"},
-          "equalizationTable": {"value":28.8,"unit":"V","conditions":"As printed in SmartSolar §9.1; unverified, not a setting recommendation."},
-          "temperatureCompensation": {"value":-32,"unit":"mV/°C"}
+          "batteryDc": {"value": 24, "unit": "V"},
+          "nominalPvPower": {"value": 880, "unit": "W"},
+          "selfConsumption": {"value": 20, "unit": "mA"},
+          "absorption": {"value": 28.8, "unit": "V"},
+          "float": {"value": 27.6, "unit": "V"},
+          "equalizationTable": {
+            "value": 28.8,
+            "unit": "V",
+            "conditions": "As printed in SmartSolar §9.1; unverified, not a setting recommendation."
+          },
+          "temperatureCompensation": {"value": -32, "unit": "mV/°C"}
         }
       ]
     },
-    "ports": {
-      "sourceIds": ["smartManual"],
-      "chassis": "A: ground screw; chassis isolated from positive and negative terminals",
-      "battery": "B: battery positive and negative screw terminals",
-      "pv": "C: PV array positive and negative screw terminals",
-      "veDirect": "D: one VE.Direct socket, shared by data accessories or configurable TX/RX functions; optional TX digital output cable for virtual load control, no physical load output.",
-      "indicators": "E: LEDs",
-      "selector": "F: rotary switch"
-    },
+    "ports": [
+      {
+        "id": "veDirect",
+        "name": "VE.Direct",
+        "connector": "VE.Direct socket",
+        "quantity": 1,
+        "protocols": ["VE.Direct"],
+        "carries": "Monitoring and settings, or configurable TX/RX functions. A Victron GX device can republish it as NMEA 2000. A veKonvert can also translate it.",
+        "sourceIds": ["smartManual", "gx", "veKonvert"],
+        "viaGateway": ["NMEA 2000"],
+        "details": {
+          "note": "D: one VE.Direct socket, shared by data accessories or configurable TX/RX functions; optional TX digital output cable for virtual load control, no physical load output."
+        }
+      },
+      {
+        "id": "bluetooth",
+        "name": "Bluetooth",
+        "connector": "Wireless",
+        "quantity": 1,
+        "protocols": ["Bluetooth", "VE.Smart Networking"],
+        "carries": "VictronConnect setup and monitoring, and shared sensing.",
+        "sourceIds": ["smartManual", "smartSheet"]
+      },
+      {
+        "id": "pv",
+        "name": "PV input",
+        "connector": "Screw terminal",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "Solar array positive and negative.",
+        "sourceIds": ["smartManual"],
+        "details": {"terminals": "C: PV array positive and negative screw terminals"}
+      },
+      {
+        "id": "battery",
+        "name": "Battery",
+        "connector": "Screw terminal",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "Battery positive and negative.",
+        "sourceIds": ["smartManual"],
+        "details": {"terminals": "B: battery positive and negative screw terminals"}
+      },
+      {
+        "id": "chassis",
+        "name": "Chassis ground",
+        "connector": "Ground screw",
+        "quantity": 1,
+        "protocols": [],
+        "carries": "Safety earth.",
+        "sourceIds": ["smartManual"],
+        "details": {"terminal": "A: ground screw; chassis isolated from positive and negative terminals"}
+      }
+    ],
     "wiring": {
       "sourceIds": ["smartManual"],
-      "batteryFuse": {"min":35,"max":40,"unit":"A","conditions":"C22.2 compliance required in Canada."},
-      "terminalCapacity": {"value":16,"unit":"mm²","original":"16 mm² / AWG6"},
-      "batteryAndPvTorque": {"value":1.6,"unit":"N·m"},
+      "batteryFuse": {"min": 35, "max": 40, "unit": "A", "conditions": "C22.2 compliance required in Canada."},
+      "terminalCapacity": {"value": 16, "unit": "mm²", "original": "16 mm² / AWG6"},
+      "batteryAndPvTorque": {"value": 1.6, "unit": "N·m"},
       "conductor": "Flexible multi-stranded copper; terminal capacity is not a run-length sizing recommendation.",
-      "strandDiameter": {"max":0.4,"unit":"mm"},
-      "strandArea": {"max":0.125,"unit":"mm²","original":"AWG26"},
+      "strandDiameter": {"max": 0.4, "unit": "mm"},
+      "strandArea": {"max": 0.125, "unit": "mm²", "original": "AWG26"},
       "grounding": "Single system ground near battery, positive or negative. Ground PV frame, not PV conductors. No internal ground fault protection; see §4.4 for US external GFPD requirement.",
       "protection": "Provide PV isolation per §4.3. PV reverse polarity and reverse current protection, output short-circuit and thermal protection.",
       "minimumCableByLength": "NA",
       "pvBranchFuseRating": "NA"
     },
     "environment": {
-      "sourceIds": ["smartManual","smartSheet"],
-      "operatingTemperature": {"min":-30,"max":60,"unit":"°C"},
-      "fullOutputTemperature": {"max":40,"unit":"°C","conditions":"Fanless; current derates above this limit."},
-      "altitude": {"max":5000,"unit":"m"},
-      "fullOutputAltitude": {"max":2000,"unit":"m"},
-      "humidity": {"max":95,"unit":"%","conditions":"Non-condensing"},
+      "sourceIds": ["smartManual", "smartSheet"],
+      "operatingTemperature": {"min": -30, "max": 60, "unit": "°C"},
+      "fullOutputTemperature": {
+        "max": 40,
+        "unit": "°C",
+        "conditions": "Fanless; current derates above this limit."
+      },
+      "altitude": {"max": 5000, "unit": "m"},
+      "fullOutputAltitude": {"max": 2000, "unit": "m"},
+      "humidity": {"max": 95, "unit": "%", "conditions": "Non-condensing"},
       "environmentClass": "Indoor type 1, unconditioned; PD3 for 100/30",
       "electronicsIngress": "IP43",
       "connectionAreaIngress": "IP22",
-      "safety": ["EN/IEC 62109-1","UL 1741","CSA C22.2"]
+      "safety": ["EN/IEC 62109-1", "UL 1741", "CSA C22.2"]
     },
-    "interfaces": {"sourceIds":["smartManual","smartSheet"],"bluetooth":"Built-in Bluetooth Smart for VictronConnect; VE.Direct available separately."},
     "nmea2000": {
-      "sourceIds": ["smartManual","veDirect","veKonvert","gx","gxData"],
-      "scope": "VE.Direct via Victron GX with NMEA 2000-out enabled or Digital Yacht veKonvert. Not native VE.Can. The lab models the GX two-instance mapping; charging current is not net battery current.",
+      "sourceIds": ["smartManual", "veDirect", "veKonvert", "gx", "gxData"],
+      "scope": "VE.Direct via Victron GX with NMEA 2000-out enabled or Digital Yacht veKonvert. Not native VE.Can. GX uses two instances; charging current is not net battery current.",
       "gatewayPgnFields": {
         "60928": "GX virtual-device address claim.",
         "127506": "GX DC Detailed Status: Battery for charging output, Solar Cell for PV input. veKonvert separately documents DC type MPPT.",
@@ -230,21 +303,21 @@
     {
       "field": "specifications.nmea2000.transmissionIntervals",
       "status": "notPublished",
-      "reason": "The manuals do not establish model-specific GX rates or the veKonvert proprietary solar field layout. The lab does not emit 130900.",
-      "sourceIds": ["veKonvert","gx","gxData"],
+      "reason": "The manuals do not establish model-specific GX rates or the veKonvert proprietary solar field layout.",
+      "sourceIds": ["veKonvert", "gx", "gxData"],
       "value": "NA"
     },
     {
       "field": "specifications.dimensions",
       "status": "unverified",
       "reason": "Drawing differs from the manual in height and depth. Confirm mounting detail A and connected clearance before fitting.",
-      "sourceIds": ["drawing","smartManual"]
+      "sourceIds": ["drawing", "smartManual"]
     },
     {
       "field": "specifications.charging",
       "status": "unverified",
       "reason": "The 24 V equalization entry matches absorption in the manual; verify the preset. The sheet describes efficiency above 98% but tabulates 98%.",
-      "sourceIds": ["smartManual","smartSheet"]
+      "sourceIds": ["smartManual", "smartSheet"]
     },
     {
       "field": "specifications.wiring",
@@ -257,7 +330,7 @@
       "field": "views",
       "status": "unverified",
       "reason": "Side photos are angled; the remaining projections lack square-on photographic references.",
-      "sourceIds": ["smartGallery","drawing"]
+      "sourceIds": ["smartGallery", "drawing"]
     }
   ]
 }

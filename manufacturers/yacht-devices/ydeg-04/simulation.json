@@ -12,10 +12,10 @@
       "max": 65,
       "step": 0.1
     },
-    "oil": {
-      "label": "Oil temperature (°C)",
+    "coolant": {
+      "label": "Coolant temperature (°C)",
       "min": -40,
-      "max": 200,
+      "max": 150,
       "step": 0.1
     },
     "voltage": {
@@ -23,17 +23,11 @@
       "min": 0,
       "max": 32,
       "step": 0.01
-    },
-    "load": {
-      "label": "Engine load (%)",
-      "min": 0,
-      "max": 100,
-      "step": 1
     }
   },
   "deviceClass": 50,
   "deviceFunction": 160,
-  "productCode": 270,
+  "productCode": 11162,
   "instanceGroup": "engine",
   "engineCan": {
     "PROTOCOLS": "HYUNDAI",
@@ -45,9 +39,77 @@
     "values": {
       "rpm": 2450,
       "fuelRate": 22.5,
-      "oil": 92,
-      "voltage": 14.2,
-      "load": 58
+      "coolant": 78,
+      "voltage": 14.2
     }
-  }
+  },
+  "nodes": [
+    {
+      "modelId": "YDEG-04",
+      "deviceClass": 50,
+      "deviceFunction": 160,
+      "softwareVersion": "1.51 10/12/2025",
+      "modelVersion": "Engine Gateway / YACHTD.COM",
+      "messages": [
+        {
+          "pgn": 126993,
+          "periodMs": 60000,
+          "priority": 7,
+          "fields": {
+            "dataTransmitOffset": "00:10:00",
+            "sequenceCounter": "$sid",
+            "controller1State": "Error Active",
+            "equipmentStatus": "Operational"
+          }
+        },
+        {
+          "pgn": 127488,
+          "periodMs": 100,
+          "priority": 2,
+          "fields": {
+            "instance": "$instance",
+            "speed": 2450
+          },
+          "bind": {
+            "speed": "rpm"
+          }
+        },
+        {
+          "pgn": 127489,
+          "periodMs": 500,
+          "priority": 2,
+          "fields": {
+            "instance": "$instance",
+            "temperature": 351.15,
+            "alternatorPotential": 14.2,
+            "fuelRate": 22.5,
+            "reserved": 127,
+            "discreteStatus1": [],
+            "discreteStatus2": [],
+            "engineTorque": 0
+          },
+          "bind": {
+            "temperature": {
+              "value": "coolant",
+              "offset": 273.15
+            },
+            "alternatorPotential": "voltage",
+            "fuelRate": "fuelRate"
+          }
+        },
+        {
+          "pgn": 127508,
+          "periodMs": 1500,
+          "priority": 6,
+          "fields": {
+            "instance": "$instance",
+            "voltage": 14.2
+          },
+          "bind": {
+            "voltage": "voltage"
+          }
+        }
+      ]
+    }
+  ]
 }

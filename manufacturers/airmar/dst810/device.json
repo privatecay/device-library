@@ -2,18 +2,9 @@
   "manufacturer": "Airmar",
   "model": "DST810",
   "profile": "multisensor",
-  "description": "Through-hull multisensor with a paddlewheel, depth transducer and temperature sensor.",
-  "functions": [
-    "Depth",
-    "Speed through water",
-    "Water temperature"
-  ],
-  "protocols": [
-    "NMEA 2000"
-  ],
-  "simulatedPGNs": [
-    128267,
-    128259,
-    130312
-  ]
+  "description": "Through-hull multisensor with a paddlewheel, depth transducer, temperature sensor and attitude sensor, with Bluetooth calibration.",
+  "category": "Sensors",
+  "functions": ["Attitude", "Depth", "Speed through water", "Water temperature", "Distance log"],
+  "protocols": ["NMEA 2000", "Bluetooth"],
+  "simulatedPGNs": [128259, 128267, 128275, 130311, 130316]
 }

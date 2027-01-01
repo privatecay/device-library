@@ -24,8 +24,8 @@ simulator or Conn checkout is required. Run `npm run build` after edits
 and refresh. The generated `dist/` directory can be served under any base path.
 
 - Press `/` to search by model, alias, identifier, function, protocol or PGN.
-  Filters and search terms are saved in the URL. The voltage filter uses
-  documented supply ratings, not simulated readings.
+  Filter by category, manufacturer or capability. Filters and search terms are
+  saved in the URL.
 - Select **Compare** on two to four devices. The comparison URL includes the
   selected profiles. Device permalinks use `devices/<profile>/`, so keep IDs stable.
 - Metric/imperial display is a local preference. Converted quantities are
@@ -36,20 +36,30 @@ and refresh. The generated `dist/` directory can be served under any base path.
 - Branded products use [reviewed model-specific artwork](EQUIPMENT_SPEC.md#2-produce-the-image-set)
   marked `status: "approved"` in `views`. Only `front` is a primary image.
   Without one, the site shows a category icon, never a simulator substitute.
-  Only Generic fixtures use the simulator sprite. Remote photo references stay
+  Generic fixtures are not real equipment and are not shown on the website; they
+  stay in the data and feed. Remote photo references stay
   in the catalog records for research and are not published as site links.
   Off-site links open in a new window.
+
+### What the website shows
+
+- **Ports** come first on every device page: each physical and wireless
+  interface, its connector, protocols and what passes over it.
+- **Verified in a captured log**: one small mark beside a PGN that the device was
+  seen sending in a listen-only log. Documented numbers without it were not seen.
+  Receive lists are never marked.
+- **Tags** (category and capabilities) appear on device pages only and follow
+  [TAGGING.md](TAGGING.md).
+- **No dimensions.** Sourced values stay in the JSON files but are left off the
+  website and the published feed ([site/publish.js](site/publish.js)).
 
 ### NMEA 2000 PGNs
 
 Open the [PGN directory](https://privatecay.github.io/marine-equipment-library/pgns/) to search by decimal or hexadecimal
-number, name, field or device. Filter by native transmit/receive support,
-gateway translation or simulator output. Each `pgns/<number>/` page links
-back to the relevant devices. For example, [127508](https://privatecay.github.io/marine-equipment-library/pgns/127508/)
-shows the Control 1's native battery voltage field and the SmartShunt's
-gateway and simulated messages separately. **Reference only** links connect a
-documented function to a related standard field when the model's PGNs are
-unknown. They are excluded from device support counts and filters.
+number, name or field. Each `pgns/<number>/` page is a message reference only:
+it lists no equipment. Device pages link to every PGN they claim. **Reference
+only** rows connect a documented function to a related standard field when the
+model's PGNs are unknown.
 
 The site uses a local, reduced copy of [CANboat v10.0.0](https://github.com/canboat/canboat/tree/v10.0.0)
 ([Apache 2.0 and attribution](site/canboat-license.txt)), not the official NMEA
@@ -94,7 +104,7 @@ const sensor = catalog.manufacturers.Airmar.DST810;
 console.log(sensor.functions, simulations[sensor.profile].fields);
 
 const battery = catalog.manufacturers["Epoch Batteries"].DP12300H;
-console.log(battery.specifications.dimensions, battery.gaps);
+console.log(battery.specifications.ports, battery.gaps);
 ```
 
 `instruments.svg` contains original illustrations indexed by profile ID, each
@@ -121,6 +131,50 @@ captures. Missing temperature, state of charge and time remaining are encoded
 as unavailable. Sender product codes, timing, editor limits and initial
 readings are lab fixtures, not manufacturer identifiers or installation limits.
 
+### Message replay profiles
+
+A `simulation.json` with `nodes` tells a generic player which messages to send,
+so a simulator needs no code per device. It keeps the usual keys (`fields`,
+`deviceClass`, `deviceFunction`, `productCode`, `instanceGroup` and `defaults`)
+and adds:
+
+- `switchBank: true` when the device accepts 127502 switch control for its
+  127501 bank.
+- `nodes`: one entry per logical NMEA 2000 address the physical device claims,
+  in ascending observed address order. Node *i* is simulated at the base
+  address plus *i*. Each node has `modelId`, `deviceClass`, `deviceFunction`,
+  `softwareVersion`, an optional `modelVersion` and `messages`.
+
+The top-level `deviceClass` and `deviceFunction` repeat the first node, and
+`productCode` applies to every node. Each message has `pgn`, `periodMs`,
+`priority`, an optional `transport` and exactly one of `fields` or `data`:
+
+| Key | Meaning |
+| --- | --- |
+| `pgn` | The carried PGN, for example 129540, not 60160 or 60416. |
+| `periodMs` | Observed median interval for that address, PGN and variant, rounded. |
+| `priority` | Observed CAN priority. |
+| `transport` | `"bam"` sends with ISO TP (60416 BAM, then 60160 DT). Otherwise the PGN's usual single frame or fast packet. |
+| `fields` | canboatjs `toPgn` field object with camelCase ids in canboat SI units (radians, m/s, K, Pa). Omitted fields are sent as unavailable. |
+| `bind` | Field id to editable reading: `"readingKey"` or `{ "value": "readingKey", "scale": n, "offset": n }`, giving `reading × scale + offset`. Bound values replace the ones in `fields`. |
+| `data` | Literal payload in hex: the reassembled payload for fast packet, 8 bytes for a single frame. Only where canboatjs cannot reproduce the message from fields. |
+
+In `fields`, the string `"$instance"` is replaced by the device's instance and
+`"$sid"` by a rolling sequence id. Readings use editor units (degrees, knots,
+°C); every `bind` reading is listed in `fields` and `defaults.values`. A PGN
+with several variants has one message per variant, with a small representative
+set. `device.json` `simulatedPGNs` is the sorted union of the message PGNs.
+
+`nodes` holds periodic status and data broadcasts only. Commands, requests and
+acknowledgements (59392, 59904, 126208, 127502, 65280, 65281, 126720, 130846,
+130850, 130851 and other event messages) must not replay on a timer. The player
+answers 60928, 126996 and 126998 itself.
+
+The catalog is public. Readings, positions and names are synthetic, dates and
+times are left unavailable, and literal payloads never contain serial numbers,
+identity numbers or owner-entered text. `simulation.test.js` checks the shape
+and every printable string inside `data`.
+
 ## Add or update an instrument
 
 First [check for duplicates](EQUIPMENT_SPEC.md#check-every-submission-for-duplicates).
@@ -135,10 +189,12 @@ manufacturer has only one model. There is no draft queue. See the
 [directory layout](EQUIPMENT_SPEC.md#directory-layout).
 
 1. Create or update `device.json` with display names, a unique stable profile ID,
-   description, functions, protocols and simulated PGNs. For the summary format,
+   description, one category, capability `functions`, port-derived `protocols`
+   ([TAGGING.md](TAGGING.md)) and simulated PGNs. For the summary format,
    see [DST810](manufacturers/airmar/dst810/device.json).
-2. Follow the [equipment checklist](EQUIPMENT_SPEC.md) to add sources, artwork,
-   normalized measurements and gaps. Mark unavailable facts and assets `"NA"`.
+2. Follow the [equipment checklist](EQUIPMENT_SPEC.md) to add sources, every
+   [port](EQUIPMENT_SPEC.md#ports-every-interface-every-real-device), artwork,
+   normalized measurements (no product dimensions) and gaps. Mark unavailable facts and assets `"NA"`.
    Keep competing claims separate. Do not invent missing ratings or images.
 3. [Research NMEA 2000 PGNs](EQUIPMENT_SPEC.md#research-nmea-2000-pgns-for-every-submission)
    for every submission, including catalog-only devices. Cite transmit and
@@ -153,3 +209,32 @@ manufacturer has only one model. There is no draft queue. See the
 
 Do not contribute boat exports, real serial numbers, network addresses,
 customer captures or artwork you do not have permission to share.
+
+## Local NMEA 2000 captures
+
+Listen-only captures from the SH-ESP32 gateway stay on this machine. Save
+`.bin` and converted `.ydraw` files under the gitignored `captures/` folder.
+Never commit captures, serial numbers, unique identity numbers, boat names,
+IP addresses or Wi-Fi details.
+
+```
+python3 scripts/fetch_captures.py --host conn-gateway.local --out captures
+python3 scripts/read_capture.py captures/conn-capture-0001.bin
+python3 scripts/conncap_to_ydraw.py captures/conn-capture-0001.bin captures/conn-capture-0001.ydraw
+node scripts/analyze-capture.js captures/conn-capture-0001.ydraw
+node scripts/capture-skeleton.js captures/conn-capture-0001.bin
+node scripts/write-verified.js captures/conn-capture-0001.bin
+```
+
+`write-verified.js` records every PGN each matched device sent, with its
+firmware, in `specifications.nmea2000.verified`. This is the only place
+captured traffic is recorded.
+
+`capture-skeleton.js` lists each address's PGNs, priority, median period and
+transport, without payloads, as a starting point for a
+[message replay profile](#message-replay-profiles).
+
+`POST /capture/erase` deletes every session on the gateway. Run it only after
+every listed `.bin` is downloaded and verified. Capture ingest is handled by
+the `library-capture-ingest` agent. Catalog JSON may record manufacturer,
+model, firmware and observed PGNs; it must not name a vessel or a capture file.

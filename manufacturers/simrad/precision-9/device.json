@@ -3,15 +3,8 @@
   "model": "Precision-9 Compass",
   "profile": "simrad-precision-9",
   "description": "Nine-axis solid-state compass providing magnetic heading, rate of turn, attitude and heave.",
-  "functions": [
-    "Heading",
-    "Rate of turn",
-    "Pitch",
-    "Roll",
-    "Heave"
-  ],
-  "protocols": [
-    "NMEA 2000"
-  ],
-  "simulatedPGNs": []
+  "category": "Sensors",
+  "functions": ["Heading", "Rate of turn", "Attitude", "Heave"],
+  "protocols": ["NMEA 2000"],
+  "simulatedPGNs": [65350, 126993, 127250, 127251, 127252, 127257]
 }

@@ -2,18 +2,21 @@
   "manufacturer": "Simrad",
   "model": "NSS evo3S 12",
   "profile": "navigation",
-  "description": "Chartplotter with simulated course, speed, bearing and distance to the next waypoint.",
+  "description": "12-inch chartplotter and multifunction display with a two-channel built-in sounder.",
+  "category": "Displays",
   "functions": [
-    "Navigation",
-    "Speed over ground",
-    "Course",
-    "Waypoint"
+    "Chartplotting",
+    "Route navigation",
+    "GNSS position",
+    "Autopilot control",
+    "Radar display",
+    "AIS display",
+    "Engine data display",
+    "Switching control",
+    "Depth",
+    "Sonar",
+    "Water temperature"
   ],
-  "protocols": [
-    "NMEA 2000"
-  ],
-  "simulatedPGNs": [
-    129026,
-    129284
-  ]
+  "protocols": ["NMEA 2000", "NMEA 0183", "Ethernet", "Wi-Fi", "Bluetooth", "HDMI", "Composite video"],
+  "simulatedPGNs": [129026, 129284]
 }

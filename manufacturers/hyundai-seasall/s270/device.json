@@ -2,17 +2,9 @@
   "manufacturer": "Hyundai SeasAll",
   "model": "S270",
   "profile": "s270",
-  "description": "Marine diesel engine. It isn't an NMEA 2000 device: a Yacht Devices YDEG-04 gateway translates its engine CAN data, so simulate the gateway.",
-  "functions": [
-    "Engine",
-    "RPM",
-    "Oil temperature",
-    "Fuel rate",
-    "Voltage",
-    "Load"
-  ],
-  "protocols": [
-    "NMEA 2000 via gateway"
-  ],
+  "description": "Marine diesel engine. It isn't an NMEA 2000 device: a Yacht Devices YDEG-04 gateway can translate its engine CAN data.",
+  "category": "Propulsion",
+  "functions": ["Alternator charging", "Propulsion", "Engine data"],
+  "protocols": ["NMEA 2000 via gateway", "CAN"],
   "simulatedPGNs": []
 }

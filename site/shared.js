@@ -31,12 +31,14 @@ const paths = {
   pulse: "M2 12h5l3-8 4 16 3-8h5",
   share: "M10 13a5 5 0 0 0 7 .5l3-3a5 5 0 0 0-7-7l-2 2m3 6a5 5 0 0 0-7-.5l-3 3a5 5 0 0 0 7 7l2-2",
   alert: "m12 3 10 18H2ZM12 10v4m0 3v.3",
-  Navigation: "M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0Zm-5-5-3 7-7 3 3-7Z",
-  "Power & charging": "M14 2 4 14h7l-1 8 10-12h-7Z",
+  Displays: "M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0Zm-5-5-3 7-7 3 3-7Z",
+  Autopilots: "M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0Zm-6 0a3 3 0 1 1-6 0 3 3 0 1 1 6 0ZM12 3v6m0 6v6M3 12h6m6 0h6",
+  Gateways: "M3 7h17m-4-4 4 4-4 4M21 17H4m4 4-4-4 4-4",
+  Power: "M14 2 4 14h7l-1 8 10-12h-7Z",
   Audio: "M2 10v4m4-8v12m4-15v18m4-14v10m4-12v14m4-10v6",
   Sensors: "M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14M8 8a6 6 0 0 0 0 8M16 8a6 6 0 0 1 0 8M14 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0Z",
   Propulsion: "M2 17a10 10 0 1 1 20 0H2Zm10-4 5-6M5 12h1M12 3v2m6 7h1",
-  Switching: "M7 6h10a6 6 0 0 1 0 12H7A6 6 0 0 1 7 6Zm13 6a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z",
+  "Digital switching": "M7 6h10a6 6 0 0 1 0 12H7A6 6 0 0 1 7 6Zm13 6a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z",
   Other: "M3 7l9-5 9 5v10l-9 5-9-5Zm0 0 9 5 9-5m-9 5v10",
 };
 
@@ -59,13 +61,18 @@ export function matches(item, query, filters) {
       !values.length || values.some(value => [item[key]].flat().includes(value)));
 }
 
-export function matchesPgn({ keywords, devices }, terms, filter) {
-  // The named device must itself have the selected role, even on a shared PGN.
-  const deviceTerms = terms.filter(term => !keywords.includes(term));
-  if (!filter && !deviceTerms.length) return true;
-  return devices.some(({ name, roles }) =>
-    (!filter || filter === "linked" || roles.includes(filter)) && deviceTerms.every(term => name.includes(term)));
+export const matchesPgn = ({ keywords }, terms) => terms.every(term => keywords.includes(term));
+
+/** The one mark for a claim that was seen in a captured log. */
+export const VERIFIED = "Verified in a captured log";
+
+export function verifiedMark() {
+  return `<svg class="verified-mark" role="img" aria-label="${VERIFIED}" viewBox="0 0 16 16"><title>${VERIFIED}</title>` +
+    '<path class="badge" d="M8 .8 14.4 3.3v4.2c0 3.7-2.6 6.5-6.4 7.7-3.8-1.2-6.4-4-6.4-7.7V3.3Z"/>' +
+    '<path class="tick" d="m4.8 7.9 2.2 2.2 4.2-4.4"/></svg>';
 }
+
+export const legend = () => `<p class="legend">${verifiedMark()}<span>${VERIFIED}</span></p>`;
 
 export function selection(ids, items) {
   return [...new Set(ids)].filter(id => items.some(item => item.id === id)).slice(0, 4);

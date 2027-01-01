@@ -2,19 +2,9 @@
   "manufacturer": "Victron Energy",
   "model": "SmartShunt 500A",
   "profile": "battery",
-  "description": "Battery monitor. This profile simulates the battery data a gateway would put on the network.",
-  "functions": [
-    "Battery",
-    "Voltage",
-    "Current",
-    "Temperature"
-  ],
-  "protocols": [
-    "VE.Direct",
-    "Bluetooth",
-    "NMEA 2000 via gateway"
-  ],
-  "simulatedPGNs": [
-    127508
-  ]
+  "description": "Battery monitor with a 500 A shunt. Its data reaches NMEA 2000 through a gateway.",
+  "category": "Power",
+  "functions": ["Battery monitoring"],
+  "protocols": ["NMEA 2000 via gateway", "Bluetooth", "VE.Direct", "VE.Smart Networking"],
+  "simulatedPGNs": [127508]
 }

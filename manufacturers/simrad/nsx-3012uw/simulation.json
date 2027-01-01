@@ -1,0 +1,454 @@
+{
+  "fields": {
+    "latitude": {
+      "label": "Latitude (°)",
+      "min": -90,
+      "max": 90,
+      "step": 0.000001
+    },
+    "longitude": {
+      "label": "Longitude (°)",
+      "min": -180,
+      "max": 180,
+      "step": 0.000001
+    },
+    "cog": {
+      "label": "Course over ground (° true)",
+      "min": 0,
+      "max": 359.9,
+      "step": 0.1
+    },
+    "sog": {
+      "label": "Speed over ground (kn)",
+      "min": 0,
+      "max": 60,
+      "step": 0.1
+    },
+    "depth": {
+      "label": "Depth below transducer (m)",
+      "min": 0,
+      "max": 1000,
+      "step": 0.1
+    },
+    "variation": {
+      "label": "Magnetic variation (°, + east)",
+      "min": -45,
+      "max": 45,
+      "step": 0.1
+    },
+    "xte": {
+      "label": "Cross track error (m)",
+      "min": -1000,
+      "max": 1000,
+      "step": 1
+    },
+    "waypointDistance": {
+      "label": "Distance to waypoint (NM)",
+      "min": 0,
+      "max": 1000,
+      "step": 0.01
+    },
+    "waypointBearing": {
+      "label": "Bearing to waypoint (° true)",
+      "min": 0,
+      "max": 359.9,
+      "step": 0.1
+    },
+    "closingVelocity": {
+      "label": "Waypoint closing velocity (kn)",
+      "min": -60,
+      "max": 60,
+      "step": 0.1
+    }
+  },
+  "deviceClass": 60,
+  "deviceFunction": 135,
+  "productCode": 25695,
+  "instanceGroup": "chartplotter",
+  "defaults": {
+    "modelId": "NSX-12UW",
+    "manufacturerCode": 1857,
+    "values": {
+      "latitude": 30,
+      "longitude": -40,
+      "cog": 90,
+      "sog": 5,
+      "depth": 12,
+      "variation": -15,
+      "xte": 0,
+      "waypointDistance": 1.5,
+      "waypointBearing": 90,
+      "closingVelocity": 5
+    }
+  },
+  "nodes": [
+    {
+      "modelId": "NSX-12UW Echo CH1",
+      "deviceClass": 60,
+      "deviceFunction": 135,
+      "softwareVersion": "2.3.190",
+      "messages": [
+        {
+          "pgn": 126993,
+          "periodMs": 60000,
+          "priority": 7,
+          "fields": {
+            "dataTransmitOffset": "00:10:00",
+            "sequenceCounter": "$sid"
+          }
+        },
+        {
+          "pgn": 128267,
+          "periodMs": 1000,
+          "priority": 3,
+          "fields": {
+            "depth": 12
+          },
+          "bind": {
+            "depth": "depth"
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "NSX-12UW iGPS",
+      "deviceClass": 60,
+      "deviceFunction": 145,
+      "softwareVersion": "01000_E 2.3.190",
+      "messages": [
+        {
+          "pgn": 126992,
+          "periodMs": 1000,
+          "priority": 3,
+          "fields": {
+            "sid": "$sid",
+            "source": "GPS"
+          }
+        },
+        {
+          "pgn": 126993,
+          "periodMs": 60000,
+          "priority": 7,
+          "fields": {
+            "dataTransmitOffset": "00:10:00",
+            "sequenceCounter": "$sid"
+          }
+        },
+        {
+          "pgn": 127258,
+          "periodMs": 1000,
+          "priority": 7,
+          "fields": {
+            "sid": "$sid",
+            "variation": -0.2617993877991494
+          },
+          "bind": {
+            "variation": {
+              "value": "variation",
+              "scale": 0.017453292519943295
+            }
+          }
+        },
+        {
+          "pgn": 129025,
+          "periodMs": 100,
+          "priority": 2,
+          "fields": {
+            "latitude": 30,
+            "longitude": -40
+          },
+          "bind": {
+            "latitude": "latitude",
+            "longitude": "longitude"
+          }
+        },
+        {
+          "pgn": 129026,
+          "periodMs": 250,
+          "priority": 2,
+          "fields": {
+            "sid": "$sid",
+            "cogReference": "True",
+            "cog": 1.5707963267948966,
+            "sog": 2.57
+          },
+          "bind": {
+            "cog": {
+              "value": "cog",
+              "scale": 0.017453292519943295
+            },
+            "sog": {
+              "value": "sog",
+              "scale": 0.5144444444444445
+            }
+          }
+        },
+        {
+          "pgn": 129029,
+          "periodMs": 1000,
+          "priority": 3,
+          "fields": {
+            "sid": "$sid",
+            "latitude": 30,
+            "longitude": -40,
+            "altitude": 0,
+            "gnssType": "GPS",
+            "method": "GNSS fix",
+            "integrity": "No integrity checking",
+            "numberOfSvs": 12,
+            "hdop": 0.8,
+            "pdop": 1.5,
+            "geoidalSeparation": 0
+          },
+          "bind": {
+            "latitude": "latitude",
+            "longitude": "longitude"
+          }
+        },
+        {
+          "pgn": 129539,
+          "periodMs": 1000,
+          "priority": 6,
+          "fields": {
+            "sid": "$sid",
+            "actualMode": "3D",
+            "hdop": 0.8,
+            "vdop": 1.2
+          }
+        },
+        {
+          "pgn": 129540,
+          "periodMs": 3000,
+          "priority": 6,
+          "transport": "bam",
+          "fields": {
+            "sid": "$sid",
+            "satsInView": 12,
+            "list": [
+              {
+                "prn": 2,
+                "elevation": 1.1345,
+                "azimuth": 0.6981,
+                "snr": 44,
+                "rangeResiduals": 0,
+                "status": "Used"
+              },
+              {
+                "prn": 5,
+                "elevation": 0.5236,
+                "azimuth": 1.6581,
+                "snr": 38,
+                "rangeResiduals": 0,
+                "status": "Used"
+              },
+              {
+                "prn": 7,
+                "elevation": 0.8378,
+                "azimuth": 2.618,
+                "snr": 41,
+                "rangeResiduals": 0,
+                "status": "Used"
+              },
+              {
+                "prn": 9,
+                "elevation": 0.2618,
+                "azimuth": 3.6652,
+                "snr": 33,
+                "rangeResiduals": 0,
+                "status": "Used"
+              },
+              {
+                "prn": 13,
+                "elevation": 1.2566,
+                "azimuth": 4.6251,
+                "snr": 45,
+                "rangeResiduals": 0,
+                "status": "Used"
+              },
+              {
+                "prn": 15,
+                "elevation": 0.384,
+                "azimuth": 5.5851,
+                "snr": 35,
+                "rangeResiduals": 0,
+                "status": "Used"
+              },
+              {
+                "prn": 65,
+                "elevation": 0.9599,
+                "azimuth": 0.3491,
+                "snr": 40,
+                "rangeResiduals": 0,
+                "status": "Used"
+              },
+              {
+                "prn": 66,
+                "elevation": 0.6632,
+                "azimuth": 1.309,
+                "snr": 39,
+                "rangeResiduals": 0,
+                "status": "Used"
+              },
+              {
+                "prn": 72,
+                "elevation": 0.3142,
+                "azimuth": 2.2689,
+                "snr": 32,
+                "rangeResiduals": 0,
+                "status": "Used"
+              },
+              {
+                "prn": 78,
+                "elevation": 1.0647,
+                "azimuth": 3.4034,
+                "snr": 43,
+                "rangeResiduals": 0,
+                "status": "Used"
+              },
+              {
+                "prn": 81,
+                "elevation": 0.4712,
+                "azimuth": 4.3633,
+                "snr": 36,
+                "rangeResiduals": 0,
+                "status": "Used"
+              },
+              {
+                "prn": 88,
+                "elevation": 0.7679,
+                "azimuth": 5.3233,
+                "snr": 42,
+                "rangeResiduals": 0,
+                "status": "Used"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "modelId": "NSX-12UW Navigator",
+      "deviceClass": 60,
+      "deviceFunction": 190,
+      "softwareVersion": "01000_E 2.3.190",
+      "messages": [
+        {
+          "pgn": 126993,
+          "periodMs": 60000,
+          "priority": 7,
+          "fields": {
+            "dataTransmitOffset": "00:10:00",
+            "sequenceCounter": "$sid"
+          }
+        },
+        {
+          "pgn": 127258,
+          "periodMs": 1000,
+          "priority": 7,
+          "fields": {
+            "sid": "$sid",
+            "variation": -0.2617993877991494
+          },
+          "bind": {
+            "variation": {
+              "value": "variation",
+              "scale": 0.017453292519943295
+            }
+          }
+        },
+        {
+          "pgn": 129283,
+          "periodMs": 1000,
+          "priority": 3,
+          "fields": {
+            "sid": "$sid",
+            "xteMode": "Autonomous",
+            "navigationTerminated": "No",
+            "xte": 0
+          },
+          "bind": {
+            "xte": "xte"
+          }
+        },
+        {
+          "pgn": 129284,
+          "periodMs": 1000,
+          "priority": 3,
+          "fields": {
+            "sid": "$sid",
+            "distanceToWaypoint": 2778,
+            "courseBearingReference": "True",
+            "bearingOriginToDestinationWaypoint": 1.5707963267948966,
+            "bearingPositionToDestinationWaypoint": 1.5707963267948966,
+            "waypointClosingVelocity": 2.57
+          },
+          "bind": {
+            "distanceToWaypoint": {
+              "value": "waypointDistance",
+              "scale": 1852
+            },
+            "bearingOriginToDestinationWaypoint": {
+              "value": "waypointBearing",
+              "scale": 0.017453292519943295
+            },
+            "bearingPositionToDestinationWaypoint": {
+              "value": "waypointBearing",
+              "scale": 0.017453292519943295
+            },
+            "waypointClosingVelocity": {
+              "value": "closingVelocity",
+              "scale": 0.5144444444444445
+            }
+          }
+        },
+        {
+          "pgn": 129285,
+          "periodMs": 5000,
+          "priority": 7,
+          "data": "ffff0200ffffffffe7030100ff0000030100ffffff7fffffff7f0100030100ffffff7fffffff7f"
+        }
+      ]
+    },
+    {
+      "modelId": "NSX-12UW MFD",
+      "deviceClass": 120,
+      "deviceFunction": 130,
+      "softwareVersion": "01000_E 2.3.190",
+      "messages": [
+        {
+          "pgn": 126993,
+          "periodMs": 60000,
+          "priority": 7,
+          "fields": {
+            "dataTransmitOffset": "00:10:00",
+            "sequenceCounter": "$sid"
+          }
+        },
+        {
+          "pgn": 130822,
+          "periodMs": 60000,
+          "priority": 3,
+          "data": "1399ff0100010a00fc02ab0000489b"
+        },
+        {
+          "pgn": 130822,
+          "periodMs": 60000,
+          "priority": 3,
+          "data": "1399ff010009021afc12270000fb7e"
+        },
+        {
+          "pgn": 130822,
+          "periodMs": 60000,
+          "priority": 3,
+          "data": "1399ff0100130100fc12000000a35c"
+        },
+        {
+          "pgn": 130829,
+          "periodMs": 1000,
+          "priority": 7,
+          "data": "9098000003"
+        }
+      ]
+    }
+  ]
+}
