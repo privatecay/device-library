@@ -1,0 +1,19 @@
+{
+  "name": "Victron Instant Readout",
+  "version": 1,
+  "input": "bluetooth",
+  "transport": "Bluetooth",
+  "summary": "Product advertisements from company 0x02E1 with type 0x10: model id, record type and nonce in the clear, then readings encrypted with AES-128-CTR under a per-device key.",
+  "sources": [
+    {
+      "title": "Victron Energy, Extra manufacturer data, 2022-12-14, as kept in victron-ble",
+      "url": "https://github.com/keshavdv/victron-ble/blob/f7be68b5273605af0a6087477213ebc70a9b62cf/extra-manufacturer-data-2022-12-14.pdf",
+      "license": "Reference document, not copied"
+    },
+    {
+      "title": "victron-ble record parsers",
+      "url": "https://github.com/keshavdv/victron-ble/tree/f7be68b5273605af0a6087477213ebc70a9b62cf/victron_ble/devices",
+      "license": "Unlicense"
+    }
+  ]
+}

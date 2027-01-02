@@ -15,6 +15,22 @@ export interface Port {
   basis?: "capture";
   /** Pinouts and limits. */
   details?: Record<string, unknown>;
+  /** Application message formats a captured log showed on this port. */
+  messageFormats?: MessageFormat[];
+}
+
+/** A finding that a unit speaks a protocol described in `protocols/<protocol>/`. */
+export interface MessageFormat {
+  protocol: string;
+  /** The protocol's name, as in its protocol.json. */
+  name: string;
+  /** The decoder version that produced the finding. */
+  decoderVersion: number;
+  basis: "capture";
+  /** Opaque ids of the stored traces that show it. */
+  traces: string[];
+  /** What was and was not established. */
+  scope: string;
 }
 
 /** What listen-only logs prove this device sent. Only transmission can be verified. */

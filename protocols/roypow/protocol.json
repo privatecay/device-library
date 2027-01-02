@@ -1,0 +1,14 @@
+{
+  "name": "RoyPow battery replies",
+  "version": 1,
+  "input": "bluetooth",
+  "transport": "Bluetooth",
+  "summary": "Replies to read requests on service ffe0: EA D1 01, length, FF, command, data, XOR and F5.",
+  "sources": [
+    {
+      "title": "aiobmsble, RoyPow BMS plugin, by way of the conn-gateway C++ port",
+      "url": "https://github.com/patman15/aiobmsble/blob/8508258433d0b8dded8798302dea6c996dc1c6fd/aiobmsble/bms/roypow_bms.py",
+      "license": "Apache-2.0"
+    }
+  ]
+}

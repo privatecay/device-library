@@ -1,0 +1,14 @@
+{
+  "name": "Topband BMS status frames",
+  "version": 1,
+  "input": "bluetooth",
+  "transport": "Bluetooth",
+  "summary": "113-byte ASCII frames notified on ffe4 of service ffe0 with no request: a head byte, then 56 bytes as upper-case hex. The last two bytes are the big-endian sum of the other 54.",
+  "sources": [
+    {
+      "title": "aiobmsble, Topband BMS plugin",
+      "url": "https://github.com/patman15/aiobmsble/blob/8508258433d0b8dded8798302dea6c996dc1c6fd/aiobmsble/bms/topband_bms.py",
+      "license": "Apache-2.0"
+    }
+  ]
+}

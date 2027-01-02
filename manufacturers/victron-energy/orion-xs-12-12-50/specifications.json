@@ -190,7 +190,17 @@
         "quantity": 1,
         "protocols": ["Bluetooth", "VE.Smart Networking"],
         "carries": "VictronConnect setup and monitoring, and shared voltage, temperature and current sensing.",
-        "sourceIds": ["manual"]
+        "sourceIds": ["manual"],
+        "messageFormats": [
+          {
+            "protocol": "victron-instant-readout",
+            "name": "Victron Instant Readout",
+            "decoderVersion": 1,
+            "basis": "capture",
+            "traces": ["trace-93bb310ddf29eca9", "trace-965ba47d37118609", "trace-a6715864535a23c1"],
+            "scope": "One unit advertised model id 0xA3F0 with record type 0x0F (Orion XS). Only this unencrypted header was read; the readings are encrypted and were not decoded."
+          }
+        ]
       },
       {
         "id": "input",

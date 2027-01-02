@@ -1,6 +1,7 @@
 // The owner's standing rules for ports, tags and verified traffic.
 // See .cursor/agents/marine-equipment-library.md, TAGGING.md and EQUIPMENT_SPEC.md.
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { catalog } from "./index.js";
 import { mergeVerified } from "./scripts/write-verified.js";
@@ -12,7 +13,8 @@ const devices = Object.entries(catalog.manufacturers)
 // Generic fixtures are synthetic test devices, not equipment with ports or sources.
 const real = devices.filter(([make]) => make !== "Generic");
 
-const PORT_KEYS = ["id", "name", "connector", "quantity", "protocols", "carries", "sourceIds", "viaGateway", "basis", "details"];
+const PORT_KEYS = ["id", "name", "connector", "quantity", "protocols", "carries", "sourceIds", "viaGateway", "basis", "details",
+  "messageFormats"];
 const text = value => typeof value === "string" && value.trim().length > 0;
 
 test("every real device lists its ports in the one validated structure", () => {
@@ -42,6 +44,24 @@ test("every real device lists its ports in the one validated structure", () => {
         if (port[key] !== "NA") continue;
         assert.ok(device.gaps.some(gap => gap.field === `specifications.ports.${port.id}.${key}`),
           `${where}: explain NA ${key} in gaps`);
+      }
+    }
+  }
+});
+
+test("a message format names a protocol folder and the traces that show it", () => {
+  for (const [make, model, device] of real) {
+    for (const port of device.specifications.ports) {
+      for (const format of port.messageFormats ?? []) {
+        const where = `${make} ${model} port ${port.id}: ${format.protocol}`;
+        assert.deepEqual(Object.keys(format).sort(), ["basis", "decoderVersion", "name", "protocol", "scope", "traces"], where);
+        const protocol = JSON.parse(readFileSync(new URL(`./protocols/${format.protocol}/protocol.json`, import.meta.url), "utf8"));
+        assert.equal(format.name, protocol.name, where);
+        assert.ok(port.protocols.includes(protocol.transport), where);
+        assert.equal(format.basis, "capture", where);
+        assert.ok(Number.isInteger(format.decoderVersion) && format.decoderVersion <= protocol.version, where);
+        assert.ok(format.traces.length && format.traces.every(id => /^trace-[0-9a-f]{16}$/.test(id)), where);
+        assert.ok(text(format.scope), where);
       }
     }
   }

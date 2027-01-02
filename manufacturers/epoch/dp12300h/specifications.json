@@ -461,7 +461,17 @@
         "quantity": 1,
         "protocols": ["Bluetooth"],
         "carries": "Epoch Pro app monitoring, networking setup and firmware updates.",
-        "sourceIds": ["manualV02"]
+        "sourceIds": ["manualV02"],
+        "messageFormats": [
+          {
+            "protocol": "topband",
+            "name": "Topband BMS status frames",
+            "decoderVersion": 1,
+            "basis": "capture",
+            "traces": ["trace-93bb310ddf29eca9", "trace-a6715864535a23c1"],
+            "scope": "One unit. Frames arrived on characteristic ffe4 of service ffe0 without a request, with a valid checksum and cell voltages that add up to the pack voltage. A matching frame format does not show who made the battery management system. The same unit answered the Epoch Pro status request with a zero-filled reply, which is not a reading."
+          }
+        ]
       }
     ],
     "wiring": {
@@ -716,6 +726,12 @@
       "value": "NA",
       "reason": "The manual does not identify the CAN port connector.",
       "sourceIds": ["manualV02"]
+    },
+    {
+      "field": "specifications.ports.bluetooth.messageFormats",
+      "status": "unverified",
+      "reason": "Seen on one unit; firmware and production revision were not recorded. Field meanings and current direction come from an open-source decoder and were not checked against a reference meter. One numeric field has no known meaning. The maker of the battery management system is not established.",
+      "sourceIds": []
     }
   ]
 }

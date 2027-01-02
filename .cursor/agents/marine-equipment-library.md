@@ -27,7 +27,9 @@ The JSON files are the source of truth. A catalog entry describes what the manuf
 - `index.js` loads `catalog` and `simulations` with no build step.
 - `specifications.ports` is required for every real device and drives `device.json` `protocols` (`EQUIPMENT_SPEC.md`, Ports).
 - `tags.json` and `TAGGING.md` are the closed category and capability vocabulary; `device.json` `category` and `functions` use only it.
-- `specifications.nmea2000.verified` is the only record of captured traffic; `node scripts/write-verified.js <capture>` writes it.
+- `specifications.nmea2000.verified` is the only record of captured PGNs; `node scripts/write-verified.js <capture>` writes it.
+- `protocols/<name>/` holds one decoder per protocol. A port's `messageFormats` records which one a captured unit speaks, by trace id (`EQUIPMENT_SPEC.md`, Captured message formats).
+- `scripts/trace.js` keeps raw captures and decode results in the gitignored `captures/` folder and replays them (`README.md`, Traces). Never upload them or commit anything that identifies a person, vessel or unit.
 - `site/publish.js` keeps product dimensions off the website and feed. PGN pages list no gear.
 - `site/` and `scripts/build-site.js` generate the GitHub Pages catalog, PGN directory, and `lab-catalog.json`.
 - `EQUIPMENT_SPEC.md` is the checklist for every new model, variant, and substantive revision.
@@ -57,7 +59,7 @@ Standing rules from the owner. They override older guidance in any file. The wor
 - `lab-catalog.json` must stay compatible with deployed labs. Test a schema change before bumping `version`.
 - Never commit private data, boat exports, real serial numbers, network addresses, customer captures, or artwork without redistribution rights.
 - Branded products use reviewed model-specific artwork with `status: "approved"`. Only Generic fixtures use the simulator sprite.
-- Capture ingest from ESP32 `.bin` / CONNCAP1 files belongs to `library-capture-ingest`. Keep captures in gitignored `captures/`. Never commit serials, unique identity numbers, boat names, IP addresses or capture filenames.
+- Raw traces, Bluetooth and NMEA 2000, belong to `library-trace-decoder`. It fetches, stores, replays and decodes them and records what they prove. Keep them in gitignored `captures/`. Never commit serials, unique identity numbers, addresses, boat names, observed readings or capture filenames.
 
 ## Sibling repos
 
@@ -79,7 +81,7 @@ Use Node 24 and npm. No dependency install is required for preview.
 ## When invoked
 
 1. Confirm the task belongs in `marine-equipment-library`. If it belongs in a sibling repo, stop and report that.
-2. For equipment work, follow `EQUIPMENT_SPEC.md` from duplicate check through sources, ports, PGNs, artwork, and gaps, then tag the device by `TAGGING.md`. For capture ingest, `.bin` download, CONNCAP1 verification, or PGN/manufacturer/model/firmware matching from an ESP32 or conn-gateway capture, delegate to `library-capture-ingest`.
+2. For equipment work, follow `EQUIPMENT_SPEC.md` from duplicate check through sources, ports, PGNs, artwork, and gaps, then tag the device by `TAGGING.md`. For captures, traces, gateway downloads, replay, decoders, or findings and PGN/manufacturer/model/firmware matching from captured traffic, delegate to `library-trace-decoder`.
 3. Keep facts sourced. Do not guess.
 4. Run `node scripts/check-duplicates.js` and `npm test` after catalog edits. Rebuild when site output matters.
 5. Return a concise summary: what changed, why, how it was tested, remaining gaps, and any sibling-repo follow-up.

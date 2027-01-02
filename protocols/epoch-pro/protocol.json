@@ -1,0 +1,14 @@
+{
+  "name": "Epoch Pro battery replies",
+  "version": 1,
+  "input": "bluetooth",
+  "transport": "Bluetooth",
+  "summary": "Replies to read requests on service ffe0: FA F3 16, pack, byte count, data and a CRC-16/MODBUS, low byte first.",
+  "sources": [
+    {
+      "title": "aiobmsble, Epoch Pro BMS plugin, by way of the conn-gateway C++ port",
+      "url": "https://github.com/patman15/aiobmsble/blob/8508258433d0b8dded8798302dea6c996dc1c6fd/aiobmsble/bms/epoch_pro_bms.py",
+      "license": "Apache-2.0"
+    }
+  ]
+}

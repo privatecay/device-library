@@ -173,7 +173,8 @@ export function renderPorts({ specifications, sources = {}, protocols = [] }) {
   if (!ports.length) return "";
   captured = new Set();
   const items = publicSpecifications({ ports }).ports.map(port => {
-    const { name, connector, quantity, protocols: carried, viaGateway = [], carries, sourceIds, basis, details } = port;
+    const { name, connector, quantity, protocols: carried, viaGateway = [], carries, sourceIds, basis, details,
+      messageFormats = [] } = port;
     const count = quantity === "NA" ? "Quantity NA" : quantity > 1 ? `× ${quantity}` : "";
     const chips = carried === "NA" ? [scalar("NA")] : [
       ...carried.map(protocol => `<span>${escape(protocol)}</span>`),
@@ -184,6 +185,8 @@ export function renderPorts({ specifications, sources = {}, protocols = [] }) {
       <div><p>${scalar(carries)}</p>
         <div class="protocols">${chips.join("") || '<span class="none">No data protocol</span>'}${citations(sourceIds, sources)}</div>
         ${basis === "capture" ? `<p class="capture">${verifiedMark()} Established by a captured log</p>` : ""}
+        ${messageFormats.map(format =>
+          `<p class="capture">Seen in a captured log: ${escape(format.name)}. ${escape(format.scope)}</p>`).join("")}
         ${details ? `<details><summary>Pinout and limits</summary>${render(details, sources, "details")}</details>` : ""}
       </div></div>`;
   }).join("");

@@ -210,6 +210,82 @@ manufacturer has only one model. There is no draft queue. See the
 Do not contribute boat exports, real serial numbers, network addresses,
 customer captures or artwork you do not have permission to share.
 
+## Traces: keep raw captures and decode them later
+
+`scripts/trace.js` stores Bluetooth and NMEA 2000 captures and replays them
+through the decoders, so a device nobody can read today can be decoded later.
+Nothing is uploaded, and no install is needed beyond Node 24. The
+[`library-trace-decoder`](.cursor/agents/library-trace-decoder.md) agent owns
+this workflow.
+
+```
+node scripts/trace.js import <file or folder>... --note "what this session was"
+node scripts/trace.js list
+node scripts/trace.js devices <trace>    # addresses in a Bluetooth trace
+node scripts/trace.js replay <trace>     # or: replay all
+```
+
+Import copies the files and leaves yours alone. The environment comes from a
+file name starting `boat-`, `bench-` or `home-`, or from `--environment`. Only
+`boat` traces are evidence about a device; bench, home and unlabelled traces
+never are. `--date` and `--firmware` record what the file itself cannot.
+
+The store is the gitignored `captures/` folder. Use `--root DIR` or
+`TRACE_ROOT` to move it. It holds only relative paths and files that are never
+rewritten, so the folder can be copied or synced as it is:
+
+```
+captures/
+  owned-devices.json                  you write this
+  traces/trace-<hash>/
+    manifest.json                     SHA-256, source tool, firmware, date, notes
+    original/<your file>              unmodified, read-only
+    results/<time>-<commit>/          one per replay, all kept
+      result.json                     decoder versions, commit, verdicts
+      devices/<id>.json               your devices only
+```
+
+`owned-devices.json` says which devices are yours. Only they get their own view,
+in `boat` traces; others are counted in the summary. For NMEA 2000, every
+device on your own network gets a view.
+
+```json
+{ "devices": [{ "id": "house-battery", "address": "aa:bb:cc:dd:ee:ff", "profile": "epoch-dp12300h" }] }
+```
+
+Victron readings are encrypted per device. Put keys in the gitignored
+`victron-keys.local.json` at the repository root (`{ "address": "32 hex digits" }`),
+or pass `--keys FILE`. Keys are never written to a result; do not keep them in
+the trace folder you sync.
+
+### Raw captures
+
+Gateway firmware 0.6.0 can record everything one chosen device says. Import and
+replay it like any other trace. Every decoder reads each characteristic's
+notifications, per connection, and each value read, on its own; bytes are never
+joined across a disconnect, a lost notification or a cut one. The replay reports
+what was lost, cut or refused, and which characteristic a decoder matched.
+
+Values read from a device can include serial numbers. Keep them in the local
+trace folder: never copy them into tests or tracked files. Only devices in
+`owned-devices.json` get a view holding what was captured.
+
+### Decoders and findings
+
+There is one decoder per protocol, not per product: `protocols/<name>/` holds
+`protocol.json`, `decoder.js` and tests with synthetic readings. A replay runs
+all of them and reports each as `match` (passed its check and gave plausible
+values), `implausible`, `identified` (recognized, nothing read) or `bad-check`.
+Raise `version` in `protocol.json` whenever a decoder's output changes. Results
+also record the decoder file's hash, the commit and whether the tree had
+uncommitted changes; replay after committing for a clean record.
+
+To record a finding, add `messageFormats` to the port in the device's
+`specifications.json`, citing trace ids
+([standard](EQUIPMENT_SPEC.md#captured-message-formats)). Decoders ported from
+[aiobmsble](protocols/LICENSE-aiobmsble) are Apache 2.0, with attribution in
+each file.
+
 ## Local NMEA 2000 captures
 
 Listen-only captures from the SH-ESP32 gateway stay on this machine. Save
@@ -235,6 +311,8 @@ transport, without payloads, as a starting point for a
 [message replay profile](#message-replay-profiles).
 
 `POST /capture/erase` deletes every session on the gateway. Run it only after
-every listed `.bin` is downloaded and verified. Capture ingest is handled by
-the `library-capture-ingest` agent. Catalog JSON may record manufacturer,
-model, firmware and observed PGNs; it must not name a vessel or a capture file.
+every listed `.bin` is downloaded, verified and imported as a
+[trace](#traces-keep-raw-captures-and-decode-them-later). The
+`library-trace-decoder` agent handles captures. Catalog JSON may record
+manufacturer, model, firmware and observed PGNs; it must not name a vessel or a
+capture file.

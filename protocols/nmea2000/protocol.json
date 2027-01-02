@@ -1,0 +1,14 @@
+{
+  "name": "NMEA 2000",
+  "version": 1,
+  "input": "can",
+  "transport": "NMEA 2000",
+  "summary": "CAN captures, read by scripts/analyze-capture.js: address claims, product information and the PGNs each address sent.",
+  "sources": [
+    {
+      "title": "scripts/analyze-capture.js in this library",
+      "url": "https://github.com/privatecay/marine-equipment-library/blob/main/scripts/analyze-capture.js",
+      "license": "This repository"
+    }
+  ]
+}

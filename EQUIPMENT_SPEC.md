@@ -119,6 +119,34 @@ power, ground, antennas, Wi-Fi, Bluetooth, ANT and card slots.
   `carries` as `"NA"` and add a gap for `specifications.ports.<id>.<key>`.
 - `device.json` `protocols` must equal what the ports carry ([TAGGING.md](TAGGING.md)).
 
+### Captured message formats
+
+When a stored trace shows the application protocol a unit speaks over a port,
+name it on that port. The protocol must have a folder in
+[`protocols/`](protocols) with its decoder; there is one per protocol, not per
+product.
+
+```json
+"messageFormats": [
+  {
+    "protocol": "topband",
+    "name": "Topband BMS status frames",
+    "decoderVersion": 1,
+    "basis": "capture",
+    "traces": ["trace-0123456789abcdef"],
+    "scope": "What one unit sent, and what this does not establish."
+  }
+]
+```
+
+- `name` is the one in `protocol.json`; `traces` are ids from
+  `node scripts/trace.js list`, from `boat` traces only. Never cite a file name,
+  date, vessel, address or reading.
+- A matching format does not show who made the unit or its parts. Say so, and
+  say when only a header was read. Record open questions in `gaps` under
+  `specifications.ports.<id>.messageFormats`.
+- It is not a protocol tag and never gets the verified PGN mark.
+
 ## 1. Identify the unit and collect evidence
 
 - [ ] Record manufacturer, exact printed model number (including suffixes),
